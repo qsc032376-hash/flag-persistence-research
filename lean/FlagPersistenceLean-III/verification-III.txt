@@ -1,0 +1,5 @@
+independent block exact DP tests 375 states 235450
+exact rational rounding tests 12100
+random weighted templates 600 with positive-size transfers 597 transfers 13194 strict improvements 474 simulated suffix events 65137
+clone category aggregation tests 2000
+all assertions passed

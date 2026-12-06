@@ -1,0 +1,15 @@
+witness families: 1024
+dominance local iff all-context comparisons: 49152
+residual-neighborhood criterion comparisons: 49152
+transitivity checks: 49152
+order exchange checks: 180744
+exact rational deficit inequalities: 5150
+ALL PYTHON ASSERTIONS PASSED; LEAN BUILD NOT RUN.
+
+Lean tool availability:
+lean: unavailable
+lake: unavailable
+elan: unavailable
+
+Static source policy scan: no forbidden tokens found in theorem sources.
+Lean theorem source declarations: 11

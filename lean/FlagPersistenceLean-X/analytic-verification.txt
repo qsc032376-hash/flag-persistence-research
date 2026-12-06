@@ -1,0 +1,6 @@
+delta 0.00054 I 6.75854292205458e-05 positive bins 347 loss 1.1692648029179106e-05 required 1.458e-07 PASS True
+delta 0.00055 I 6.960475267452609e-05 positive bins 342 loss 7.5921326679324195e-06 required 1.5125e-07 PASS True
+delta 0.00056 I 7.16475789198208e-05 positive bins 311 loss 3.6779835875398353e-06 required 1.568e-07 PASS True
+delta 0.00057 I 7.371379778437607e-05 positive bins 188 loss 6.229912650868143e-07 required 1.6245e-07 PASS True
+delta 0.00058 I 7.580330181099452e-05 positive bins 0 loss 0.0 required 1.682e-07 PASS False
+delta 0.00059 I 7.791598675352027e-05 positive bins 0 loss 0.0 required 1.7405e-07 PASS False

@@ -1,0 +1,4 @@
+cycle weights 1024 strict nested pairs 216064 balanced complete chains 480 weighted neighbor formula checks 10240
+no triple obstruction; graphs 29 pair-compatible triples 394437
+weighted complete chain formula checks 2000
+build exit: 127
