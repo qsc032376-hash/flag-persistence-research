@@ -1,0 +1,5 @@
+10,000 exact piecewise/sign checks passed
+C,D,S: 99909/2000000 152199/1000000 1458/15625
+threshold u: 20736/11101 1.8679398252409694 threshold v on u=0: 1152/1879 0.613092070250133
+strips: 1867 certified direction-area lower bound: 26425536583/62500000000 0.422808585328
+P4 terminal slack and quartic coefficient rational checks passed

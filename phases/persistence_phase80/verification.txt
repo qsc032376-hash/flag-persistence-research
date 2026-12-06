@@ -1,0 +1,5 @@
+400 capped-simplex instances checked against exhaustive integer lattices
+124 independent exact cell certificates reproduced
+D=200 union coverage: 63145399/80000000 0.7893174875
+10000 exact coefficient comparisons; compact interval upper bound: -84769/18000000
+All executed assertions passed; preceding analytic dependencies not independently audited.

@@ -1,0 +1,5 @@
+Actual graph states checked: 21146
+Independent exact cell integral: [3, 5, 10, 24, 6] 87452947832
+Independent exact cell integral: [3, 5, 10, 23, 6] 87452947832
+Coverage union verified: 126290821/160000000
+Finite obstruction constructions checked: 200

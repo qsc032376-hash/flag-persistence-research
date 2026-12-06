@@ -1,0 +1,10 @@
+finite graph states checked: 16504
+independently recomputed rational integral certificates: 556
+D, volume: 35 6134/8575 0.71533527696793
+D, volume: 50 464587/625000 0.7433392
+D, volume: 100 7747219/10000000 0.7747219
+ALL ASSERTIONS PASSED
+symmetry D, volume: 100 7747219/10000000 0.7747219
+symmetry D, volume: 150 9927551/12656250 0.7843990913580247
+symmetry D, volume: 200 126286813/160000000 0.78929258125
+D=100 full versus symmetry scan agrees exactly
