@@ -1,0 +1,6 @@
+4 compositions 70 independent check
+5 compositions 126 independent check
+6 compositions 210 C++ only
+7 compositions 330 C++ only
+P4 grid: 891 below lower bound: 510 not already excluded by Phase X: 0
+All checks passed.

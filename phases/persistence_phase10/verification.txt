@@ -1,0 +1,8 @@
+3 1 global 3 complete bip 3 nonbip None nonbip relaxed None
+4 3 global 10 complete bip 10 nonbip None nonbip relaxed None
+5 6 global 23 complete bip 23 nonbip 20 nonbip relaxed 21
+6 19 global 49 complete bip 49 nonbip 41 nonbip relaxed 46
+7 59 global 91 complete bip 91 nonbip 83 nonbip relaxed 92
+density threshold 389/2000 loss 0.0016548348193888415 upper 0.04372219320420998
+twin merge 1/24 131/3072 1/1024
+independent exact prefix checks 29
