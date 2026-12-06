@@ -1,0 +1,3 @@
+small fixed-cut tests: {'general_cut': 12384, 'balanced_forbidden': 12208, 'threshold_pairs': 74304, 'kept_events': 136224, 'states': 74976}
+all tests: {'general_cut': 13134, 'balanced_forbidden': 12686, 'threshold_pairs': 87968, 'kept_events': 332588, 'states': 104596}
+obstruction ratios: exact Fraction calculations completed; all assertions passed.

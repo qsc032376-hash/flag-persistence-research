@@ -1,0 +1,11 @@
+Exact certificate runs (recorded output):
+d 121/250 h None N 4000 T 3000 R 48000 upper 150896201069/3456000000000 decimal 0.04366209521672454 excluded True
+d 483/1000 h None N 4000 T 3000 R 48000 upper 302031114929/6912000000000 decimal 0.04369663121079283 excluded True
+d 241/500 h None N 10000 T 6000 R 120000 upper 15109251388793/345600000000000 decimal 0.04371889869442419 excluded True
+d 19/40 h 19/80 N 6000 T 4000 R 48000 upper 805544699531/18432000000000 decimal 0.043703596979763455 excluded True
+d 49/100 h None N 4000 T 3000 R 48000 upper 400306206491/9216000000000 decimal 0.043436003308485245 excluded True
+Robust runs (without H[W] minimum-degree correction):
+d 121/250 h None N 4000 T 3000 R 48000 robust True upper 150896201069/3456000000000 decimal 0.04366209521672454 excluded True
+d 49/100 h None N 4000 T 3000 R 48000 robust True upper 400306206491/9216000000000 decimal 0.043436003308485245 excluded True
+Independent finite verification:
+graph states 44168 robust threshold checks 64098 core checks 90288 full suffix wedge checks 1000 integer optimization checks 533890 all PASS
