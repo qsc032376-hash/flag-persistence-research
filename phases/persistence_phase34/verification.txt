@@ -1,0 +1,3 @@
+positive compositions=792; row-order formulas=1584; shuffled legal sequences=2376
+exact block DPs=118; states=57252; largest exact block=12; mixed improves both row orders=43
+all assertions passed

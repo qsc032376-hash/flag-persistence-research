@@ -1,0 +1,7 @@
+(2, 2, 1, 100, 0, 0, 2)
+(2, 3, 2, 100, 0, 0, 2)
+(3, 3, 3, 100, 0, 0, 3)
+(4, 5, 2, 100, 1, 60, 2)
+(6, 7, 4, 100, 69, 307, 2)
+(10, 12, 5, 30, 822, 2449, 4)
+PASS: 530 random full suffixes, direct triangle tests, repair, safe segregation, and prefix completion

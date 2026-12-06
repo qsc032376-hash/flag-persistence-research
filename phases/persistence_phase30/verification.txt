@@ -1,0 +1,12 @@
+Exact rational constant checks: 19 / 19
+C = 512000/363 = 1410.4683195592286
+Legal radius: 1/4000 arbitrary prefix-only radius: 1/10000
+Terminal charge coefficient: 0.23025
+Arbitrary quartic coefficient: 0.21790633608815427
+trials 120
+complete 120
+checks 11640
+independent_rank_rows 195376
+removed_suffix_edges 30937
+nonzero_cleaning 6373
+All checks passed. Finite tests are supplemental, not proof of the removal lemma or integral estimates.

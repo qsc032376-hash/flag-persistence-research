@@ -1,0 +1,8 @@
+Fprime(left) lower: 0.0036046069155030508
+Fprime(right) upper: -0.003440735028422877
+Fsecond(right) upper: -0.4578882274208264
+Fsecond tail: 7.245055089602763e-06
+Certified alpha bracket: 0.43258 0.43259
+Example guaranteed gap: 6.48069e-06
+All mixed class multisets checked: 10
+Coefficient bound grid checks: 316250

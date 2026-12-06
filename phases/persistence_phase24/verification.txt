@@ -1,0 +1,10 @@
+PASS: exact rational constant inequalities; C0 = 515490447488/3
+PASS: 3404 feasible exact-rational profile pairs; 3488 large-activation checks.
+PASS: 454 exact rational staircase integral checks; nonzero late/terminal/early-cross terms: 313/454/421.
+PASS: asymmetric envelope on 1184 feasible profiles and factorized error on 150 rational staircases.
+PASS: 1001 positive integer quadruples, n=4..14; direct triangle detection, normal suffix legality, exact loss identity.
+The shared completion is arbitrary; these finite scores are not asserted globally optimal.
+Large-size examples use the proved formula, not enumeration:
+1000 423 557 10 10 282595 2.82595e-07
+10000 4226 5574 100 100 2244054950 2.24405495e-07
+100000 42258 55742 1000 1000 21860053499500 2.18600534995e-07

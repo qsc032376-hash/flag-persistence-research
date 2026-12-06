@@ -1,0 +1,3 @@
+Independent Python set-based exact DP: 20/20 cases, both optima matched.
+Restricted-block inequality: 400/400 random legal interleavings, direct triangle scan.
+Random testing is not proof of unrestricted optimality.

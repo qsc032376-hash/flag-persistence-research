@@ -1,0 +1,4 @@
+Finite composition inequalities checked: 228
+with positive isolated class: 125 P4-face lower checks: 103
+Incident-edge lattice DP checks: 465
+Exact rational bound on coefficient: 0.0175422 (using B>0.0437272)

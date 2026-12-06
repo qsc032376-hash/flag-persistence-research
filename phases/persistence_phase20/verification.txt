@@ -1,0 +1,5 @@
+Cases: 2026
+All exact checks passed.
+Refined bound applicable: 17
+Min gap to comparison sequence: 3
+Positive refined lower bound: 8
