@@ -1,0 +1,16 @@
+Executed with Python 3 and NetworkX 3.6.1. Output excerpts (30 individual "global strict" lines omitted).
+
+$ python verify.py
+3 {'graphs': 6, 'bipartite_prefixes': 6, 'global_pair_gain': 0, 'pair_exact': 6, 'single_exact': 6, 'chains': 6, 'strict': 0, 'flow_checks': 12}
+4 {'graphs': 40, 'bipartite_prefixes': 40, 'global_pair_gain': 0, 'pair_exact': 40, 'single_exact': 40, 'chains': 372, 'strict': 0, 'flow_checks': 744}
+first strict (5, 28, 28, 12, 6, 7, 3)
+global strict 5 28 10 11 10
+5 {'graphs': 387, 'bipartite_prefixes': 375, 'global_pair_gain': 30, 'pair_exact': 375, 'single_exact': 345, 'chains': 27030, 'strict': 570, 'flow_checks': 1668}
+total {'graphs': 433, 'bipartite_prefixes': 421, 'global_pair_gain': 30, 'pair_exact': 421, 'single_exact': 391, 'chains': 27408, 'strict': 570, 'flow_checks': 2424} example (5, 28, 28, 12, 6, 7, 3)
+
+$ python verify_multi.py
+5 60
+6 120
+7 180
+
+All assertions passed.
