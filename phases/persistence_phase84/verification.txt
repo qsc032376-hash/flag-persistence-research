@@ -1,0 +1,6 @@
+Random triangle-free prefix filtrations: 1000
+Edge-event states: 107167 successful disjoint pairs: 917290 vertex marginal checks: 14066
+Exact rational reweighting checks: 1000 explicit clone checks: 60
+Variance gain constant: 143/512
+Odd-girth peeling tests: 600; degree threshold certificates: 4
+All assertions passed.

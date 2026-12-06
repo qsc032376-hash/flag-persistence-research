@@ -1,0 +1,10 @@
+Cases: 120
+Events: 76545
+Preserved pairs individually checked: 2173987
+Missing template edges total: 10789
+Bad prefix edges total: 243
+Postponed outside edges total: 1316
+Cases with Q_J < Q_H: 0
+Maximum n: 64
+Core bound rho^2 >= 49/160, Andrasfai index <=17 for tau=.34
+All assertions passed.

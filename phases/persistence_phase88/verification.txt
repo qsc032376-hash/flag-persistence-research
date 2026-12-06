@@ -1,0 +1,7 @@
+graphs 88 pairs 803 strict improvement 650 both worse 56 local maxima [] cached scores CacheInfo(hits=411, misses=1283, maxsize=None, currsize=1283)
+first obstructions [[4, 13, 9, 2, 3, 7, 7, '[(0, 1), (0, 3), (1, 2)]'], [6, 12295, 39, 1, 4, 37, 37, '[(0, 1), (0, 2), (0, 3), (3, 4), (3, 5)]'], [6, 12295, 39, 1, 5, 37, 37, '[(0, 1), (0, 2), (0, 3), (3, 4), (3, 5)]'], [6, 12295, 39, 2, 4, 37, 37, '[(0, 1), (0, 2), (0, 3), (3, 4), (3, 5)]'], [6, 12295, 39, 2, 5, 37, 37, '[(0, 1), (0, 2), (0, 3), (3, 4), (3, 5)]']]
+noncomplete graphs 77 strict ascent with connected clone fails []
+clone checks 2302 sufficient criterion holds 645 strict actual 1749 both actual worse 187 joint pair occurrences 26804 all assertions passed
+P4 lower 19/512 K1/4,3/4 upper 2351/65536 gap 81/65536
+P4 construction [(4, 7, 0.02734375), (8, 115, 0.028076171875), (16, 2074, 0.031646728515625), (32, 35812, 0.034152984619140625), (64, 596872, 0.03557634353637695), (128, 9752080, 0.03632932901382446), (256, 157693984, 0.03671599179506302), (512, 2536562752, 0.03691184613853693)]
+all insertions after prefix form triangles; all assertions passed

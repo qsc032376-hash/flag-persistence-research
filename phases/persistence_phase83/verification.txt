@@ -1,0 +1,5 @@
+Completion trials 800 original edge-event states 75687 postponed edges 1999 instances with lower completed score 4
+C5 rational degree profiles 2000; peeling tests 1000
+Recomputed equal C5 bound 105221/2560000 0.041101953125
+High minimum degree general nonbipartite upper 11156192624821/256000000000000 0.04357887744070703 repair 0.0008080202
+All assertions passed.
