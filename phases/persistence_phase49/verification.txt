@@ -1,0 +1,7 @@
+Random full suffixes: 600 retained states: 57783 stronger rectangle states: 1797
+Strictly improved over h*unsafe: 574
+Certified nonpositive cleaning bound: 79 actual nonpositive: 205
+Initial-batch tests: 503 certified nonpositive: 184
+Structured mixed batch tests: [[41, 53, 2, 2, 2, 100, 126, 10, 53, 0, -185586, -114868], [82, 106, 4, 4, 4, 200, 504, 20, 106, 0, -3032555, -1872656], [165, 211, 8, 8, 8, 400, 2016, 41, 211, 0, -49398760, -30173184]]
+Positive exchange-obstruction witnesses: [[42, 55, 1, 1, 1, 100, 55, 55, 0, 55, 12663, 79805, '15015', 8987, 0.00012663, 0.012663], [85, 112, 1, 1, 1, 200, 112, 112, 0, 112, 118915, 666624, '128520', 36378, 7.4321875e-05, 0.014864375], [171, 223, 2, 2, 2, 400, 446, 223, 0, 446, 1751856, 10604542, '1982916', 661906, 6.8431875e-05, 0.013686375], [344, 450, 2, 2, 2, 800, 900, 450, 0, 900, 15475446, 86540400, '16408800', 2662824, 3.77818505859375e-05, 0.015112740234375]]
+All assertions passed.

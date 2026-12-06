@@ -1,0 +1,7 @@
+#include <bits/stdc++.h>
+using namespace std;
+// Two directional activation coordinates per class. Integer finite-size capacity.
+long long upper(array<int,5>w, unsigned long long &states){int base[10],stride[10];long long N=1;for(int i=0;i<10;i++){base[i]=w[i%5]+1;stride[i]=N;N*=base[i];}states=N;if(N>50000000)return -1;int h=0;for(int i=0;i<5;i++)h+=w[i]*w[(i+1)%5];vector<int> dp(N);int x[10]={};for(int s=1;s<N;s++){for(int i=0;i<10;i++){if(++x[i]<base[i])break;x[i]=0;}int live=0;for(int i=0;i<5;i++)live+=(w[i]-x[i])*(w[(i+1)%5]-x[5+(i+1)%5]);int best=0;for(int i=0;i<10;i++){if(!x[i])continue;int a=i%5,other=(i+5)%10;int dc=(i<5?x[5+(a+2)%5]:x[(a+3)%5]);if(x[i]<=x[other])dc+=x[i]-1;best=max(best,dp[s-stride[i]]+dc*live);}dp[s]=best;}return h*(h+1LL)/2+dp.back();}
+int k(int i){if(!i)return 0;int j=2;while(j*(j-1)/2<i)++j;return j;}
+int bip(int p,int q){int a=p*(p-1)/2,b=q*(q-1)/2;vector<vector<int>> d(a+1,vector<int>(b+1));for(int i=a;i>=0;--i)for(int j=b;j>=0;--j){int v=0;if(i<a)v=max(v,d[i+1][j]);if(j<b)v=max(v,d[i][j+1]);d[i][j]=(p-k(i))*(q-k(j))+v;}return p*q*(p*q-1)/2+d[0][0];}
+int main(){cout<<"n,a,b,c,d,e,profile_states,upper,bip_best,gap\n";int a,b,c,d,e;while(cin>>a>>b>>c>>d>>e){int n=a+b+c+d+e;unsigned long long states;long long v=upper({a,b,c,d,e},states);int B=0;for(int p=1;p<=n/2;p++)B=max(B,bip(p,n-p));cout<<n<<','<<a<<','<<b<<','<<c<<','<<d<<','<<e<<','<<states<<','<<v<<','<<B<<','<<(v<0?0:B-v)<<endl;}}

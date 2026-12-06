@@ -1,0 +1,10 @@
+Independent direct adjacency DP and generic profile recurrence: 5 instances passed
+Exact state spaces: 690366752
+Positive live states: 53100124
+Exact instances: 26 all strictly below bipartite benchmark
+Profile states: 78522797
+Profile certificates: 309 / 347
+Combined certificates: 311 / 347
+All positive C5 compositions n=5..11 covered: 62
+Continuum numerator independently checked on equal weights at resolution 2
+Equal-weight resolution-5 bound: 16951/390625 0.04339456

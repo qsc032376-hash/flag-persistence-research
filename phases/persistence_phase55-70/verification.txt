@@ -1,0 +1,10 @@
+All dihedral representatives: 347 old certificates: 311 new: 36
+intersection_recheck.csv 15 28113904
+masks1_recheck.csv 20 90077680
+double_recheck.csv 1 24010000
+Deficit independent certificates: 36 time-profile states: 111587394 minimum gap: 24
+Near-degenerate n=20,30,40 certificates: [(20, 80), (30, 168), (40, 288)]
+Direct graph-state tests: 22517 (three profile variants per state)
+Independent exact subset DP: 5 small cases
+Random canonical repair cases: 500 offset checks: 5269 lossless DP checks: 500
+ALL ASSERTIONS PASSED

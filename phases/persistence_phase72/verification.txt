@@ -1,0 +1,8 @@
+Independent exact rational LP dual checks: 1500
+Independent time-major DP and rolling/full agreement: 24
+Actual graph states: 23677 with multiple positive charge classes: 515
+Finite orientation gap checks: 1000
+Rigidity and limiting gap rational checks: PASS
+Joint sweep box count: 8413242129 unchanged envelopes: 1135
+Path targets: 75 strict improvements: 75 time states: 2645845097 new certificates: 5 all path certified: 6
+PASS

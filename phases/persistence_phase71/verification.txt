@@ -1,0 +1,5 @@
+Independent exhaustive box/time envelope checks: 31
+Actual graph state inequalities: 15737
+Bipartite rigidity tests: 360 positive-gap checkpoints: 356
+Alpha rational bracket: 0.432 < alpha < 0.433; D signs: (0.0014987001187090419, 0.0014991761707689056) (-0.0010713177307839804, -0.001070748983800103)
+Sweep counts: {(25, 'tested'): 359, (25, 'pass'): 2, (25, 'same_mesh_new'): 1, (30, 'tested'): 776, (30, 'pass'): 46, (30, 'same_mesh_new'): 6, (35, 'tested'): 19, (35, 'pass'): 19} box visits: {25: 626805441, 30: 7786436688, 35: 4812279089} unique certified centers: 65
