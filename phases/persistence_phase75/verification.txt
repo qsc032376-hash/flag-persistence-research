@@ -1,0 +1,9 @@
+Five-vertex orders: 1560 maxima: [4, 5, 4]
+Random full-graph local constraints: 24647
+CE double-pair charging checks: 11084 ; actual double successes: 79
+Expansion and forward-movement checks: 180 ; moved nonempty: 146
+Capacity increment checks: 20000
+Strict early-delay inequality checks: 27000
+Safe relocation gain checks: 240
+Coefficient bound (exact): -1089/12500 = -0.08712
+ALL ASSERTIONS PASSED

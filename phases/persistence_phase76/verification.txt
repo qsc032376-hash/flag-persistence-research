@@ -1,0 +1,10 @@
+Density extremum: 2,000 half-grid comparisons and rational interior checks passed.
+Exact tangent witnesses: 650 canonical cells: 13
+D 30 cells 5 relative volume 1/162000 6.172839506172839e-06 above density threshold 1/162000 6.172839506172839e-06
+D 35 cells 270 relative volume 32/42875 0.0007463556851311954 above density threshold 32/42875 0.0007463556851311954
+density D 25 cells 65625 excluded 38770 volume 44874/78125
+density D 30 cells 135750 excluded 82870 volume 8057/13500
+density D 35 cells 251125 excluded 155190 volume 181988/300125
+density D 50 cells 1043750 excluded 664275 volume 157121/250000
+density D 100 cells 16675000 excluded 11022020 volume 6571197/10000000
+new centers computed 30 strict 25 activation boxes 6488956037

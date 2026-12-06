@@ -1,0 +1,6 @@
+late interval and bad-region tests: 764
+rational profile gap tests: 12300
+exact two-small matching count tests: 300
+quadratic coefficient rational grid tests: 1001
+All assertions passed.
+Exact endpoint bounds for 2.26, 2.1, and 1.87 passed.
