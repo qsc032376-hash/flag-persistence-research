@@ -59,6 +59,14 @@ c++ -std=c++17 -O3 -DN12_NAUTY -I"$n12_nauty" \
 python3 "$n12_repo/workstreams/junqi/verify_n12.py" --quotient-solver "$n12_build/quotient"
 ~~~
 
+As a control, the same executables were also run on the three connected triangle-free classes at 35–36 edges with ceiling 519. The quotient upper bounds are 520 for $K_{5,7}$, 519 for $K_{6,6}-e$, and 519 for $K_{6,6}$. The labeled checker declines the false ceiling at $K_{5,7}$ and certifies 519 in both other cases. Attainment at 520 is established by the explicit witness. To repeat the control using the preceding build directories and the standalone labeled executable:
+
+~~~sh
+"$n12_nauty/geng" -cqtl 12 35:36 "$n12_build/outer.g6"
+"$n12_build/quotient" "$n12_build/outer.g6" workstreams/junqi/n12/envelope.txt 35 36 519
+/tmp/n12-labeled "$n12_build/outer.g6" workstreams/junqi/n12/envelope.txt 35 36 519
+~~~
+
 **Recorded combined replay** (Python 3.12.14, GCC 14.2.0).
 
 ~~~
