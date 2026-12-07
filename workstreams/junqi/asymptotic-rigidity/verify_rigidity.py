@@ -188,6 +188,43 @@ def diffuse_cost():
     return {"hole_patterns": checks, "reference_order_score": ref}
 
 
+def late_fill(a, b, c, e):
+    p, q = a+c, b+e
+    small_core = list(range(a, p))
+    y, common = list(range(p, p+e)), list(range(p+e, p+q))
+    h = [(u, v) for u in range(p) for v in range(p, p+q) if u >= a or v >= p+e]
+    runs = [clique(y), [(v, w) for w in common for v in y], clique(small_core), clique(common)]
+    order = [edge for run in runs for edge in run]
+    consumed = set(h + order)
+    order.extend(edge for edge in pairs(range(p+q)) if edge not in consumed)
+    val = life_score(p+q, h, order)
+    lower = (comb(len(h)+1, 2) + p*b*comb(e, 2) + c*comb(e, 3)
+             + e*(a*b*b + c*comb(b, 2)) + a*b*comb(c, 2) + a*comb(b, 3))
+    assert val >= lower
+    return val, lower
+
+
+def late_fill_certificates():
+    val, lower = late_fill(1, 7, 1, 4)
+    fill, full = rectangle_grid(2, 11, 1, 4), rectangle_grid(2, 11, 0, 0)
+    assert (val, lower, fill, full) == (574, 574, 569, 583)
+    # Both sides of the claimed identity are polynomials of degree <=4.
+    # Five evaluations certify it; r=0 is evaluated by the same polynomial formulas.
+    for r in range(5):
+        a, b, c, e = 2*r, 16*r, r, 7*r
+        p, q = a+c, b+e
+        h = p*q - a*e
+        score = (comb(h+1, 2) + p*b*comb(e, 2) + c*comb(e, 3)
+                 + e*(a*b*b + c*comb(b, 2)) + a*b*comb(c, 2) + a*comb(b, 3))
+        upper = comb(p*q+1, 2) + q*comb(p, 3) + p*comb(q, 3)
+        assert 2*(score-upper) == r*r*(79*r*r+753*r-80)
+    val26, lower26 = late_fill(2, 16, 1, 7)
+    assert val26 == lower26 == 8127
+    return {"n13": {"order": val, "fill_first": fill, "full": full},
+            "n26": {"order": val26, "full_upper": 7751},
+            "limiting_gap_lower": str(Fraction(79, 2*26**4))}
+
+
 def stochastic_schedule():
     """Exact conditional pair laws. Each positive bucket uses independent uniform jitter."""
     masses = [Fraction(k, 8) for k in (1, 2, 3, 2)]
@@ -261,6 +298,7 @@ def run():
                              for p, q in ((2, 3), (2, 4), (3, 3))},
         "moved_matching": [moved_matching(m) for m in (2, 4, 8, 16)],
         "rectangle_loss": diffuse_cost(),
+        "late_rectangle_fill": late_fill_certificates(),
     }
 
 

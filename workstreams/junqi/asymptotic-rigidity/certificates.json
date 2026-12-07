@@ -13,6 +13,18 @@
     "extra_live_gain": 144,
     "orders": 720
   },
+  "late_rectangle_fill": {
+    "limiting_gap_lower": "79/913952",
+    "n13": {
+      "fill_first": 569,
+      "full": 583,
+      "order": 574
+    },
+    "n26": {
+      "full_upper": 7751,
+      "order": 8127
+    }
+  },
   "moved_matching": [
     [
       2,
