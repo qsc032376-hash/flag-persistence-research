@@ -1,0 +1,6 @@
+equal side, holes [0,2688]/12000, upper 52171688000/1198080000000
+worst hole interval [2670,2688]/12000
+all smaller sides [0,.5], holes [480,2688]/12000, mesh 120, blocks 260, upper 3267180597551000/74880000000000000
+worst smaller side [434,435]/1000, holes [480,510]/12000
+all smaller sides [0,.5], holes [240,480]/12000, mesh 240, blocks 600, upper 7550680656244400/172800000000000000
+worst smaller side [434,435]/1000, holes [240,252]/12000
