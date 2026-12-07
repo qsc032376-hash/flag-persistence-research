@@ -1,0 +1,10 @@
+Actual container outputs:
+experiment.py: feasible comparisons 1871; strict exact separations 58; good-support gains (float only) 0.
+Strongest linear gap 41/2500, a=27/50,x=41/100,y=1/20,D=1/125,L=3/100.
+Old linear feasible 7371/20000; old quadratic feasible 3601/10000; new dual 7043/20000.
+critical.py: feasible 3800 point separations 0 box separations 0.
+node verify.js:
+{"n":3,"graphs":6,"states":18,"cuts":54,"checked":9,"duals":72}
+{"n":4,"graphs":46,"states":590,"cuts":4058,"checked":334,"duals":2672}
+{"n":5,"graphs":433,"states":42734,"cuts":636218,"checked":25949,"duals":207592}
+All finite assertions passed. No global integral certificate computed.
