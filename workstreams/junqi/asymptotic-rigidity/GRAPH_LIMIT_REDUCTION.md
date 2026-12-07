@@ -29,7 +29,7 @@ Define
 $$
  A(W,S,r)=\int_{S^c}\!\int W(e)\,1_{c_{J_f}(e)=0}\,de\,df .
 $$
-Here $de,df$ are independent ordered-pair Lebesgue measures. The integrals also include both orientations within the symmetric domains.
+Here $de,df$ are independent ordered-pair Lebesgue measures. The integrals also include both orientations within the symmetric domains. Order optimizations may use an atomless extension of the prefix's vertex space. Equivalently use the fixed representative with an extra independent uniform coordinate at each vertex, leaving $W$ constant in that coordinate. Indeed equivalent graphons admit a coupling of their vertex spaces under which the two prefix functions agree on almost every pair of coupled points. Given a vertex of the specified representative, its coupled vertex can be sampled from the disintegrated coupling using that extra coordinate. Pull the entire decorating kernel back this way. Thus restriction to one unextended, possibly twin-free presentation is unnecessary.
 
 **Theorem 2 (exact optimization at fixed prefix limit).**
 $$

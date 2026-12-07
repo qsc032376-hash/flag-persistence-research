@@ -1,0 +1,58 @@
+{
+  "clone": {
+    "path": 9,
+    "star": 7
+  },
+  "incidence_states": {
+    "2+3": 1024,
+    "2+4": 32768,
+    "3+3": 32768
+  },
+  "inversion_check": {
+    "extra_betti_gain": 0,
+    "extra_live_gain": 144,
+    "orders": 720
+  },
+  "moved_matching": [
+    [
+      2,
+      144,
+      144,
+      0
+    ],
+    [
+      4,
+      2320,
+      2192,
+      128
+    ],
+    [
+      8,
+      37568,
+      34496,
+      3072
+    ],
+    [
+      16,
+      605952,
+      548608,
+      57344
+    ]
+  ],
+  "rectangle": {
+    "cubic_prediction": 902,
+    "fill": 912,
+    "full": 1133
+  },
+  "rectangle_loss": {
+    "hole_patterns": 4096,
+    "reference_order_score": 1989
+  },
+  "stochastic_schedule_N_squared": {
+    "filled": "847/8192",
+    "old": "409/8192",
+    "promoted": "125/1024",
+    "support_excess": "9/64"
+  },
+  "support_excess_rational_margin": "49730568499/339000000000000000"
+}

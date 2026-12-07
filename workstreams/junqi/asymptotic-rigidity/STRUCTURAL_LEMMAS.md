@@ -7,7 +7,15 @@ $$
  Q_n-Q_H\ge I+(T-Q_H),\qquad M_n(\mathbb F)-P\ge I_{\rm cyc}
  \ge I-(n-1)\binom n2 .                                      \tag{1}
 $$
-Indeed insert each free edge in original order just after its free predecessors. At a swap with a preceding legal edge $f$, that edge's old witness persists, and the free edge $e$ cannot acquire a witness. The difference of middle live counts is one plus the number of previously live edges killed by $f$. For Betti numbers it is the free cycle increment plus the kernel dimension of the map on $H_1$ on inserting $f$, by injection at a free insertion and surjection at a legal one. Legal insertions never join components, so the free cycle increment is exactly the connectivity indicator in the preceding free graph. At most $n-1$ free edges are component merges. After sorting $T$ counts only original edges in the full free prefix, proving (1). In particular every Betti maximizing order places all cycle-creating free edges ahead of every *earlier-in-time candidate inversion* (equivalently no legal edge precedes any such free edge). Each crossed legal edge must also induce an injection at the comparison stage for equality. At leading order, a deficit $o(n^4)$ allows only $o(n^4)$ inversions, uniformly over fields.
+Indeed insert each free edge in original order just after its free predecessors. At a swap with a preceding legal edge $f$, that edge's old witness persists, and the free edge $e$ cannot acquire a witness. The difference of middle live counts is one plus the number of previously live edges killed by $f$. For Betti numbers it is the free cycle increment plus the kernel dimension of the map on $H_1$ on inserting $f$, by injection at a free insertion and surjection at a legal one. Legal insertions never join components, so the free cycle increment is exactly the connectivity indicator in the preceding free graph. At most $n-1$ free edges are component merges. After sorting $T$ counts only original edges in the full free prefix, proving (1). In particular every Betti maximizing order has no legal edge preceding a cycle-creating free edge. Each crossed legal edge must also induce an injection at the comparison stage for equality. At leading order, a deficit $o(n^4)$ allows only $o(n^4)$ inversions, uniformly over fields.
+
+Let $H_f$ be the free graph and $h=|H_f|$. If $m$ legal edges occur in the first $h$ positions, there are also $m$ later free edges. At least $(m-n+1)_+$ of the latter close cycles in the preceding free graph. Therefore
+$$
+ m(m-n+1)_+\le M_n(\mathbb F)-P,\qquad
+ |E(G_h)\mathbin{\triangle}E(H_f)|=2m
+ \le 2(n-1)+2\sqrt{M_n(\mathbb F)-P}.
+$$
+In an exact maximizing order every free edge after the first legal one is a bridge of the **final** free graph: from that first legal insertion onward all free edges merge components, so none can acquire an alternate path via the subsequent forest of merges. Thus every nonbridge free edge occurs before the first legal edge. In particular, if the maximizing free graph is bridgeless, the order actually visits it. For a near-maximizing Betti sequence with $o(n^4)$ deficit the actual stage $G_h$ and the free graph have the same cut limits and differ by $o(n^2)$ edits. This conclusion applies even if the original order starts interleaving the two insertion types early.
 
 If $k$ free insertions lie outside a designated $H$, the entire free-edge block may be designated after sorting. Sorting within the suffix weakly increases $Q_H$ because a free insertion kills no original edges and the two states differ only in the middle. The $k$ extra originals then earn at least $k(k+1)/2$ during their own block. Thus $Q_n-Q_H\ge k(k+1)/2$. This statement allows arbitrary suffixes of $H$.
 
@@ -58,3 +66,34 @@ $$
  L_k(\lambda)=\max\{D/k^4+\lambda\Sigma/k^3\}.
 $$
 For $k\ge4$, $L_k\le C(\lambda)\le U_k$ and $U_k-L_k\le(3/4+\lambda/2)/k$. The upper inequality samples $k$ vertices from an attaining decoration: each credited disjoint pair still succeeds and the triple indicator is exact. For the lower inequality blow up every vertex into equal independent classes and expand each pair into its full block in order before appending within-class edges. All successful disjoint pairs lift and every triple from three distinct classes has its original pattern. The error uses $D/(k)_4\le1/8$, $\Sigma/(k)_3\le1/6$ and $1-(k)_j/k^j\le\binom j2/k$. This is a convergent hierarchy of finite optimizations. It supplies no uniform derivative bound at zero without an additional inequality.
+
+## 4. Closure prices after filling the support
+
+The exact support formula permits the closure dual on a **binary support with nonuniform original-edge weights**. In the notation of that theorem, at complement mass $j$ let $x$ indicate the inserted pairs outside $S$, and $y$ the pairs in $S$ with positive current codegree. Write $q_W=\int_S Wy$. For an original-support pair $uv$ having tag $y_{uv}=0$, almost every third vertex fails to witness a completed triangle. This statement holds simultaneously almost everywhere on triples, by integrating the nonnegative witness indicator over such pairs. It gives the next constraints, with all pair and triple integrals in the ordered convention.
+
+Let $K$ consist of measurable symmetric box variables $x$ on $S^c$ and $y$ on $S$, satisfying $x_{uv}\le y_{uz},y_{vz}$ a.e. when $uv\notin S$ and $uz,vz\in S$. For $\lambda>0$ and any nonnegative integrable $\mu(u,v,z)$ supported on $uv\in S$, $uz,vz\notin S$, set
+$$
+ U(\lambda,\mu)=\sup_K\left\{\int_{S^c}x-\lambda\int_S Wy+
+   \int\mu(u,v,z)(1-x_{uz}-x_{vz}+y_{uv})\right\}.
+$$
+The one-suffix inequalities put the actual state in $K$; its two-suffix triangles give $x_{uz}+x_{vz}\le1+y_{uv}$. Consequently $j-\lambda q_W\le U(\lambda,\mu)$. For fixed data the supremum is unchanged by restricting $K$ to indicators: common uniform thresholding preserves all implications and recovers the objective in expectation. For $\mu=0$ this gives the weighted witness-closure price. Indeed for a dead set $D\subset S$ the best inserted set consists of every complement pair $uv$ satisfying
+$$
+ \int S(u,z)S(v,z)\big(2-1_D(u,z)-1_D(v,z)\big)\,dz=0 .
+$$
+Thus the price is the supremum of this eligible mass less $\lambda\int_D W$. Nonzero multipliers impose an additional charge for triangles using just one support edge. These are continuum counterparts of [XLIII](../../../lean/FlagPersistenceLean-XLIII/README-XLIII.md) and [XLIV](../../../lean/FlagPersistenceLean-XLIV/README-XLIV.md). For step data and step multipliers, averaging the box variables on pair cells preserves all linear inequalities and the objective, giving a finite LP; thresholding the averaged solution also supplies whole-cell indicators for the remaining closure problem.
+
+For any set of chosen prices and multipliers, integrating the live mass in the support theorem gives
+$$
+ 4 V_W\le \tau^2/2+\tau(s-\tau)+
+ \int_0^{1-s}\!\left[\tau-\max\!\left(0,\sup_{\lambda,\mu}
+                \frac{j-U(\lambda,\mu)}{\lambda}\right)\right]_+dj .
+$$
+In particular the relevant codegrees and the set of two-suffix constraints are those of the support; the loss charged to a covered pair is its original prefix weight. In the indicator case the measure of oriented triples eligible for $\mu$ is $2\sigma$, tying this dual to the variance and edit identities above. The integral relaxes compatibility of optimal dead sets at successive times. No uniform strict bound from the prices for all deterministic supports has been established.
+
+## 5. A biclique continuation deficit
+
+For a specified interleaving at a complete prefix, write $a,b$ for current numbers of nonisolated vertices in the parts of sizes $P,Q$, and $r_i,r_j$ for the minimum feasible numbers at these internal edge counts. The gap between the actual live count and the maximal count for this interleaving, in the direction of loss, is exactly
+$$
+ (a-r_i)(Q-b)+(b-r_j)(P-r_i).
+$$
+This follows by subtracting $(P-a)(Q-b)$ from $(P-r_i)(Q-r_j)$. Sum over slots and add the nonnegative gap between the optimized interleaving and the clique reward for the specified interleaving. This decomposes the entire finite suffix deficit. In particular if the normalized loss tends to zero, for every fixed $\epsilon>0$ the number of slots with $a-r_i\ge\epsilon n$ and $Q-b\ge\epsilon n$ is $o(n^2)$, and likewise with the parts exchanged. This gives a near-equality statement on the actual internal degrees of activation even without uniqueness of the optimal interleaving.
