@@ -1,0 +1,26 @@
+Actual compiled verifier output:
+3 graphs=6 states=18 cuts=54 blocks=21 strict_joint=0 positive_missing=0 strict_states=0 pair_bound_gain=0 threshold_checks=225 threshold_gain=0 threshold_positive=0 max_normalized_gain=0 witness=0,0,0,0
+4 graphs=46 states=590 cuts=4058 blocks=1162 strict_joint=0 positive_missing=0 strict_states=0 pair_bound_gain=48 threshold_checks=9790 threshold_gain=84 threshold_positive=0 max_normalized_gain=0 witness=0,0,0,0
+5 graphs=433 states=42734 cuts=636218 blocks=129877 strict_joint=160 positive_missing=160 strict_states=160 pair_bound_gain=688 threshold_checks=1041215 threshold_gain=5284 threshold_positive=0 max_normalized_gain=0.0362935 witness=7,832,1,30
+6 graphs=2768 states=1024494 cuts=31070778 blocks=5330702 strict_joint=3430 positive_missing=970 strict_states=3430 pair_bound_gain=34198 threshold_checks=40950780 threshold_gain=98524 threshold_positive=0 max_normalized_gain=0.0658824 witness=126,384,1,62
+
+Actual branch scan:
+best 8.53181718143178e-06 params ['47/100', '9/20', '9/20', '7/250', '8/125', '8/25', '41/100'] old 0.2816994746723017 new 0.2816909428551203
+best 1.4934841349443016e-05 params ['53/100', '9/20', '9/20', '1/200', '3/125', '1/5', '27/100'] old 0.2916699803654822 new 0.29165504552413274
+best 1.816774253054224e-05 params ['51/100', '23/50', '23/50', '7/250', '11/200', '37/100', '19/50'] old 0.27816956611740934 new 0.27815139837487884
+feasible exact old 570 strict 5
+
+Actual local cover search:
+False 97/250 True 141 71 0.3879857425421226 []
+False 387/1000 True 307 154 0.386997375727095 []
+False 193/500 False 134 61 0.3859808051393663 [('0001010100100100', 0.3860240403892, (Fraction(9, 32), Fraction(41, 256)), (Fraction(37, 128), Fraction(83, 512)))]
+True 97/250 True 141 71 0.3879857425421226 []
+True 387/1000 True 307 154 0.386997375727095 []
+True 193/500 False 134 61 0.3859808051393663 [('0001010100100100', 0.3860240403892, (Fraction(9, 32), Fraction(41, 256)), (Fraction(37, 128), Fraction(83, 512)))]
+
+Actual standard library replay:
+exact full-branch separation 16922234397991365153/60834240906314157500 11771220297158635309012928976155326367/42319471934827240000000000000000000000 gap 1.816774253054224e-05
+strict threshold separation: old+both products feasible, threshold upper 709/10000
+complete cover replay 307 154 max 18375871197818665571390354157807/47483193298905117211993437500000 0.386997375727095
+PASS (no numerical optimizer imported)
+The .387 result is identical for both old and new modes. No new global upper constant.
