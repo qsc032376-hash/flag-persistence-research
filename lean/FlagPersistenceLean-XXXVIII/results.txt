@@ -1,0 +1,12 @@
+python3 verify_quotient.py
+3 6 18 18 (1.0, 1, 4, 4, 1)
+4 40 572 234 (4.571428571428571, 1, 32, 7, 3)
+5 387 42144 8395 (46.54545454545455, 1, 512, 11, 6)
+6 2335 981760 126527 (32.0, 510, 128, 4, 8)
+
+python3 sample_larger.py
+7 24 42496 1512 (157.53846153846155, 1385937, 2048, 13, 20)
+8 12 462848 7209 (215.57894736842104, 220058041, 4096, 19, 20)
+
+Columns: n, prefixes, raw subset states, quotient states, largest observed compression example (raw/quotient, H bitmask, raw states, quotient states, exact suffix objective).
+All assertions passed.

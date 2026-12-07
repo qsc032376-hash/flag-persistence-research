@@ -1,0 +1,23 @@
+Executed with C++17 -O3, Python standard library. Main runs (summary lines, per-bin details omitted):
+RESULT 7/2000 206767/500000000 rows 87 boxes 296074485 area 9.407391240672902e-06 area_lower 9407391 required 6.125e-06 PASS True
+RESULT 177/50000 421399/1000000000 rows 75 boxes 234428270 area 6.28491353330604e-06 area_lower 6284913 required 6.2658e-06 PASS True
+RESULT 179/50000 42933/100000000 rows 49 boxes 191644843 area 1.3412079161365223e-06 area_lower 1341207 required 6.4082e-06 PASS False
+RESULT 9/2500 10833/25000000 rows 28 boxes 175792463 area 3.492641331742393e-07 area_lower 349264 required 6.48e-06 PASS False
+RESULT 361/100000 435321/1000000000 rows 6 boxes 165626236 area 1.0102974755317544e-08 area_lower 10102 required 6.51605e-06 PASS False
+Trial .00362:
+RESULT 181/50000 218663/500000000 rows 0 boxes 159222940 area 0.0 area_lower 0 required 6.5522e-06 PASS False
+PASS above tests late area alone against delta^2/2, not the global case inequalities.
+global_check.py:
+case 1 lower deficit 9407391/1000000000000 9.407391e-06
+case 2 lower deficit 12409913/1000000000000 1.2409913e-05
+case 3 lower deficit 7607007/1000000000000 7.607007e-06
+case 4 lower deficit 844683/125000000000 6.757464e-06
+case 5 lower deficit 1630221/250000000000 6.520884e-06
+early floor 30782 target 130321/20000000000 all cases pass
+verify.cpp:
+3 6 18 15 3
+4 46 298 171 18
+5 433 6103 5961 88
+6 6221 185531 127008 563
+7 139721 8596031 8533581 3328
+All assertions passed.
