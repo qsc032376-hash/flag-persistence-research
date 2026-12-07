@@ -1,0 +1,41 @@
+{
+  "extremal_constructions": 2655,
+  "graphs": [
+    {
+      "n": 1,
+      "nearest_cuts": 1,
+      "rational_cut_tests": 5,
+      "triangle_free_graphs": 1
+    },
+    {
+      "n": 2,
+      "nearest_cuts": 2,
+      "rational_cut_tests": 50,
+      "triangle_free_graphs": 2
+    },
+    {
+      "n": 3,
+      "nearest_cuts": 13,
+      "rational_cut_tests": 875,
+      "triangle_free_graphs": 7
+    },
+    {
+      "n": 4,
+      "nearest_cuts": 47,
+      "rational_cut_tests": 25625,
+      "triangle_free_graphs": 41
+    },
+    {
+      "n": 5,
+      "nearest_cuts": 871,
+      "rational_cut_tests": 0,
+      "triangle_free_graphs": 388
+    },
+    {
+      "n": 6,
+      "nearest_cuts": 7634,
+      "rational_cut_tests": 0,
+      "triangle_free_graphs": 5789
+    }
+  ]
+}
