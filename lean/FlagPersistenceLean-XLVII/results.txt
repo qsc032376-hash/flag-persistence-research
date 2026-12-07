@@ -1,0 +1,7 @@
+n=4 cases=1 cumulative=1 fill_equal=1 formula_equal=1
+n=5 cases=2 cumulative=3 fill_equal=3 formula_equal=3
+n=6 cases=7 cumulative=10 fill_equal=10 formula_equal=10
+n=7 cases=10 cumulative=20 fill_equal=20 formula_equal=20
+DIFF 4 4 1 3 exact 150 fill 150 formula 149
+DIFF 4 4 2 3 exact 135 fill 135 formula 133
+n=8 cases=22 cumulative=42 fill_equal=42 formula_equal=40

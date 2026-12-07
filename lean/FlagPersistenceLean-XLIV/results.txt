@@ -1,0 +1,10 @@
+Exact integral results (original full price list, retained nonredundant supporting lines supplied in multipliers.json):
+[6, 13, 18, 3] edges [(0, 1), (1, 2)] h 39/200 old_lower 43745124196618 new_upper 43688040390835 separation True
+[11, 13, 12, 1, 3] edges [(0, 1), (1, 2), (2, 3), (3, 4)] h 157/800 old_lower 43808127077342 new_upper 43631225491676 separation True
+Third exploratory candidate not certified (fine integration timed out).
+Old lower is a bound on the OLD RELAXATION, not Q*.
+Finite verification: OPENBLAS_NUM_THREADS=1 python verify.py
+3 6 18 30 15 1 (3, 1, '1', '2', '1', '1')
+4 46 590 230 108 2 (4, 1, '2', '5', '3', '3')
+5 433 42734 2165 1103 4 (5, 20, '2', '8', '4', '4')
+All assertions passed.
