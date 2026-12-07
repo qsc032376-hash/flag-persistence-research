@@ -58,11 +58,18 @@ def legal(*colors):
     return not originals or max(originals) <= max((c for c in colors if c >= 0), default=-1)
 
 
-def columns(m, k):
+def columns(m, k, track_defect=False):
     """All distinct columns for the disjoint-pair LP (3), exchanging labels."""
     edges, triangles = triples(k)
     pairs = list(combinations(range(len(edges)), 2))
     disjoint = [(a, b) for a, b in pairs if set(edges[a]).isdisjoint(edges[b])]
+    triangle_partners = []
+    if track_defect:
+        if k < 6:
+            raise ValueError("disjoint triple moments require six vertices")
+        vertex_sets = list(map(set, combinations(range(k), 3)))
+        triangle_partners = [(a, b) for a, b in combinations(range(len(triangles)), 2)
+                             if vertex_sets[a].isdisjoint(vertex_sets[b])]
     colors = range(-m, m + 1)
     assigned = [0] * len(edges)
     completed = [[t for t in triangles if max(t) == i] for i in range(len(edges))]
@@ -75,8 +82,14 @@ def columns(m, k):
                 ca, cb = assigned[a], assigned[b]
                 match[ca, cb] += 1
                 match[cb, ca] += 1
-            yield (tuple(counts[c] for c in colors),
+            col = (tuple(counts[c] for c in colors),
                    tuple(match[orig, c] for orig in range(-m, 0) for c in colors))
+            if track_defect:
+                one = [sum(assigned[e] < 0 for e in t) == 1 for t in triangles]
+                # Ordered disjoint triples, after first forgetting vertex order within a triple.
+                both = 2 * sum(one[a] and one[b] for a, b in triangle_partners)
+                col += (sum(one), both)
+            yield col
             return
         for c in colors:
             assigned[i] = c
@@ -86,19 +99,26 @@ def columns(m, k):
     return Counter(visit(0))
 
 
-def lp_system(m, k, tau, states):
+def lp_system(m, k, tau, states, one_edge_frequency=None):
     """Integer coefficients except for the exact objective. Columns are scaled counts."""
     edges = comb(k, 2)
     partners = comb(k - 2, 2)
     freq = tau / m
     rows_rhs = [Q(1)] + [edges * freq] * m + [Q(0)] * (m * (2*m + 1))
     coeffs, objectives = [], []
-    for hist, matches in states:
+    if one_edge_frequency is not None:
+        triples_count = comb(k, 3)
+        rows_rhs += [triples_count * one_edge_frequency,
+                     triples_count * comb(k - 3, 3) * one_edge_frequency**2]
+    for column in states:
+        hist, matches = column[:2]
         rows = [1, *hist[:m]]
         rows += [Q(count) - partners * freq * hist[i % len(hist)]
                  for i, count in enumerate(matches)]
         suffix = sum((m-i) * hist[m + i] for i in range(m + 1))
         obj = tau**2 / 8 + freq * suffix / (4 * edges)
+        if one_edge_frequency is not None:
+            rows.extend(column[2:])
         coeffs.append(rows)
         objectives.append(obj)
     return coeffs, rows_rhs, objectives
@@ -135,8 +155,8 @@ if __name__ == "__main__":
     record = {"finite_clock_checks": finite_clock(), "nearest_cut": nearest_witness(),
               "palette": palette_checks()}
     path = Path(__file__).resolve().with_name("ordered_lp_dual.json")
-    if path.exists():
-        data = json.loads(path.read_text())
-        record["LP"] = certificate(data["bins"], data["vertices"], Q(data["original_density"]),
-                                   list(map(Q, data["dual"])))
+    data = json.loads(path.read_text())
+    record["LP"] = certificate(data["bins"], data["vertices"], Q(data["original_density"]),
+                               list(map(Q, data["dual"])))
+    assert record["LP"] == data
     print(json.dumps(record, indent=2))
