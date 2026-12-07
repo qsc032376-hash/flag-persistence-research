@@ -1,0 +1,21 @@
+{
+  "checked": {
+    "bad_pairs": 61,
+    "convex_eliminations": 1006,
+    "earliest_births": 4312,
+    "global_core_schedules": 374,
+    "global_inactive_eliminations": 158,
+    "global_witness_eliminations": 3,
+    "independent_sets": 1235,
+    "schedules": 373
+  },
+  "exact_sparsification": {
+    "global_core_schedules": 509,
+    "global_inactive_eliminations": 139,
+    "global_witness_eliminations": 3
+  },
+  "five_type_scores": [
+    "12/625",
+    "16/625"
+  ]
+}
