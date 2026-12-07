@@ -1,0 +1,21 @@
+Actual completed certificate summary:
+python certify.py .0036 128 10
+RESULT 9/2500 10833/25000000 rows 50 boxes 36774291 area 1.142113968684299e-05 area_lower 11421139 required 6.48e-06 PASS True
+python certify.py .00374 256 5
+RESULT 187/50000 461713/1000000000 rows 45 boxes 94143942 area 1.0756482631729815e-06 area_lower 1075648 required 6.9938e-06 PASS False
+python certify.py .00376 256 5
+RESULT 47/12500 116459/250000000 rows 20 boxes 81269495 area 1.0598306557316622e-07 area_lower 105983 required 7.0688e-06 PASS False
+PASS refers to late area alone, not combined global coverage. Both False rows contribute positive certified area.
+global_check.py:
+1 lower 11421139/1000000000000 1.1421139e-05
+2 lower 758643/100000000000 7.58643e-06
+3 lower 7134313/1000000000000 7.134313e-06
+4 lower 7103889/1000000000000 7.103889e-06 early 35089
+target 7103889/1000000000000 all cases pass
+verify.cpp corrected enumeration:
+3 6 18 54 9 0 0
+4 46 590 4058 334 168 168
+5 433 42734 636218 25949 19878 18348
+6 2768 1024494 31070778 979884 883788 806028
+All assertions passed.
+Additional unsuccessful late area trials .00377,.00378,.00379 at 256 cells, step .005: zero successful intervals.
