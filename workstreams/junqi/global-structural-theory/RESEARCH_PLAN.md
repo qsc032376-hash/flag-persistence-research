@@ -1,6 +1,6 @@
 # Unrestricted asymptotic persistence
 
-The starting point is the Junqi asymptotic-rigidity branch at 4f11787, synchronized with main through bc277fa (LVI). The question is whether the all-fields asymptotic unrestricted optimum equals the restricted biclique coefficient, and whether near-attainment forces a biclique of the optimal split.
+The starting point is the Junqi asymptotic-rigidity branch at 4f11787, initially synchronized with main through bc277fa (LVI). The last synchronization incorporated cad7185 (LVIII). The question is whether the all-fields asymptotic unrestricted optimum equals the restricted biclique coefficient, and whether near-attainment forces a biclique of the optimal split.
 
 | Program | Mathematical test | Record |
 |---|---|---|
