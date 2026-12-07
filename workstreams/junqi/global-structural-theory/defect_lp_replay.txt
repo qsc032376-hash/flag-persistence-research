@@ -1,0 +1,2 @@
+matching primal on 6 columns
+columns=357, labeled_colorings=444771, upper=61/1944

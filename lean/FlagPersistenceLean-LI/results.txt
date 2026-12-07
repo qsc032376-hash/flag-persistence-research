@@ -1,0 +1,30 @@
+Executed actual runs:
+Before adding support multiplier:
+.0043 64 20: rows 0 boxes 5305986 area_lower 0
+.0043 256 5: rows 0 boxes 69776223 area_lower 0
+.00424 256 5: rows 0 boxes 74475546 area_lower 0
+After adding support multiplier:
+.00424 256 5: rows 146 boxes 334213629 area_lower 36152181
+.0044 64 20: rows 13 boxes 13739971 area_lower 1347233
+.0045 64 20: rows 0 boxes 10536159 area_lower 0
+.0046 64 20: rows 0 boxes 8888696 area_lower 0
+.0047 64 20: rows 0 boxes 8301939 area_lower 0
+.0044 128 10: I=0.000606396 rows 52 boxes 70217231 area_lower 13573391
+.00445 128 10: I=0.000618086 rows 44 boxes 55070492 area_lower 7368279
+.0045 128 10: I=0.000629879 rows 34 boxes 47007032 area_lower 3201640
+.00455 256 5: I=0.000641776 rows 75 boxes 176529715 area_lower 4797610
+.0046 256 5: I=0.000653776 rows 47 boxes 149652903 area_lower 1119910
+.00465 256 5: timed out, no result credited.
+global_check.py:
+case 1 loss 13573391/1000000000000 1.3573391e-05
+case 2 loss 14533921/1000000000000 1.4533921e-05
+case 3 loss 11533447/1000000000000 1.1533447e-05
+final 10644369/1000000000000 1.0644369e-05 early 64369
+upper 0.045366381570503586
+verify.cpp:
+n graphs states cuts checked strict_new_vs_L strict_new_vs_XLIX support_tests strict_support_vs_running_old
+3 6 18 54 9 0 0 576 0
+4 46 590 4058 334 0 0 21376 0
+5 433 42734 636218 25949 0 5640 1660736 3360
+6 2768 1024494 31070778 979884 0 35520 62712576 14520
+All assertions passed.
