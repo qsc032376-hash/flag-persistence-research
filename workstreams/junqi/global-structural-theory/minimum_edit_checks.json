@@ -37,5 +37,10 @@
       "rational_cut_tests": 0,
       "triangle_free_graphs": 5789
     }
-  ]
+  ],
+  "path_trap": {
+    "improved_cost": 4,
+    "initial_cost": 5,
+    "maximum_degree": 2
+  }
 }

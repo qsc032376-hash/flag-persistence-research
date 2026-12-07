@@ -25,6 +25,8 @@ Consequently the total internal edges incident to $W$ satisfy the same upper bou
 
 Another consequence limits vertices close to a single-vertex tie. In either side let $S=\{v:g_v\le t\}$, $t\ge0$. Every independent subset $J$ of $S$ has size at most $t+1$ by (2). Each neighborhood in $H[S]$ is independent, so $2e_H(S)\le |S|(t+1)$. Applying (2) to $S$ itself gives $|S|\le3(t+1)$. At $t=0$ such vertices form a clique by the two-element test and there are at most two on each side.
 
+**Strict local traps of linear radius.** Let $H$ be the six-vertex path with edges $03,05,12,14,23$ and take $A=\{0,1\}$. The edit cost is 5. Switching $0,3,5$ gives cost 4. The disagreement graph has maximum degree 2. In the uniform blow-up by $r$ clones per vertex, the two costs scale to $5r^2$ and $4r^2$, and the disagreement maximum degree is $2r$. Therefore every nonempty simultaneous switch of size $s<2r$ increases cost by at least $s(6r-s-4r)>0$. Even testing all switches of size less than one third of the vertices can leave a cut a positive normalized distance in objective from the minimum.
+
 If $k=o(n^2)$ and another cut has cost at most $k+u$, the two colorings can be oriented to differ on at most $2(2k+u)/n$ vertices. Indeed $s\le n/2$ after exchange and $s(n-s)\le 2k+u$ by the triangle inequality for symmetric difference. Pure minimum-edit cuts need not be unique when the distance is macroscopic.
 
 ## 2. Asymmetric internal-edge concentration

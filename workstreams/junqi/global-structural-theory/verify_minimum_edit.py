@@ -94,6 +94,18 @@ def check_graph(rows):
     return count, fractional
 
 
+def local_trap():
+    edges = {(0, 3), (0, 5), (1, 2), (1, 4), (2, 3)}
+    all_pairs = set(combinations(range(6), 2))
+    def residual(part):
+        return edges ^ {e for e in all_pairs if (e[0] in part) != (e[1] in part)}
+    old = residual({0, 1})
+    new = residual({1, 3, 5})
+    maximum_degree = max(sum(v in edge for edge in old) for v in range(6))
+    assert (len(old), len(new), maximum_degree) == (5, 4, 2)
+    return dict(initial_cost=len(old), improved_cost=len(new), maximum_degree=maximum_degree)
+
+
 def run():
     totals = []
     for n in range(1, 7):
@@ -129,7 +141,7 @@ def run():
                     candidates.append(x*y+side*(a+b-side)-2*boundary_disagreements)
                 assert min(candidates) == a*t+s*t
                 sharp += 1
-    return dict(graphs=totals, extremal_constructions=sharp)
+    return dict(graphs=totals, extremal_constructions=sharp, path_trap=local_trap())
 
 
 if __name__ == "__main__":
