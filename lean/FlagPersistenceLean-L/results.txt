@@ -1,0 +1,20 @@
+Executed C++/Python certificates (summary, PASS refers to late area alone):
+.004 128 10: I=0.000516578 rows=54 boxes=38133448 area_lower=17392354 PASS True
+.0041 128 10: I=0.000538416 rows=35 boxes=29568507 area_lower=4897181 PASS False
+.00418 256 5: I=0.000556182 rows=62 boxes=101477552 area_lower=3125191 PASS False
+.0042 256 5: I=0.000560665 rows=50 boxes=93538082 area_lower=1440016 PASS False
+.00422 256 5: I=0.000565164 rows=35 boxes=86024802 area_lower=504747 PASS False
+.00423 256 5: I=0.00056742 rows=24 boxes=80383452 area_lower=195454 PASS False
+.004235 256 5: I=0.000568549 rows=16 boxes=78961047 area_lower=73975 PASS False
+.00424 256 5: I=0.000569679 rows=0 boxes=75911829 area_lower=0 PASS False
+.00425 256 5: I=0.000571943 rows=0 boxes=75586563 area_lower=0 PASS False
+global_check.py:
+case 1 loss 8696177/500000000000 1.7392354e-05
+case 2 loss 5583731/500000000000 1.1167462e-05
+case 3 loss 1857841/200000000000 9.289205e-06
+case 4 loss 1829863/200000000000 9.149315e-06
+case 5 loss 9070441/1000000000000 9.070441e-06
+final 3607123/400000000000 9.0178075e-06 early 50195
+upper 0.04536800813200359
+Finite bilateral checks: 433 graphs, 42734 states, 636218 cuts, 25949 nonempty-support cases, 1530 strict improvements, max gain .25 edge.
+Finite surplus checks: same census, 207592 inequalities, 5640 strict linear improvements.
