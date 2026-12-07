@@ -2,7 +2,7 @@
 import argparse
 import json
 from functools import lru_cache
-from itertools import combinations
+from itertools import combinations, permutations
 from math import comb
 from pathlib import Path
 
@@ -156,6 +156,55 @@ def small_construction():
                 split_scores=restricted, sc_e_ceiling=ceiling, order=order, live_counts=live)
 
 
+def exhaustive_four_vertices():
+    pairs = list(combinations(range(4), 2))
+    count = 0
+    for mask in range(1 << len(pairs)):
+        h = [e for i, e in enumerate(pairs) if mask >> i & 1]
+        if any(all(e in h for e in combinations(v, 2)) for v in combinations(range(4), 3)):
+            continue
+        suffix = [e for e in pairs if e not in h]
+        brute = max(sum(replay(4, h, h+list(order))) for order in permutations(suffix))
+        assert solve(4, h)[0] == brute
+        count += 1
+    return count
+
+
+def test_normal_construction():
+    # A nontrivial connector block, several private vertices and both core sides.
+    left, centers, common, other, right = [0, 1, 2], [3, 4, 5, 6], [7, 8], [9, 10], [11, 12]
+    groups = [left, centers, common, other, right]
+    original = {tuple(sorted((a, b))) for group, following in zip(groups, groups[1:])
+                for a in group for b in following}
+    n = sum(map(len, groups))
+    graph = set(original)
+    core_original = {(a, b) for a in left for b in centers}
+    core = set(core_original)
+    def witnesses(e, present):
+        a, b = e
+        return any(tuple(sorted((a, z))) in present and tuple(sorted((b, z))) in present
+                   for z in range(n) if z not in e)
+    def legal(e):
+        assert e not in graph and witnesses(e, graph)
+        graph.add(e)
+    legal((centers[0], other[0]))
+    for a in left:
+        legal((a, other[0]))
+    fills = [(a, b) for a in left for b in right]
+    def clique(group):
+        return [tuple(sorted((a, b))) for j, b in enumerate(group) for a in group[:j]]
+    slots = fills + clique(right+centers) + clique(left)
+    for e in slots:
+        legal(e)
+        core.add(e)
+        assert all(witnesses(f, graph) == witnesses(f, core) for f in core_original
+                   if centers[0] not in f)
+    all_pairs = set(combinations(range(n), 2))
+    while graph != all_pairs:
+        legal(next(e for e in sorted(all_pairs-graph) if witnesses(e, graph)))
+    return len(slots)
+
+
 def inspect_table(path):
     """Audit cut arithmetic on an optional supplied table; its Q* column is input."""
     seen, connected, bad = set(), 0, []
@@ -192,7 +241,8 @@ def main():
         print(json.dumps(inspect_table(args.score_table), indent=2))
         return
     finite = dict(nine=witnesses(), split_scores_9=[biclique(p, 9-p) for p in range(1, 5)],
-                  nineteen=small_construction())
+                  nineteen=small_construction(), four_vertex_prefix_checks=exhaustive_four_vertices(),
+                  normal_construction_core_slots=test_normal_construction())
     output = json.dumps(finite, indent=2, sort_keys=True) + "\n"
     if args.check:
         assert json.loads(output) == json.loads(Path(__file__).with_name("sc_e_finite.json").read_text())

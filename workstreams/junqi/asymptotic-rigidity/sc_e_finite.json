@@ -1,4 +1,5 @@
 {
+  "four_vertex_prefix_checks": 41,
   "nine": {
     "H???FaM": {
       "D": 6,
@@ -1363,6 +1364,7 @@
       5280
     ]
   },
+  "normal_construction_core_slots": 24,
   "split_scores_9": [
     92,
     175,
