@@ -1,0 +1,12 @@
+Actual C++ execution:
+3 graphs=6 states=18 cuts=54 blocks=12 point_checks=12 strict_blocks=0 strict_positive_d=0 strict_zero_d=0 strict_states=0 max_gain_raw_M=0 witness=0,0,0,0,0
+4 graphs=46 states=590 cuts=4058 blocks=900 point_checks=1068 strict_blocks=0 strict_positive_d=0 strict_zero_d=0 strict_states=0 max_gain_raw_M=0 witness=0,0,0,0,0
+5 graphs=433 states=42734 cuts=636218 blocks=121460 point_checks=196948 strict_blocks=13080 strict_positive_d=9120 strict_zero_d=3960 strict_states=8520 max_gain_raw_M=0.998951 witness=3,772,17,10,1
+6 graphs=2768 states=1024494 cuts=31070778 blocks=5150120 point_checks=10125568 strict_blocks=736320 strict_positive_d=652800 strict_zero_d=83520 strict_states=443220 max_gain_raw_M=1.98621 witness=126,8448,3,56,1
+Actual point search: target .39 nodes 69 success; .3895 nodes 87 success; .389 nodes 107 success; .388 nodes 141 success; .386 nodes 428 failure (depth limit).
+Actual exact replay: point 141 nodes 71 leaves old 119/300 upper 15635273651658067589748734711/40298577852923516035000000000 = .3879857425421226.
+Interval halfwidth .00001: .38809671080294506 PASS
+Interval halfwidth .0001: .3891008183666345 PASS
+Interval halfwidth .0002: .3902494012802706 FAIL
+Interval halfwidth .0005: .3937185995330786 FAIL
+No new global integral bound.

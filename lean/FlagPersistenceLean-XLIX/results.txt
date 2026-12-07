@@ -1,0 +1,28 @@
+Actual completed runs (summary lines; PASS tests late area alone, not combined coverage):
+python certify.py .0038 128 10
+RESULT 19/5000 474129/1000000000 rows 49 boxes 32357088 area 1.145194452743375e-05 area_lower 11451944 required 7.22e-06 PASS True
+python certify.py .00394 256 5
+RESULT 197/50000 503671/1000000000 rows 54 boxes 89065941 area 1.9748795870311065e-06 area_lower 1974879 required 7.7618e-06 PASS False
+python certify.py .00397 256 5
+RESULT 397/100000 255053/500000000 rows 27 boxes 75600113 area 2.653626088301264e-07 area_lower 265362 required 7.88045e-06 PASS False
+Additional runs:
+.00376 128 10 rows 56 boxes 35991359 area_lower 17822778
+.00385 128 10 rows 38 boxes 28384460 area_lower 5341944
+.00390 128 10 rows 22 boxes 22624116 area_lower 1045068
+.00392 256 5 rows 67 boxes 96638033 area_lower 3876255
+.00396 256 5 rows 38 boxes 80575430 area_lower 721303
+.00398 256 5 rows 0 boxes 69936322 area_lower 0
+.00399 256 5 rows 0 boxes 68912905 area_lower 0
+.004 256 5 rows 0 boxes 68162089 area_lower 0
+global_check.py:
+1 lower 1431493/125000000000 1.1451944e-05
+2 lower 4615551/500000000000 9.231102e-06
+3 lower 4033777/500000000000 8.067554e-06
+4 lower 3960887/500000000000 7.921774e-06 early 41324
+target 3960887/500000000000 all cases pass
+verify.cpp:
+3 6 18 54 9 0 0
+4 46 590 4058 334 108 108
+5 433 42734 636218 25949 7908 7908
+6 2768 1024494 31070778 979884 421998 421998
+All assertions passed.
