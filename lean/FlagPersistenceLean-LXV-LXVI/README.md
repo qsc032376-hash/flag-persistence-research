@@ -1,0 +1,33 @@
+# LXV–LXVI: exceptional live-edge clocks and per-vertex chronological capacity
+
+Scope: finite triangle-free prefix H, independent core sets A,B, arbitrary exceptional E. Normalize masses a,b,e by n and edge counts by n^2; c=a+b, a+b+e=1. K bounds the maximum relative original core-cross hole degree, H_E bounds the original edge mass touching E. Use asymptotic clock sizes a^2/2,b^2/2,Z=ec+e^2/2, with the finite diagonal discrepancy O(1/n). No unrestricted bound improvement or Lean kernel verification.
+
+## LXV: joint exceptional live-edge clock
+
+At any state after the original core-cross edges are installed, let z be present edge mass touching E, and M_A,M_B the missing E-to-core masses. The LXIV rows give
+ (1-K)b l_EA <= a M_B,
+ (1-K)a l_EB <= b M_A,
+ c l_EE <= e(M_A+M_B).
+Hence l_E <= min(H_E,rho(Z-z)), with rho=max(a/((1-K)b),b/((1-K)a))+e/c. The additive e/c is necessary for this deduction, not a maximum over the three individual coefficients. M_A+M_B<=Z-z even with E-E originals. Also l_E<=z.
+
+Reorder the triangle-free prefix with the original core edges first. Total prefix reward is unchanged because after each prefix event every installed original survives; the suffix is unchanged. All original core neighbors used in the proof are now present. In the three-clock DP from LXIV replace its core live capacity L by L+min(H_E,rho(Z-z)) for internal and exceptional events. Do not add H_E/2 again. The combined core prefix and missing core-cross contributions are bounded by (ab)^2/2; additionally the latter events can earn at most H_E K ab exceptional credits since the missing core-cross mass is at most Kab. The exceptional original reward before the core prefix ends is zero after reordering. The monotone envelope bounds every block event, including those before all exceptional originals are inserted. This proves the recurrence for arbitrary interleavings, not just completion-first orders.
+
+One can also use the stand-alone upper bound H_E(c^2/2-h_c)+integral_0^Z min(H_E,z,rho(Z-z)) dz for total exceptional credits, where h_c is the original core-cross density. This follows by splitting exceptional and nonexceptional events. It is not used in the four-clock numerical results below.
+
+## LXVI: per-exceptional-vertex four-clock theorem
+
+At a suffix state let i,j denote internal edge masses in A,B. Inactive masses x,y are at most X=a-sqrt(2i),Y=b-sqrt(2j) up to uniform finite O(1/n) rounding. Active endpoints account for at most 2Kab live core mass (LXIV). For v in E, let p_v,q_v be present core adjacency masses, m_A=a-p_v,m_B=b-q_v. Its inactive neighbor rectangle contains no live core pair. The neighbor masses inside the inactive sets are at least (x-m_A)_+ and (y-m_B)_+. Therefore l_core <= min(ab,XY-(X-m_A)_+(Y-m_B)_++2Kab). The function xy-(x-m_A)_+(y-m_B)_+ is separately increasing in x,y (its derivative in x is y or y-(y-m_B)_+), so substitution of X,Y is valid. It also increases in the two missing masses. Consequently the envelope is nonincreasing in all four elapsed clocks i,j,p_v,q_v.
+
+For each v project the total order after the original core prefix onto the internal A,B events and the events v-A,v-B. For internal events average the per-v bound over v; for v-A/B events use the bound for that v. In normalized units the latter contributions are the average of per-v sums with each event of weight e/n; this follows from |E|=en. Thus the combined contribution is at most the largest four-clock path reward with clock totals a^2/2,b^2/2,ea,eb. No consistency assumption between projections is needed for the upper bound. Core live credits on E-E events are at most ab e^2/2 separately. Core prefix and missing-cross reward <= (ab)^2/2 as before. Exceptional originals are conservatively credited at H_E/2 in this four-clock implementation, so no double counting of their reward. This improves chronology while allowing arbitrary edges inside E. Core prefix reorder preserves total score as above.
+
+For core clocks take T blocks and for each adjacency clock J blocks. Sort projected blocks by first event. At the block entering state (i,j,k,l), at least (index-1)_+ blocks of each clock are complete, even when blocks overlap. Evaluate the upper envelope at those lower elapsed counts. Each event in the current block has reward at most that envelope. Maximize over all monotone lattice paths with the four direction weights. On closed rational parameter boxes the code takes upper X,Y, m_A,m_B and 2Kab; sqrt is rounded down by exact integer squares. Use upper clock weights. This proves every credited parameter box including all interleavings. For 3-clock use the same outward rules for Z, rho and z; the missing core-cross term is rounded up. S=10^6, all integer DP calculations use signed 128 bits and exact comparison to the lower benchmark endpoint 437272942214410/10^16. The two-layer DP has O((T+1)(J+1)^2) memory. Floating sqrt is only a corrected initial guess. No optimization solver is used.
+
+## Executed exact results
+
+LXV at T=180, a=[.3979,.3981], b=[.5219,.5221], e=[.0799,.0801], K<=.0002, H_E<=.0005: prior cap .04373596637669023 fails, combined cap .04363221317899123 passes. Exact numerator/denominator in run3.log.
+
+LXVI: each row is an individual continuous box, not coverage of the gaps between boxes. Bounds in run4.log, run_small.log, run3pct.log and run_positive.log. For e=.05, a,b,e are centered (.411,.539,.05) with halfwidth .00001; T=240,J=64,K=H_E=0 gives .04360117913613218. Same box with K<=.00005,H_E<=.0001 gives .04365683519139037. For e=.04, a,b centered (.415296,.544704), same halfwidth, T=240,J=64,K=H_E=0 gives .04371590080447283. For e=.03, a,b centered (.419622,.550378), same halfwidth, T=480,J=64,K=H_E=0 gives .04372401977575341. T=240 failed for .03,.02,.01; T=480 for .02 timed out, no result. These are not arbitrary small positive e exclusions. All boxes intersect the simplex a+b+e=1.
+
+Finite checks: reused LXIV census with added integer assertions for combined cap and per-vertex omission rectangle; 22,816 exhaustive states, 10,000 seeded states, 11,610 exceptional decompositions; all assertions passed. These test component inequalities, not exact score maxima. DP compiled with UBSan, no undefined behavior reported on completed runs.
+
+Reproduce: g++ -O3 -std=c++17 -fsanitize=undefined -fno-sanitize-recover=undefined verify.cpp -o verify; python3 -S verify_finite.py. Commands in replay.sh. The archive contains source and logs, not compiled executables. Remaining: general vanishing exceptional mass, high-degree exceptions, uniform outer cover, and full positive-defect exclusion. General sigma threshold .041074 and Junqi's unconditional bound .04535734976750359 unchanged.
