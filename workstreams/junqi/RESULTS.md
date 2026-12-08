@@ -1,0 +1,58 @@
+# Transfer audit and reproduction record
+
+The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, uniformly in the coefficient field. A complete blow-up with $r$ nonempty classes has a fixed-prefix upper transfer with error $O(n^{7/2}+rn^3)$ for triangle-creating suffixes. The archive's 12-vertex competitor has 24 bars of total length 520. The balanced candidate has 25 bars of total length 519. The difference between maximizing bar count and maximizing their total length is already visible on these two filtrations. [Proofs, §§2–6](TRANSFER.md)
+
+## Status of the implications
+
+| Claim | Status | Evidence or scope |
+| --- | --- | --- |
+| Total persistence is the sum of the Betti numbers | Exact | Unit edge-index time, half-open intervals, complete flag filtration |
+| Prefix-only reward determines the total on the same order | False | Equation (3) gives the two correction terms. The matching construction in §5 gives a discrepancy of order $n^4$ even on a legal order |
+| Betti persistence through an arbitrary designated prefix is at least its optimal reward minus $N(n-1)$ | Proved | Equation (3), arbitrary suffix, $N=\binom n2$ |
+| A fixed-prefix reward upper bound transfers to arbitrary Betti continuations of that prefix | False in general | The spanning double star in §5 has $O(n^3)$ reward and a continuation with $\Theta(n^4)$ Betti persistence |
+| A reward bound on a complete blow-up transfers to its optimal legal Betti continuation | Proved with finite error | Equation (8) uses the reward optimum over all suffixes. A maximal triangle-free prefix makes every suffix legal |
+| A uniform reward bound transfers to the unrestricted Betti optimum | Proved with finite error | Equation (1). Both optima have the same field-independent leading coefficient |
+| The published balanced construction is globally optimal | Disproved over every field | $520>519$ at $n=12$. The explicit $7:9$ family also exceeds the balanced leading coefficient by $77/98304$ along multiples of 16 |
+| The best choice of a spanning biclique is globally optimal | Open in this audit | The transfer determines the leading coefficient only after a matching global lifetime bound and lower construction. Exact finite extremizers require a further argument |
+
+The equations here refer to [TRANSFER.md](TRANSFER.md). The finite counterexample originates in [Phase III](../../phases/persistence_phase3/README.md). Its proof in §6 uses the join formula and supplies a six-by-six certificate for the optimal balanced continuation. No full optimization at 12 vertices or claim about the least size of a counterexample is needed.
+
+## Reproduction
+
+From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.
+
+~~~
+python3 workstreams/junqi/verify_transfer.py all
+~~~
+
+The options `small`, `twelve`, `partition`, and `field` run the corresponding checks individually. The verifier uses the standard library, deterministic vertex and edge orders, and exact arithmetic. It reads no archived scripts, scores, or input filtrations. All enumerations are exhaustive over the indicated sets, with no random seeds.
+
+**Recorded output with Python 3.12.14**
+
+~~~
+n=4: 41 triangle-free labeled prefixes, 1902 suffix orders
+empty   n=4 orders=720 distinct(P,Q)=2 maxP=1 maxQ=0 maxP_at_maxQ=1
+P4      n=4 orders=6 distinct(P,Q)=2 maxP=1 maxQ=9 maxP_at_maxQ=1
+C4      n=4 orders=2 distinct(P,Q)=1 maxP=1 maxQ=10 maxP_at_maxQ=1
+P5      n=5 orders=720 distinct(P,Q)=14 maxP=4 maxQ=20 maxP_at_maxQ=4
+C5      n=5 orders=120 distinct(P,Q)=2 maxP=3 maxQ=20 maxP_at_maxQ=3
+K(2,4)  n=6 orders=5040 distinct(P,Q)=5 maxP=10 maxQ=44 maxP_at_maxQ=10
+balanced: stages 1..35,36,37..66=(370, 25, 124), P=519, Q=806
+  positive-length bars=25
+unbalanced: stages 1..35,36,37..66=(370, 20, 130), P=520, Q=815
+  positive-length bars=24
+four-part test: 4 representatives, weighted total=32, conditioned total=32
+face comparability graph: vertices=31, edges=90, Betti over GF(2),GF(3)=(1, 0)
+~~~
+
+The first line ranges over all triangle-free labeled graphs on four vertices with lexicographic order within each prefix, then every permutation of the remaining edges. The row for the empty prefix alone visits all $6!$ full edge orders. Each subsequent small-graph row fixes the displayed graph and the prefix order in the script, then visits every suffix. Maxima in those rows are taken for that fixed order. The last column takes the largest Betti total among suffixes achieving the displayed maximum reward. For the 12-vertex examples, $Q$ is the reward of the stated schedule. The proof of optimality at 519 concerns Betti persistence subject to the balanced constraint.
+
+## What the verifier computes
+
+1. At each stage it builds the vertex-edge incidence matrix and the oriented edge-triangle boundary matrix. For $u<v<w$ the triangle column is $[uv]-[uw]+[vw]$. Modular elimination computes both ranks separately over GF(2) and GF(3), giving $\beta_1=|E|-\operatorname{rank}\partial_1-\operatorname{rank}\partial_2$.
+2. A second reduction visits triangles in filtration order, using the highest insertion index among the remaining edge coordinates as pivot. In the usual persistence boundary reduction, only triangle columns can pair with edges. All degree-one bars die by the final simplex. Discarding pairs born and killed at the same edge index gives the positive-length barcode. At every index its active interval count must agree with the first calculation. The number already alive at the prefix and still alive later must also equal the image rank in (4).
+3. Independently of those reductions, an edge contributes to the prefix score if it is present, belongs to the designated prefix, and occurs in no present triangle. The verifier also computes the residual graph and checks (3) at each stage. The two 12-vertex orders are generated directly from the edge words in §6.
+4. For the partition argument it enumerates every representative choice in a six-vertex example. It checks the pivot bound, the conditional witness coupling, and both sides of the weighted-pair count (7). The reported sums each equal 32 before division by the four equiprobable choices.
+5. A field-sensitive control uses the comparability graph of the nonempty faces in the six-vertex triangulation of the real projective plane. Its flag complex is the barycentric subdivision. The signed rank routines return $\beta_1=1$ over GF(2) and $0$ over GF(3).
+
+The universal inequalities, the all-fields counterexample, and the rational asymptotic gap are proved in the note. The computations above are finite checks. The proofs have not been kernel-verified or externally refereed. [Verifier](verify_transfer.py) · [Published conjecture](https://doi.org/10.4230/LIPIcs.SoCG.2025.14)
