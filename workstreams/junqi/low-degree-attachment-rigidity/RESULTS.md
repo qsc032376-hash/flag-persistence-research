@@ -5,7 +5,7 @@ $$
         0<D_*\le D_0\quad\Longrightarrow\quad
         q(H)\le B_*-D_*^2/100
 $$
-for a universal $D_0>0$. This includes prefixes with isolated vertices, internal originals, overlapping exceptional neighborhoods, and concentrated ordinary holes. For sufficiently large finite $n$ and $D_n\le D_0/2$ one may add $3/n$ to the upper, with the target size rounded down. The radius is existential. [Unrestricted proof and finite transfer](UNRESTRICTED_LOCAL_RIGIDITY.md)
+for a universal $D_0>0$. This includes prefixes with isolated vertices, internal originals, overlapping exceptional neighborhoods, and concentrated ordinary holes. For sufficiently large finite $n$ and $D_n\le D_0/2$ one may add $3/n$ to the upper, with the target size rounded down. The effective continuation gives radius $10^{-1000000}$ with coefficient $0.1598167563$. [Effective theorem](../effective-local-radius/EFFECTIVE_LOCAL_RIGIDITY.md) [Unrestricted proof and finite transfer](UNRESTRICTED_LOCAL_RIGIDITY.md)
 
 The exact limiting coefficient is
 $$
@@ -40,6 +40,6 @@ At a fill, ordinary originals already destroyed provide a positive debit proport
 | PROVED — COMPUTER-ASSISTED | Outward rational numerical enclosures and exact finite comparisons have independent replay instructions. [Certificates](CERTIFICATES.md) |
 | FORMALLY VERIFIED — LEAN | The Lean 4.24.0 kernel accepted twelve scalar lemmas, including the centered rearrangement, common-loss allocation and sharp quadratic balance. Graph limits, root chronology and the local theorem use ordinary mathematical proofs. [Lean source](LowDegreeAttachmentAlgebra.lean) · [Kernel output](lean_replay.log) |
 | CONDITIONAL | A strict macroscopic separation would give global uniqueness and attain the complete-bipartite constant over every field through the existing transfer. [Global reduction](../second-order-rigidity/GLOBAL_EXCLUSION_BRIDGE.md) |
-| OPEN | Macroscopic separation, $C_*=B_*$, an effective numerical radius and the optimal cubic term for the residual band. The all-fields unrestricted interval remains $B_*\le C_*\le0.04535537919350359\ldots$. [Remaining questions](OPEN_OBSTRUCTIONS.md) |
+| OPEN | Macroscopic separation, $C_*=B_*$, and the optimal cubic term for the residual band. The all-fields unrestricted interval remains $B_*\le C_*\le0.04535537919350359\ldots$. [Remaining questions](OPEN_OBSTRUCTIONS.md) |
 
 [Coverage of all local regimes](REGIME_COVERAGE.md) · [Proof dependencies](DEPENDENCIES.md) · [Machine-readable ledger](result_ledger.json)

@@ -7,8 +7,10 @@
   "normalization": "unordered pair mass per n², designated-original lifetime per n⁴, exceptional auxiliary mass in core units only where indicated",
   "bounds": {
     "local_coefficient": "1/100",
-    "locality_radius": "positive, existential",
-    "finite_error": "3/n on D_n ≤ D_0/2 for sufficiently large n",
+    "locality_radius": "10^-1000000",
+    "effective_local_coefficient_lower": "0.1598167563502947",
+    "effective_local_certificate": "../effective-local-radius/effective_radius_certificate.json",
+    "finite_error": "3/n on D_n ≤ D_0/2 for n ≥ 2·10^1000000",
     "sharp_limiting_coefficient": "K/(2*(1+K)), K=-F''(alpha_*)",
     "sharp_outward_interval": [
       "0.1598167563505",
