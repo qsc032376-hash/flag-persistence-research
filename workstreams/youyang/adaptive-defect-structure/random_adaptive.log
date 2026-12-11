@@ -1,0 +1,3 @@
+# n=8 samples=150 seed=8 adaptive failures=0 max(Q*-adaptive)=0 nearest-cut failures=36
+# n=9 samples=150 seed=9 adaptive failures=0 max(Q*-adaptive)=0 nearest-cut failures=2
+# n=10 samples=150 seed=10 adaptive failures=0 max(Q*-adaptive)=0 nearest-cut failures=0

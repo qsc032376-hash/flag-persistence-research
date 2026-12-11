@@ -1,0 +1,65 @@
+Fri Dec 11 23:42:31 UTC 2026
+Linux 6.18.44-fc-v1523 x86_64
+Python 3.13.18
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+== Theorem M certificate (exact rationals / integers)
+# Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
+  a in [0.420,0.425]  regret c0 >= 4.015e-05
+  a in [0.425,0.430]  regret c0 >= 5.221e-05
+  a in [0.430,0.435]  regret c0 >= 6.573e-05
+  a in [0.435,0.440]  regret c0 >= 7.985e-05
+  a in [0.440,0.445]  regret c0 >= 9.508e-05
+  a in [0.445,0.450]  regret c0 >= 1.115e-04
+# regret certified: c0 >= 4.0145e-05  (5s)
+  a in [0.420,0.421]: cs<=0.4332  Cmax<=0.2166  Dwin>=0.2381  deg.residual<=2.57e-05
+  a in [0.430,0.431]: cs<=0.4336  Cmax<=0.2166  Dwin>=0.2396  deg.residual<=2.55e-05
+  a in [0.440,0.441]: cs<=0.4341  Cmax<=0.2168  Dwin>=0.2408  deg.residual<=2.54e-05
+# scalar inequalities: 480 checks passed
+# PASS
+== independent regret replay (C++ __int128)
+# regret_replay N=300
+a in [420,425]/1000  m_min_scaled=8201117168000  OK
+a in [425,430]/1000  m_min_scaled=10629641975625  OK
+a in [430,435]/1000  m_min_scaled=13338606367600  OK
+a in [435,440]/1000  m_min_scaled=16155604684000  OK
+a in [440,445]/1000  m_min_scaled=19182319804800  OK
+a in [445,450]/1000  m_min_scaled=22443574332875  OK
+# PASS
+== lemma audit
+# lemma_check: 20000 trials (seed 1) passed; Lemma P exercised in 10792
+# lemma_check: 20000 trials (seed 2) passed; Lemma P exercised in 10748
+== ledger replay
+# ledger_check: 400 random chronologies (seed 7) passed; 40 also compared with exact Q*
+== capped hole scans
+# p q rA rB 4 5 1 1 instances 4 max excess (0, ((0, 4),))
+# p q rA rB 5 5 1 1 instances 3 max excess (0, ((0, 4),))
+# p q rA rB 4 5 2 2 instances 8 max excess (0, ((0, 4),))
+# p q rA rB 4 6 1 1 instances 3 max excess (0, ((0, 5),))
+== hole scans
+# p q 3 3 instances 17 max excess 0 at ((0, 0),)
+# caps rA,rB<=1: instances 3 max excess 0 at ((0, 0),)
+# p q 3 4 instances 51 max excess 0 at ((0, 0),)
+# caps rA,rB<=1: instances 3 max excess 0 at ((0, 0),)
+# p q 2 5 instances 19 max excess 5 at ((0, 0), (1, 0))
+# caps rA,rB<=1: instances 2 max excess 0 at ((0, 0),)
+# p q 3 5 instances 39 max excess 1 at ((0, 0), (1, 0), (2, 0))
+# caps rA,rB<=1: instances 3 max excess 0 at ((0, 0),)
+# p q 4 4 instances 86 max excess 1 at ((0, 0), (0, 1), (0, 2), (0, 3), (1, 0), (2, 0))
+# caps rA,rB<=1: instances 4 max excess 0 at ((0, 0),)
+== adaptive cut rules, exhaustive
+# n 5 graphs 14
+# ADAPT: failures 0; max Q*-bound 0 at [(0, 1), (1, 2)]
+# ADAPT0: failures 0; max Q*-bound 0 at [(0, 1), (1, 2)]
+# NEAREST: failures 2; max Q*-bound 3 at [(1, 3), (2, 3), (3, 4)]
+# MAXCUT: failures 0; max Q*-bound 0 at [(0, 1), (1, 2)]
+# n 6 graphs 38
+# ADAPT: failures 2; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+# ADAPT0: failures 0; max Q*-bound 0 at [(0, 3), (0, 4), (3, 5), (4, 5)]
+# NEAREST: failures 13; max Q*-bound 13 at [(0, 1), (1, 2), (1, 4), (1, 5), (2, 3)]
+# MAXCUT: failures 2; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+# n 7 graphs 107
+# ADAPT: failures 8; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+# ADAPT0: failures 0; max Q*-bound 0 at [(0, 2), (0, 5), (1, 2), (1, 5), (2, 4), (4, 5)]
+# NEAREST: failures 36; max Q*-bound 30 at [(0, 1), (1, 2), (1, 3), (1, 4), (2, 5), (2, 6)]
+# MAXCUT: failures 8; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+== ALL PASS

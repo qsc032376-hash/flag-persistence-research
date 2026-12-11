@@ -1,0 +1,123 @@
+{
+ "workstream": "youyang/adaptive-defect-structure",
+ "base": "junqi/low-degree-attachment-rigidity (PR #9)",
+ "results": [
+  {
+   "id": "L",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "exact ledger Q_H(pi)=Q*(K_pq)-m(m+1)/2-sum Dead+sum_int[(p-kA)(q-kB)-|M cap IxI|+Res]-Reg",
+   "file": "MULTI_RECTANGLE.md#1",
+   "checks": [
+    "ledger_check.py"
+   ]
+  },
+  {
+   "id": "W,C,WC,T",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "witness inclusion, set/weighted capacity, triple bound",
+   "file": "MULTI_RECTANGLE.md#2",
+   "checks": [
+    "lemma_check.py"
+   ]
+  },
+  {
+   "id": "P",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "L <= (a-x)(b-y)-|M cap IxI|+2mu(Delta_A/x+Delta_B/y), no caps",
+   "file": "MULTI_RECTANGLE.md#2",
+   "checks": [
+    "lemma_check.py"
+   ]
+  },
+  {
+   "id": "I",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "T_A <= 2/(1-beta) g_A r_A + mu theta_A/beta",
+   "file": "MULTI_RECTANGLE.md#2",
+   "checks": [
+    "lemma_check.py"
+   ]
+  },
+  {
+   "id": "R2",
+   "status": "PROVED-COMPUTER-ASSISTED",
+   "statement": "degenerate paths lose >= 4.01e-5 for a in [0.42,0.45]",
+   "file": "PATH_REGRET.md",
+   "checks": [
+    "theorem_m_certificate.py",
+    "regret_replay.cpp"
+   ]
+  },
+  {
+   "id": "M",
+   "status": "PROVED-ANALYTICAL+EXACT-CERTIFICATE",
+   "statement": "a in [0.42,0.45], all missing degrees <= 1e-4 n, any hole pattern, any chronology: q <= F(a)-D^2/2 <= B*-D^2/2",
+   "file": "MULTI_RECTANGLE.md#5",
+   "depends": [
+    "L",
+    "P",
+    "I",
+    "R2",
+    "BIPARTITE_OPTIMUM Thm 1-2"
+   ],
+   "checks": [
+    "theorem_m_certificate.py"
+   ]
+  },
+  {
+   "id": "M-curv",
+   "status": "CONDITIONAL",
+   "statement": "q <= B* - K_-/(2(1+K_-)) D*^2 given certified -F''>=K_- on [0.42,0.45]",
+   "file": "MULTI_RECTANGLE.md#6"
+  },
+  {
+   "id": "A1",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "cut-relative ledger with internal originals; m >= max(nu(J_A)q, nu(J_B)p)",
+   "file": "ADAPTIVE_PARTITIONS.md#A1"
+  },
+  {
+   "id": "A3",
+   "status": "PROVED",
+   "statement": "any cut (not necessarily max/nearest) meeting Theorem M hypotheses certifies q <= F(a)-D^2/2",
+   "file": "ADAPTIVE_PARTITIONS.md#A2"
+  },
+  {
+   "id": "A4",
+   "status": "PROVED-COMPUTER-ASSISTED-EXHAUSTIVE",
+   "statement": "adaptive fill-first cut bound for all bipartite triangle-free graphs n<=7",
+   "file": "ADAPTIVE_PARTITIONS.md#A3",
+   "checks": [
+    "scan_adaptive.py"
+   ]
+  },
+  {
+   "id": "AFC",
+   "status": "OPEN",
+   "statement": "A4 for all n; continuum version",
+   "evidence": "random n=8,9,10, 450 instances, no failure"
+  },
+  {
+   "id": "nearest",
+   "status": "DISPROVED",
+   "statement": "nearest biclique as comparison cut",
+   "witness": "H={01,12,13,14,25,26}: Q*=68 > 38"
+  },
+  {
+   "id": "Jfree",
+   "status": "DISPROVED",
+   "statement": "cut bound ignoring internal originals",
+   "witness": "C5 + isolated vertex, surplus 2"
+  },
+  {
+   "id": "O6",
+   "status": "CONNECTION-NOT-EXECUTED",
+   "statement": "new rows for 52-variable relaxation",
+   "file": "OVERLAP_INEQUALITIES.md#O6"
+  },
+  {
+   "id": "C*=B*",
+   "status": "OPEN"
+  }
+ ]
+}

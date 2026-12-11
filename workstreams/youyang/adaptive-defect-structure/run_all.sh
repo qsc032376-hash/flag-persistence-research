@@ -1,0 +1,18 @@
+#!/bin/sh
+# Replay every computation of this workstream.  Standard library Python 3 and a
+# C++17 compiler; networkx is used only to enumerate the graph atlas (n<=7).
+set -e
+cd "$(dirname "$0")"
+g++ -O2 -std=c++17 -o qstar qstar.cpp
+g++ -O2 -std=c++17 -o regret_replay regret_replay.cpp
+echo "== Theorem M certificate (exact rationals / integers)"; python3 -B theorem_m_certificate.py 300
+echo "== independent regret replay (C++ __int128)"; ./regret_replay 300
+echo "== lemma audit"; python3 -B lemma_check.py 20000 1; python3 -B lemma_check.py 20000 2
+echo "== ledger replay"; python3 -B ledger_check.py 400 7
+echo "== capped hole scans"; for a in "4 5 1 1 4" "5 5 1 1 3" "4 5 2 2 3" "4 6 1 1 3"; do python3 -B scan_caps.py $a | grep "^#"; done
+echo "== hole scans"; for a in "3 3 4" "3 4 6" "2 5 5" "3 5 5" "4 4 6"; do python3 -B scan_holes.py $a | grep "^#"; done
+echo "== adaptive cut rules, exhaustive"; for n in 5 6 7; do python3 -B scan_adaptive.py $n; done
+if [ "$1" = "--full" ]; then
+  echo "== adaptive cut rule, random (slow)"; for n in 8 9 10; do python3 -B random_adaptive.py $n 150 $n; done
+fi
+echo "== ALL PASS"

@@ -1,0 +1,52 @@
+# Adaptive partitions and overlapping defects — results
+
+Researcher: Youyang Shang · branch `youyang/adaptive-defect-structure` · stacked on PR #9 (`junqi/low-degree-attachment-rigidity`).
+
+The objective is $C_*=B_*$. **It is not claimed.** The all-fields interval remains $0.0437272942214410\le B_*\le C_*\le0.04535537919350359\ldots$ (PR #8).
+
+## Primary milestone: a multi-rectangle inequality under arbitrary chronology
+
+**Theorem M.** Take a cut of aspect $a\in[0.42,0.45]$ and a bipartite prefix $H\subseteq K_{A,B}$. The holes may be **any** pattern: unions of rectangles, overlapping, nested, concentrated, or none. Suppose every vertex misses at most $10^{-4}n$ opposite vertices. Then every interleaving of fills and internal insertions satisfies
+$$
+q(H)\le F(a)-\tfrac12D^2\le B_*-\tfrac12D^2,
+$$
+where $D$ is the total actual missing cross mass. The coefficient $1/2$ is sharp in this class. The radius is explicit: $D\le4.5\cdot10^{-5}$. [Proof](MULTI_RECTANGLE.md) · [Regret certificate](PATH_REGRET.md)
+
+The proof rests on three ingredients:
+
+1. an **exact finite ledger** relating any chronology to the biclique optimum, the fill debits and an explicit residual;
+2. a **cap-free pointwise multi-defect inequality** (Lemma P), whose residual is $2\mu(\Delta_A/x+\Delta_B/y)$ with $\mu$ the unfilled mass;
+3. a split of chronologies into **non-degenerate** ones and **degenerate** ones. In non-degenerate chronologies every residual is paid by slack or by the debit of the fill it delays. Degenerate chronologies lose a certified regret $c_0\ge4.01\cdot10^{-5}$.
+
+## Status of every statement
+
+| Status | Statement | Where |
+|---|---|---|
+| PROVED — ANALYTICAL (finite, exact) | Ledger identity, Theorem L, for every chronology; $Q^*(K_{p,q})=pq(pq+1)/2+S^*(p,q)$ | MULTI_RECTANGLE §1 |
+| PROVED — ANALYTICAL | Witness inclusion; independence of $\Lambda_v$; set and weighted capacity; triple bound; **Lemma P (no caps)**; independent-set Lemma I | MULTI_RECTANGLE §2, OVERLAP_INEQUALITIES |
+| PROVED — ANALYTICAL + EXACT CERTIFICATE | **Theorem M**, for $a\in[0.42,0.45]$ and caps $10^{-4}$. The case analysis is analytical. 480 interval inequalities and the path-regret DP are exact. | MULTI_RECTANGLE §5, `theorem_m_certificate.py` |
+| PROVED — COMPUTER-ASSISTED | Lemma R2: degenerate paths lose $\ge4.01\cdot10^{-5}$, with an independent `__int128` replay that agrees digit for digit | PATH_REGRET |
+| PROVED — ANALYTICAL | Cut-relative ledger with internal originals (A1); $m\ge\max(\nu(J_A)q,\nu(J_B)p)$ (A1′); adaptive reduction Theorem A3 | ADAPTIVE_PARTITIONS |
+| PROVED — COMPUTER-ASSISTED (exhaustive) | Theorem A4: the adaptive fill-first cut bound for every bipartite triangle-free graph on $n\le7$ | ADAPTIVE_PARTITIONS §A3 |
+| EVIDENCE (not proof) | No failure of A4 in 450 random exact bipartite instances, $n=8,9,10$; capped hole scans on $n\le10$; 40,000 random lemma audits; 400 random ledger replays | logs |
+| DISPROVED | Nearest biclique as the comparison cut (surplus up to 30 at $n=7$); cut bounds ignoring internal originals; cap-free $F(a)-D^2/2$ | COUNTEREXAMPLES_AND_OPEN |
+| CONDITIONAL | $q\le B_*-\frac{K_-}{2(1+K_-)}D_*^2$, given a certified curvature lower bound $K_-$ on $[0.42,0.45]$. As $K_-\to-F''(\alpha_*)$ the constant tends to PR #9's $0.1598$. | MULTI_RECTANGLE §6 |
+| CONNECTION (not executed) | O1–O5 as new valid rows for the 52-variable relaxation | OVERLAP_INEQUALITIES O6 |
+| OPEN | Larger or one-sided caps; Conjecture AFC for all $n$; quantitative $\Psi_J$; macroscopic exclusion; $C_*=B_*$ | COUNTEREXAMPLES_AND_OPEN |
+
+## What is new relative to PRs #8 and #9
+
+- PR #8 handles arbitrary hole patterns in two restricted settings: inside one rectangle of sufficiently small fast width (exactly up to $e\le10^{-15}$), or with a row cap of $10^{-52}$ at $a\in[.432,.433]$. Theorem M covers arbitrary overlapping or nested patterns with **both** caps at $10^{-4}$, for all $a\in[0.42,0.45]$, relative to $F(a)$ with the sharp $1/2$.
+- PR #9's universal theorem has radius $10^{-1000000}$. Theorem M has explicit radius $4.5\cdot10^{-5}$ for this class. It uses an independent mechanism: Lemma P and Lemma I with fill charging, instead of trimmed root clocks.
+- The adaptive-partition data shows concretely that the nearest biclique is the wrong comparison, and that the best compatible cut is right in every tested bipartite case.
+
+## Reproduction
+
+```sh
+sh run_all.sh          # about 1 minute; writes nothing outside this directory
+sh run_all.sh --full   # adds the random n = 8, 9, 10 adaptive tests (about 6 minutes)
+```
+
+The logs are [`replay.log`](replay.log) and [`random_adaptive.log`](random_adaptive.log). The certificate data is in [`theorem_m_certificate.json`](theorem_m_certificate.json) and the machine-readable ledger in [`result_ledger.json`](result_ledger.json).
+
+The replays use only Python's standard library and C++17, except that `networkx` enumerates the graph atlas for $n\le7$; the counts are cross-checked against OEIS A006785. No Lean verification is claimed.

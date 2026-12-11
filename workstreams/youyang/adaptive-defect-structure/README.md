@@ -1,0 +1,15 @@
+# Youyang — adaptive partitions and overlapping defects
+
+Start with [RESULTS.md](RESULTS.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
+
+To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random tests).
+
+| file | role |
+|---|---|
+| `qstar.cpp` | exact $Q^*(H)$ over all chronologies (subset DP), independent of earlier code |
+| `common.py` | shared helpers: the biclique lattice optimum $S^*(p,q)$ and the batch interface |
+| `theorem_m_certificate.py` | exact regret DP and 480 interval inequalities for Theorem M |
+| `regret_replay.cpp` | independent `__int128` replay of the regret margins |
+| `lemma_check.py`, `ledger_check.py` | exact randomised audits of every finite lemma and of the ledger |
+| `scan_holes.py`, `scan_caps.py`, `scan_adaptive.py`, `random_adaptive.py` | exact counterexample searches |
+| `path_dp.py`, `Fnum.py`, `explore_regret.py` | exploration only (floating point); not part of any certificate |
