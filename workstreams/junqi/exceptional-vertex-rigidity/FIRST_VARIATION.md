@@ -17,6 +17,8 @@ More generally (2) is the upper envelope over profiles of that degree on that si
 
 Positive exceptional mass with degrees on $B$ bounded away from zero and $b$ gives a uniform strict linear deficit. Every single binary neighborhood on $A$, including the empty set, maximizes the first-order gain. The full neighborhood on $B$ is the only additional maximizing binary direction. The proof includes both schedules that attain the envelope. [Chronological optimization](EXCEPTIONAL_PROFILE_OPTIMIZATION.md)
 
+For a general population the maximal value $4B_*$ is attained exactly when the exceptional mass lies on those zero-loss directions, by the joint construction (J). For independent binary exceptional populations a common-rank criterion characterizes attainment of the integrated upper even when that upper is strictly smaller than $4B_*$. [Common-order formula](JOINT_PROFILES.md) · [Compatibility criterion](COMPATIBLE_PROFILES.md)
+
 ## Differentiating the optimized order
 
 Use three atomless populations with *reference* probabilities $1/3$ each. A dissociated exchangeable marked array records originality, birth $b_{ij}$ and credited death $d_{ij}$. Rank births in the reference law, making the unconditional birth marginal uniform. All originals precede the suffix and form a triangle-free graph. On almost every sampled triple, each original satisfies $b_{ij}\le d_{ij}\le\max(b_{ij},b_{iz},b_{jz})$. A suffix pair has death equal to birth. Sort the core originals before all exceptional originals. This preserves the full prefix area and all suffix states. Two clock thresholds record this convention.
