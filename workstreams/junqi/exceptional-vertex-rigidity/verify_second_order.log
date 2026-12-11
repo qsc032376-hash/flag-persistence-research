@@ -1,0 +1,35 @@
+[
+  {
+    "sizes": [
+      2,
+      3,
+      1,
+      1
+    ],
+    "checked_states": 32,
+    "states_with_saved_credits": 5,
+    "largest_saved_set": 2
+  },
+  {
+    "sizes": [
+      3,
+      3,
+      2,
+      1
+    ],
+    "checked_states": 256,
+    "states_with_saved_credits": 41,
+    "largest_saved_set": 4
+  },
+  {
+    "sizes": [
+      3,
+      4,
+      2,
+      2
+    ],
+    "checked_states": 8192,
+    "states_with_saved_credits": 1362,
+    "largest_saved_set": 4
+  }
+]

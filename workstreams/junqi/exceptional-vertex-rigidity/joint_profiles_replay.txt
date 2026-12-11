@@ -1,0 +1,4 @@
+binary: 42 distinct orders, minimum 5/20736
+fractional: 840 distinct orders, minimum 58489/23887872
+1728 overlap identities; disjoint 1/12000, coinciding 1/48000
+disjoint degree-1/20 original neighborhoods: extra loss >= 150759/40000000

@@ -1,0 +1,4 @@
+p=4 q=5 r=1 s=1 full=250 designated=249 loss=1 minimum_edits=1 minimizing_unordered_cuts=1 maximal_prefix_score_with_witness=290
+p=4 q=6 r=2 s=2 full=380 designated=370 loss=10 minimum_edits=4 minimizing_unordered_cuts=1 maximal_prefix_score_with_witness=463
+p=5 q=8 r=3 s=2 full=1100 designated=1077 loss=23 minimum_edits=6 minimizing_unordered_cuts=1 maximal_prefix_score_with_witness=1268
+p=6 q=9 r=4 s=2 full=1989 designated=1945 loss=44 minimum_edits=8 minimizing_unordered_cuts=1 maximal_prefix_score_with_witness=2252

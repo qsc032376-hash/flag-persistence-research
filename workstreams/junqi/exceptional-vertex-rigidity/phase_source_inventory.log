@@ -1,0 +1,15 @@
+Advertised GitHub branch tip, ref, count of matching paths, count of matching source lines
+1a8450ec4379402c51f801c6c99beab239121f5a refs/heads/chatgpt-rectangle-repair 0 0
+4f11787865f0fc466eb058b00ac8a016f08547b9 refs/heads/junqi/asymptotic-rigidity 0 0
+5f3e936085584686b65d680f3d06b12b14f14fd3 refs/heads/junqi/bipartite-optimum 0 0
+c3560cf6c01004a92b81ac9d92520482deba6cfd refs/heads/junqi/global-structural-theory 0 0
+19208d2357d9acc87c2ebaf26e7c538eafdb43c3 refs/heads/junqi/homology-transfer 0 0
+54be8407c203f4fac4901e0df640a1cdbfa395c3 refs/heads/junqi/unrestricted-n12 0 0
+101a20922f894935e87debefd1356fd6d1e2c900 refs/heads/main 0 0
+git pattern: LXVIII?|phase[ _-]?6[78]([^0-9]|$)
+Templates: git ls-tree -r --name-only <commit>; git grep -nIEi <pattern> <commit> -- *.md *.tex *.txt *.py *.cpp *.lean
+Git tags: 0
+GitHub release records: 0
+GitHub tag records: 0
+Nearby published exceptional-phase directory: lean/FlagPersistenceLean-LXV-LXVI
+Distinct older grouped C5 work package: phases/persistence_phase55-70/README.md (LV–LXX, including 67/68 by range).

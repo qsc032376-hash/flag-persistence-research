@@ -1,0 +1,8 @@
+partial-B-tangent: 1 cells, largest stagewise excess 524883033/40000000000
+empty-to-partial-B: 4 cells, largest stagewise excess 121/25000
+partial-to-full-A: 4 cells, largest stagewise excess 1813/62500
+two-exception-edge: 1 cells, largest stagewise excess 311939/180000000
+vanishing-exception-box: 2 cells, largest stagewise excess 294937/50000000
+mixed-neighborhood-omission: 2 cells, largest stagewise excess 7/450
+Replayed 6 domains, 14 cells and 28 corner certificates.
+Analytical tangent loss over B-neighbor degrees [1/5,2/5] is at least 195458751/250000000000.
