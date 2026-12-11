@@ -1,0 +1,7 @@
+'FlagPersistence.Exceptional.pairLossFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.Exceptional.pairLossNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.Exceptional.pairLossPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.Exceptional.envelopeGapFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.Exceptional.envelopeGapNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.Exceptional.envelopeGapAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.Exceptional.envelopeMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
