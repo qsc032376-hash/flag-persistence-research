@@ -1,0 +1,3 @@
+Verified early support and trimming slack using exact rational arithmetic.
+Verified preserved positive-row inversion cost and fill reserve 1/250.
+Middle fill bill < 14/100, late fill bill < 19/100.

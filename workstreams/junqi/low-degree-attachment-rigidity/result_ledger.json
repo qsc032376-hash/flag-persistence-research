@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "base": {
+    "branch": "junqi/second-order-rigidity",
+    "commit": "099297235e2f2c433b00c83af835493631dbea2d"
+  },
+  "normalization": "unordered pair mass per n², designated-original lifetime per n⁴, exceptional auxiliary mass in core units only where indicated",
+  "bounds": {
+    "local_coefficient": "1/100",
+    "locality_radius": "positive, existential",
+    "finite_error": "3/n on D_n ≤ D_0/2 for sufficiently large n",
+    "sharp_limiting_coefficient": "K/(2*(1+K)), K=-F''(alpha_*)",
+    "sharp_outward_interval": [
+      "0.1598167563505",
+      "0.1598167563508"
+    ],
+    "band_factor_outward_interval": [
+      "0.05143316925710",
+      "0.05143316925711"
+    ],
+    "global_equality": "OPEN"
+  },
+  "results": [
+    {
+      "id": "trim",
+      "status": "PROVED — ANALYTICAL",
+      "source": "UNIFORM_TRIMMED_CLOCK.md",
+      "scope": "Fixed-cap bipartite core, joint suffix; individual signed estimate for uniformly partial roots.",
+      "depends_on": []
+    },
+    {
+      "id": "partial",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "PARTIAL_ROOT_AUDIT.md",
+      "scope": "Capped ordinary core, fixed two-sided deficiency margin; all ordinary/exceptional mass ratios.",
+      "depends_on": [
+        "trim"
+      ]
+    },
+    {
+      "id": "finite_edit",
+      "status": "PROVED — ANALYTICAL",
+      "source": "FINITE_EDIT_TRANSFER.md",
+      "scope": "All simple finite graphs, actual prescribed-size cut under equal independent blow-up.",
+      "depends_on": []
+    },
+    {
+      "id": "unrestricted",
+      "status": "PROVED — ANALYTICAL",
+      "source": "UNRESTRICTED_LOCAL_RIGIDITY.md",
+      "scope": "All triangle-free designated prefixes at small positive actual edit; continuum and uniform finite upper.",
+      "depends_on": [
+        "trim",
+        "partial",
+        "finite_edit"
+      ]
+    },
+    {
+      "id": "center",
+      "status": "PROVED — ANALYTICAL",
+      "source": "CENTERED_ATTACHMENT_INEQUALITY.md",
+      "scope": "PR #8 canonical marked core, and any other positive-mass induced core, at small actual edit.",
+      "depends_on": [
+        "unrestricted"
+      ]
+    },
+    {
+      "id": "sharp",
+      "status": "PROVED — ANALYTICAL",
+      "source": "SHARP_LOCAL_MODULUS.md",
+      "scope": "Limiting infimum of the quadratic loss ratio across all asymptotic prefixes.",
+      "depends_on": [
+        "partial",
+        "unrestricted"
+      ]
+    },
+    {
+      "id": "modulus",
+      "status": "PROVED — ANALYTICAL",
+      "source": "POSITIVE_MODULUS.md",
+      "scope": "Every strictly smaller coefficient than the sharp limiting value works on some universal neighborhood.",
+      "depends_on": [
+        "sharp"
+      ]
+    },
+    {
+      "id": "clockperturb",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "ROOT_CLOCK_PERTURBATION.md",
+      "scope": "Vanishing maximum core hole degrees and uniformly low root degrees.",
+      "depends_on": []
+    },
+    {
+      "id": "band",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "TWO_CLASS_RESIDUAL_MODEL.md",
+      "scope": "The two specified exceptional classes and a cyclic band of ordinary hole mass Lr² at fixed L>0.",
+      "depends_on": [
+        "clockperturb"
+      ]
+    },
+    {
+      "id": "mask",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "DIFFUSE_MASK_VALUE.md",
+      "scope": "Arbitrary one-sided vanishing-degree exceptional populations and diffuse ordinary masks at stated joint scales.",
+      "depends_on": [
+        "clockperturb",
+        "band"
+      ]
+    },
+    {
+      "id": "mean",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "DEFECTIVE_CORE_INTERACTION.md",
+      "scope": "Second-order mean core omission bound, arbitrary supports with partial roots.",
+      "depends_on": []
+    },
+    {
+      "id": "alarm",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "MULTI_ROOT_CHARGING.md",
+      "scope": "Simultaneous postponement and promotion with ordinary missing-degree thresholds.",
+      "depends_on": []
+    },
+    {
+      "id": "internal",
+      "status": "PROVED — ANALYTICAL",
+      "source": "INTERNAL_EXCEPTIONAL_ORIGINALS.md",
+      "scope": "Exact signed demotion of internal exceptional originals and the near-face estimate in its stated orientations.",
+      "depends_on": []
+    },
+    {
+      "id": "isolated",
+      "status": "PROVED — ANALYTICAL",
+      "source": "ISOLATED_VERTEX_COMPARISON.md",
+      "scope": "Exact finite synchronization for a population of isolated vertices above a triangle-free core.",
+      "depends_on": []
+    },
+    {
+      "id": "oriented",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "ORIENTED_BOND_CHARGING.md",
+      "scope": "Uniform row cap to positive column degree ratio; all supports and internal originals consistent with triangle-freeness.",
+      "depends_on": []
+    },
+    {
+      "id": "adaptive",
+      "status": "PROVED — ANALYTICAL",
+      "source": "LOW_DEGREE_DECOMPOSITION.md",
+      "scope": "Defect-dependent degree cutoff with explicit orientation/mass inequality in the rooted compactness modulus.",
+      "depends_on": [
+        "oriented"
+      ]
+    },
+    {
+      "id": "peel",
+      "status": "PROVED — ANALYTICAL",
+      "source": "PEELING.md",
+      "scope": "Alternative signed removal of nonflat roots using an adaptive loss threshold.",
+      "depends_on": [
+        "adaptive"
+      ]
+    },
+    {
+      "id": "retiming",
+      "status": "DISPROVED",
+      "source": "COUNTEREXAMPLES.md",
+      "scope": "Nonpositivity of every internal-original gain against all retimings along the same projected order.",
+      "depends_on": [
+        "band"
+      ]
+    },
+    {
+      "id": "exact",
+      "status": "PROVED — COMPUTER-ASSISTED",
+      "source": "CERTIFICATES.md",
+      "scope": "Indicated parameter enclosures, finite catalogues and independent exact replays only.",
+      "depends_on": []
+    },
+    {
+      "id": "lean",
+      "status": "FORMALLY VERIFIED — LEAN",
+      "source": "LowDegreeAttachmentAlgebra.lean",
+      "scope": "Twelve scalar lemmas accepted by Lean 4.24.0.",
+      "depends_on": []
+    },
+    {
+      "id": "far_strict",
+      "status": "CONDITIONAL",
+      "source": "OPEN_OBSTRUCTIONS.md",
+      "scope": "Strict separation on the complementary macroscopic region would give global uniqueness.",
+      "depends_on": [
+        "unrestricted"
+      ]
+    },
+    {
+      "id": "global",
+      "status": "OPEN",
+      "source": "OPEN_OBSTRUCTIONS.md",
+      "scope": "Unrestricted leading homological constant equals the complete-bipartite constant.",
+      "depends_on": []
+    }
+  ]
+}
