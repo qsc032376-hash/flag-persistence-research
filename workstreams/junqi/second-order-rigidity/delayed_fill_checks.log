@@ -1,0 +1,4 @@
+Rational parameter enclosure checks passed
+Early inactive-column budget margin >= 10009/20000000
+Late fill-debit minus per-hole charge >= 25056774999999909/5000000000000000000
+Finite incidence, capacity and fill-debit checks passed on 228680 states in 35 rectangle shapes (n=4..7)

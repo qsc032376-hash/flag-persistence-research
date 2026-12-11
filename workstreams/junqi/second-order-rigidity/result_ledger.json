@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "normalization": "unordered pairs / n^2; score / n^4; extra mass in core units only where specified",
+  "base_commit": "009129a3c30fab534acca4ea9c4ca9e5297cfe32",
+  "global_bound": {
+    "expression": "1/48 + pi/128 - 10823373/500000000000",
+    "improvement_over_base": "1970574/1000000000000",
+    "decimal_lower": "0.0453553791935035",
+    "decimal_upper": "0.0453553791935036"
+  },
+  "results": [
+    {
+      "id": "path",
+      "status": "PROVED — ANALYTICAL",
+      "source": "CORE_ORDER_STABILITY.md",
+      "hypotheses": "All marked orders on a complete core at or near the optimal split",
+      "scale_and_constants": "continuous; explicit radial and saturation constants",
+      "depends_on": []
+    },
+    {
+      "id": "root",
+      "status": "PROVED — ANALYTICAL",
+      "source": "CORE_CHRONOLOGY_STABILITY.md",
+      "hypotheses": "Uniformly partial A-neighborhoods and truncations",
+      "scale_and_constants": "continuous; sharp local coefficient, ineffective remainder radius",
+      "depends_on": [
+        "path"
+      ]
+    },
+    {
+      "id": "stop",
+      "status": "PROVED — ANALYTICAL",
+      "source": "CLONE_STOP_CLOCKS.md",
+      "hypotheses": "All flat original-neighborhood directions and admissible internal exceptional originals",
+      "scale_and_constants": "continuous; uniform absolute o(t^2)",
+      "depends_on": [
+        "root",
+        "path"
+      ]
+    },
+    {
+      "id": "reopt",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "REOPTIMIZATION_GAIN.md",
+      "hypotheses": "Exact extremal K for a fixed independent genuinely partial A-neighborhood",
+      "scale_and_constants": "continuous; rationally enclosed",
+      "depends_on": [
+        "root",
+        "stop"
+      ]
+    },
+    {
+      "id": "patch",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "UNIFORM_LOCAL_RIGIDITY.md",
+      "hypotheses": "Arbitrary binary mask on s<=1/8, e<=10^-22, .432<=a<=.433",
+      "scale_and_constants": "continuous exact; finite upper +2/n",
+      "depends_on": [
+        "path"
+      ]
+    },
+    {
+      "id": "width",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "RECTANGLE_INTERLEAVING.md",
+      "hypotheses": "Every fixed s<a, sufficiently small e under (8) or (9), optimal split",
+      "scale_and_constants": "continuous exact; explicit verified boxes; finite upper +2/n",
+      "depends_on": [
+        "path",
+        "patch"
+      ]
+    },
+    {
+      "id": "bond",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "DELAYED_FILL_CHARGING.md",
+      "hypotheses": "Alternative independent surplus and bond-charge bounds for rectangular omissions",
+      "scale_and_constants": "finite and continuous; explicit signed errors",
+      "depends_on": []
+    },
+    {
+      "id": "early",
+      "status": "PROVED — ANALYTICAL",
+      "source": "SINGLE_RECTANGLE_INTERLEAVING.md",
+      "hypotheses": "General last-saved-event horizon bound for any bipartite hole pattern",
+      "scale_and_constants": "finite and continuous; explicit",
+      "depends_on": []
+    },
+    {
+      "id": "degree",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "MAXIMUM_MISSING_DEGREE.md",
+      "hypotheses": "Arbitrary binary pattern, max row omissions <=10^-52 and max column omissions <=1/8",
+      "scale_and_constants": "continuous signed; finite upper +2/n",
+      "depends_on": [
+        "patch",
+        "path"
+      ]
+    },
+    {
+      "id": "mindeg",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "POSITIVE_COLUMN_DEGREE.md",
+      "hypotheses": "Triangle-free prefix, min column cross degree d>0 and max row omissions <=10^-14 d^6, including internal originals",
+      "scale_and_constants": "continuous signed cubic remainder; finite upper +2/n",
+      "depends_on": [
+        "degree",
+        "path"
+      ]
+    },
+    {
+      "id": "rectangle_local",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "LOW_DEGREE_TRANSITION.md",
+      "hypotheses": "Every single binary rectangle at small actual optimal-size edit",
+      "scale_and_constants": "coefficient 1/20, radius existential, finite additive 2/n",
+      "depends_on": [
+        "stop",
+        "degree",
+        "patch"
+      ]
+    },
+    {
+      "id": "full_support",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "NEAR_CLONE_RIGIDITY.md",
+      "hypotheses": "Full positive-support weighted near-clones",
+      "scale_and_constants": "continuous; explicit mixed loss",
+      "depends_on": [
+        "path"
+      ]
+    },
+    {
+      "id": "remainder",
+      "status": "PROVED — ANALYTICAL",
+      "source": "UNIFORM_REMAINDERS.md",
+      "hypotheses": "Induced core relative centering; weighted patches and diffuse additions under stated hypotheses",
+      "scale_and_constants": "finite-asymptotic; explicit finite error order, relative tangent rate qualitative",
+      "depends_on": [
+        "patch",
+        "full_support"
+      ]
+    },
+    {
+      "id": "internal",
+      "status": "PROVED — ANALYTICAL",
+      "source": "INTERNAL_EDGE_COMPARISON.md",
+      "hypotheses": "Exact signed projection for arbitrary finite triangle-free prefix/cut",
+      "scale_and_constants": "finite identity and restricted asymptotic corollary",
+      "depends_on": [
+        "root"
+      ]
+    },
+    {
+      "id": "multiscale",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "MULTISCALE_DEFECT.md",
+      "hypotheses": "Threshold D^theta with 3/4<theta<1 and the stated trimmed mass control; necessary conditions for a residual sequence",
+      "scale_and_constants": "finite-asymptotic; explicit gap coefficients",
+      "depends_on": [
+        "degree",
+        "remainder"
+      ]
+    },
+    {
+      "id": "total_degree",
+      "status": "PROVED — RESTRICTED CLASS",
+      "source": "MINIMUM_TOTAL_DEGREE.md",
+      "hypotheses": "Triangle-free prefix, fixed positive normalized minimum total degree, small actual optimal-size edit",
+      "scale_and_constants": "finite +4/n; universal quadratic coefficient 1/100; existential locality radius depends on degree floor",
+      "depends_on": [
+        "mindeg",
+        "remainder",
+        "internal"
+      ]
+    },
+    {
+      "id": "hierarchy",
+      "status": "PROVED — COMPUTER-ASSISTED",
+      "source": "CERTIFICATES.md",
+      "hypotheses": "Bounded ordered templates, weighted four-class boxes and finite searches",
+      "scale_and_constants": "exact integer and rational enclosures; explicit truncation",
+      "depends_on": []
+    },
+    {
+      "id": "counter",
+      "status": "DISPROVED",
+      "source": "COUNTEREXAMPLES.md",
+      "hypotheses": "Unrestricted completion-first equality at arbitrary aspect and absence of projection regret",
+      "scale_and_constants": "analytic construction and certified closed box",
+      "depends_on": [
+        "hierarchy"
+      ]
+    },
+    {
+      "id": "global_upper",
+      "status": "PROVED — COMPUTER-ASSISTED",
+      "source": "GLOBAL_EXCLUSION_BRIDGE.md",
+      "hypotheses": "All coefficient fields, all prefixes and all orders",
+      "scale_and_constants": "asymptotic; exact 263-cap subtraction",
+      "depends_on": []
+    },
+    {
+      "id": "formal",
+      "status": "FORMALLY VERIFIED — LEAN",
+      "source": "SecondOrderAlgebra.lean",
+      "hypotheses": "Ten scalar lemmas, including squareRootBudget and rectangleAllocation",
+      "scale_and_constants": "Lean 4.24.0; see lean_replay.log",
+      "depends_on": []
+    },
+    {
+      "id": "bridge",
+      "status": "CONDITIONAL",
+      "source": "GLOBAL_EXCLUSION_BRIDGE.md",
+      "hypotheses": "Macroscopic strict separation and implications of a universal local modulus",
+      "scale_and_constants": "continuous; explicit far thresholds",
+      "depends_on": []
+    },
+    {
+      "id": "local",
+      "status": "OPEN",
+      "source": "LOCAL_DEFECT_EXCLUSION.md",
+      "hypotheses": "Positive modulus for all triangle-free prefixes at small actual edit",
+      "scale_and_constants": "centered residual inequality (O)",
+      "depends_on": [
+        "multiscale",
+        "internal",
+        "stop",
+        "total_degree"
+      ]
+    },
+    {
+      "id": "global",
+      "status": "OPEN",
+      "source": "OPEN_OBSTRUCTIONS.md",
+      "hypotheses": "Equality of the unrestricted and biclique asymptotic constants",
+      "scale_and_constants": "open interval between restricted lower and improved upper",
+      "depends_on": [
+        "bridge",
+        "local",
+        "global_upper"
+      ]
+    }
+  ]
+}

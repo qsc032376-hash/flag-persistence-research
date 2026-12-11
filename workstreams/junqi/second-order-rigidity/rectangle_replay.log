@@ -1,0 +1,6 @@
+rect- 51 cases; 0 strict optimum gains; 33 positive projected gains; max optimum gain 0
+3x4- 33 cases; 2 strict optimum gains; 26 positive projected gains; max optimum gain 1
+multi- 7 cases; 0 strict optimum gains; 7 positive projected gains; max optimum gain 0
+cycle- 2 cases; 0 strict optimum gains; 2 positive projected gains; max optimum gain 0
+Largest state space 8388608
+Total exact orbit states 1888160
