@@ -1,6 +1,6 @@
 # What changing the core order contributes at second order
 
-**PROVED — ANALYTICAL.** There is an exact formula for the upper second derivative of the *optimized* score. It explains why even the exact optimal-core schedules and their two-exception credits do not give a complete Hessian calculation.
+**PROVED — ANALYTICAL.** There is an exact formula for the upper quadratic coefficient of the *optimized* score, in the convention that multiplies this coefficient by $t^2$. It includes the improvement obtained by varying the core order.
 
 Fix a typed prefix profile, in core units. On its compact feasible marked-law space $\mathcal P$ write the continuous coefficients of the four-vertex polynomial as $P_0,J,P_2,P_3,P_4$, as in the [first variation](FIRST_VARIATION.md). Put $F=\max P_0$, $J_*=\max_{P_0=F} J$ and $\mathcal A=\{P_0=F,\ J=J_*\}$. For $p\in\mathcal A$ define the nonnegative extended real number
 $$
@@ -33,6 +33,6 @@ $$
  \max_{p\in\mathcal A}K(p)\ \ge\
  6B_*+a^2F''(a)/2-a/2\ >\ 1/500 .
 $$
-The same positive discrepancy persists for every fixed $0<d<a$. Thus an order change away from the exact maximizing core face is necessary even for the **attainable lower bound** on this second variation. Merely counting direct two-exception credits at fixed maximizing schedules underestimates the unrestricted upper second derivative. The strict rational comparison follows from the restricted curvature enclosure. [Arithmetic](CONSTANT_CERTIFICATE.md) · [Fill-first and full-support bounds](SECOND_ORDER_RIGIDITY.md)
+The same positive discrepancy persists for every fixed $0<d<a$. Thus an order change away from the exact maximizing core face is necessary even for the **attainable lower bound** on this second variation. Counting direct two-exception credits at fixed maximizing schedules underestimates the unrestricted upper quadratic coefficient. The strict rational comparison follows from the restricted curvature enclosure. [Arithmetic](CONSTANT_CERTIFICATE.md) · [Fill-first and full-support bounds](SECOND_ORDER_RIGIDITY.md)
 
 For a fixed one-sided profile with $F=B_*,J_*=4B_*$, an upper bound strictly below $6B_*$ on the right of (S) proves a quadratic loss in whole-graph units for all sufficiently small $e$. A value above $6B_*$ yields an asymptotic counterexample via a sequence of positive $t$. Equality requires higher-order information. This criterion fixes the core split and the profile; a universal signed edit inequality must also control varying profiles and side proportions. Uniform bounds on $K$ for binary missing rectangles under arbitrary suffixes remain open.
