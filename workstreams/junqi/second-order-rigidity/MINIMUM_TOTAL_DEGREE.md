@@ -1,0 +1,48 @@
+# Uniform local rigidity at positive minimum total original degree
+
+**PROVED — RESTRICTED CLASS.** Fix any $\delta>0$. There are $s_\delta>0$ and $n_\delta$ such that every triangle-free designated prefix of order $n\ge n_\delta$, with original graph minimum degree at least $\delta n$ and $0<D_*\le s_\delta$, satisfies
+$$
+             Q^*(H)/n^4\le B_*-D_*^2/100+4/n.              \tag{D}
+$$
+Here $D_*$ is the true unordered edit count to a spanning biclique of prescribed smaller size $\lfloor\alpha_*n\rfloor$, divided by $n^2$. The suffix is unrestricted. There is no bipartiteness, hole-shape, upper-degree or degree-ratio hypothesis. The coefficient $1/100$ is universal. The radius and the lower threshold on $n$ use compactness. The same signed conclusion holds for asymptotic sequences with a positive lower degree threshold; equivalently for a prefix law with original degree bounded below one can sample the law with a slightly smaller threshold. In the latter formulation concentration of conditional degrees (and a union bound over sampled vertices) preserves the threshold with probability tending to one.
+
+## 1. A relative comparison valid for a nearly bipartite induced core
+
+Let a triangle-free graph have an induced core $C$ on $m$ vertices and $k=o(m)$ remaining vertices. Assume some partition of $C$ approaches the optimal proportions and its internal-original and cross-omission counts are both $o(m^2)$. For a removed vertex $z$ let $w_z$ be its original degree into the larger core class divided by $m$, clipped above at $b_*=1-\alpha_*$. Put $L(w)=\min\{\alpha_*^2w-\alpha_*w^2/2-w^3/6,(b_*-w)^3/6\}$. For $k\ge1$,
+$$
+ Q^*(H)\le Q^*(C)+km^3\bigl(4B_* - k^{-1}\textstyle\sum_z L(w_z)+o(1)\bigr).       \tag{D1}
+$$
+The remainder is uniform along every such sequence, including bounded $k$. This permits internal originals in the retained core.
+
+Here are the details of the extension of the finite rooted tangent. By the [two-sided continuity theorem](../asymptotic-rigidity/ASYMPTOTIC_RIGIDITY.md), $Q^*(C)/m^4\to B_*$ on this cut; both internal originals and cross omissions are allowed there. Put core originals first in an optimizing prefix order, which preserves total prefix reward and all suffix states. Its core-core credit $P_0\le Q^*(C)$ by projection. Its one-exception credit is $m^3\sum_z J_z$, with each $J_z$ bounded, and the other credits contribute $O(k^2m^2)$ uniformly. If (D1) fails by a fixed positive amount in parentheses, then $P_0/m^4\to B_*$. Choose a root maximizing $J_z+L(w_z)$ and take a convergent subsequence of its two original core degrees. Their product is bounded by the core-cross omission density, hence tends to zero.
+
+Rank the retained core-pair and single-root contact times by the equal mixture of their birth distributions. Its maximal jump is $O(1/m)$. Finite sampled distributions of the core-edge tags and unary root-contact tags have a consistent subsequential limit; retain the actual death tags throughout. Triangle constraints are closed. Birth and death comparisons on disjoint sampled endpoint sets have null tie sets in the atomless mixture clock; repeated endpoints cost $O(1/m)$ in the one-root score. These are precisely the comparisons in the [rooted compactness proof](../exceptional-vertex-rigidity/HIGH_DEGREE_EXCEPTIONS.md), §2. The vanishing densities of internal originals and cross holes guarantee a complete bipartite limiting core. Unary marks still account for triangles through the chosen root. Its limiting core score is $B_*$ and its limiting original neighborhood is one-sided. On that maximizing face the one-root theorem gives $J_z+L(w_z)\le4B_*$ in the limit, contradicting the choice. This argument keeps the finite $P_0\le Q^*(C)$ exact and divides no finite core-only error by $k/m$.
+
+## 2. Choose a cut, reassign once, and retain the loss of every marked row
+
+Set $h=\min(\delta,1/4)$ and start with a cut attaining $D_*$. Its cross omission mass $D$ is at most $D_*$. For every vertex let $p,q$ be its original neighbor masses in the two sides. The rectangle between these two neighborhoods is missing by triangle-freeness; hence $pq\le D$. Since $p+q\ge h$, its smaller neighborhood has mass at most $2D/h$. Assign each vertex opposite its larger original neighborhood, with neighborhoods measured in the initial cut. Any vertex that changes side missed at least $\min(|A|,|B|)/n-2D/h$ of its old opposite side. This exceeds $.4$ for small $D_*$ and sufficiently large $n$. The sum of all missing degrees is $2D$, so at most $5D$ vertex mass changes sides. The relabeled smaller-side mass approaches $\alpha_*$ and its cross omissions are at most $6D$. Each vertex now has original cross degree at least $h-2D/h-5D\ge h/2$. Internal edges are retained in this relabeling.
+
+Take $d_0=h/4$ and $\epsilon_0=10^{-14}d_0^6/4$. On the new smaller side mark exactly the rows missing more than $\epsilon_0$ absolute opposite vertex mass. Their mass $r\le6D/\epsilon_0$ tends to zero. Remove them to obtain $C$ of mass $U=1-r$. Write $a_C$ for its smaller-side proportion and $D_C$ for its cross omissions in core units. The retained rows have missing degree at most $\epsilon_0/U\le2\epsilon_0$ in core units. Every retained column has cross degree at least $(h/2-r)/U\ge d_0$. Thus the signed positive-column comparison **including original column-column edges** applies. It gives
+$$
+ q(C)\le F(a_C)-D_C^2/4+2/m,\qquad
+ i_C\le (2\epsilon_C/a_C)D_C\le D_C ,
+$$
+where $i_C$ is the internal original mass and $\epsilon_C$ the maximum row omission. This uses the chronological charging of live internal originals to unfilled pairs. An $O(i_C)$ deletion estimate would not suffice. The new core aspect lies in $[.432,.433]$ for all sufficiently small $D_*$ and large $n$. [Positive column comparison](POSITIVE_COLUMN_DEGREE.md)
+
+All marked vertices lie on the same side of the new cut, so their cross degrees into the larger side are unchanged when measured in original whole-graph units. In core units they are at least $h/2$ and at most $b_C-\epsilon_0/U$, where $b_C=1-a_C$. Eventually $|b_C-b_*|<\epsilon_0/2$. Formula (D1) therefore assigns **every** marked row a loss at least
+$$
+ \lambda=\min\{h/300, (\epsilon_0/2)^3/6\}>0 .
+$$
+Indeed $g(w)/w=\alpha_*^2-\alpha_*w/2-w^2/6\ge1/100$ on $[0,b_*]$ by the certified aspect enclosure. This step does not assume one-sided neighborhoods in the finite prefix. Any minority-side contacts remain in the optimizing orders used in (D1).
+
+## 3. Pass to actual edit
+
+Write $q(C)=Q^*(C)/m^4$ for the finite comparison. Dividing (D1) by $n^4$ gives $q(H)\le U^4q(C)+rU^3(4B_*-\lambda+o(1))$. Use $1-U^4-4rU^3\ge0$ and $B_*-F(a_C)\ge(a_C-\alpha_*)^2/5$. For $r=0$ use the core upper directly. Uniformly at small $D_*$ and large $n$,
+$$
+ B_*-q(H)\ge D_C^2/8+(a_C-\alpha_*)^2/10+\lambda r/4-2/n .
+$$
+The uniformity follows by contradiction along $D_*\to0,n\to\infty$: for fixed $h$ the root-tangent remainder is eventually below $\lambda/4$, while $U\to1$. Fill or delete the core discrepancies, place the marked vertices on the larger side, then adjust to the target size. This gives $D_*\le 2D_C+|a_C-\alpha_*|+2r+1/n$. The square of the first three terms is at most $12D_C^2+3(a_C-\alpha_*)^2+12r^2$. Equivalently apply this inequality to $(D_*-1/n)_+$, using $D_*\le1/2$ when restoring the rounding term. Shrink the locality threshold so that $r\le\lambda$, which makes $\lambda r/4\ge r^2/4$. The coefficient $1/100$ then works for all three terms, proving (D). Every edit in this last paragraph is only used to bound the distance. The signed score comparison was made before these edits.
+
+As a consequence any sequence of counterexamples to qualitative local rigidity must have original minimum degree divided by $n$ tending to zero along a subsequence. Padding a nondegenerate prefix by a vanishing number of isolated vertices is insufficient by itself: the centered tangent retains any core loss $G$ if the padding mass is $O(G)$ and the core approaches the optimal biclique. To turn this observation into a universal modulus one must still control low-total-degree populations above this scale. [Centered absorption](UNIFORM_REMAINDERS.md)
+
+**Few low-degree vertices.** Fix $h_0>0$ and $K<\infty$. The signed quadratic conclusion with a smaller universal coefficient, for example $1/400$, persists along local families in which at most $K D_*^2$ vertex mass has total degree below $h_0$. Discard this mass $r$. Degrees in the surviving graph fall by at most $r$ in whole-graph units, so its normalized minimum degree is at least $h_0/2$ eventually. Its own optimal-size edit $D_C^*$ tends to zero by restriction of the original cut and a size adjustment of at most $O(r+1/n)$. Conversely extending its optimal cut and correcting its size gives $D_*\le (1-r)^2D_C^*+O(r+1/n)$. Apply (D), then (D1) with $L\ge0$ for a cut fitting this core. The latter reattaches the vertices with error $r\,o(1)=o(D_*^2)$ after cancellation of $4B_*r$. Thus $B_*-q(H)\ge D_*^2/400-O(1/n)$ eventually, with a locality radius depending on $K,h_0$. The same two edit inequalities bound the squared-distance rounding error by $O(1/n)$ even if $D_*^2$ is smaller. In particular, on a hypothetical continuum countersequence with $q\ge B_*$, for each fixed $0<h_0<\alpha_*/2$ the mass $r_{h_0}$ below $h_0$ satisfies $r_{h_0}/D_*^2\to\infty$. Also $r_{h_0}=O(D_*)$, since at an optimal-size cut each such vertex must gain at least $\alpha_*-h_0-o(1)$ incident edges, and an edit has only two endpoints. This permits many nearly isolated originals at an intermediate scale and does not resolve that case.

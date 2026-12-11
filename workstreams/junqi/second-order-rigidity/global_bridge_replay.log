@@ -1,0 +1,19 @@
+d >= 111/2000: score below .043724; upper numerator on scale 1e12 = 43722187949
+[0,1/200]    10 caps   late 23066453   loss 23066453
+(1/200,7/1250]     9 caps   late  9539277   loss 22121996
+(7/1250,119/20000]    14 caps   late  5952693   loss 21749005
+(119/20000,61/10000]    17 caps   late  3821612   loss 21662432
+(61/10000,1/160]    27 caps   late  2897177   loss 21652596
+(1/160,63/10000]    19 caps   late  1982099   loss 21675165
+(63/10000,127/20000]    26 caps   late  1636025   loss 21646764
+(127/20000,4/625]    30 caps   late  1316927   loss 21647902
+(4/625,129/20000]    36 caps   late  1001630   loss 21655405
+(129/20000,259/40000]    24 caps   late   671668   loss 21650806
+(259/40000,13/2000]    21 caps   late   515754   loss 21658535
+(13/2000,261/40000]    18 caps   late   341954   loss 21649020
+(261/40000,131/20000]    10 caps   late   180225   loss 21652216
+(131/20000,33/5000]     2 caps   late     9187   loss 21646746
+Independent geometry: 263 caps, 71032356 boxes
+Canonical geometry: 263 caps, 68318468 boxes
+Tail loss numerator 21970617 ; global subtraction 10823373/500000000000
+Upper-constant enclosure on scale 1e16: 453553791935035 453553791935036

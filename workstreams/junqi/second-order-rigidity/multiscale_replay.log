@@ -1,0 +1,4 @@
+marginal cutoff 1/8 maximum row mass 71/125 inversion slack 791/320000
+marginal cutoff 1/4 maximum row mass 1/20 inversion slack 353/160000
+weighted cumulative fill charges 359227/8000000 127048669/2000000000 333851389/2000000000
+diffuse-core coefficient and short-column sharpness checks passed

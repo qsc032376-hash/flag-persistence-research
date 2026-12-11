@@ -1,0 +1,6 @@
+All rational enclosures for (P) passed.
+Normalized excursion lower bounds (early, terminal): 5/5999648 297/512000000
+Maximum late-region charge: 38880107/200000000
+Maximum cubic error divided by D^2: 15220870177393/781250000000000000000000000
+All rational internal-original slack inequalities passed.
+Live-internal capacity checks: 380 prefixes, 327184 suffix states.

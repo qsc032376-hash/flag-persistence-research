@@ -1,0 +1,5 @@
+thin-optimal-aspect checked both slot DPs and both directed fill envelopes
+square-boundary checked both slot DPs and both directed fill envelopes
+near-full-row checked both slot DPs and both directed fill envelopes
+skew-strict-delay checked both slot DPs and both directed fill envelopes
+Closed skew-box attainable advantage exceeds 0.0007663. Arbitrary upper below 0.03247.
