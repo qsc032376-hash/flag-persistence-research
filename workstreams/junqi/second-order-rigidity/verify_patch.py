@@ -34,6 +34,28 @@ def certify_constants():
     print(f'late bill sum {bill1+bill2+bill3} < 11/50')
 
 
+def certify_maximum_degree():
+    epsilon = Q(1, 10**52)
+    a, A, b, B = map(Q, ('.432', '.433', '.567', '.568'))
+    s, k, r, h = map(Q, ('.125', '.49', '.52', '.005'))
+    z_upper = Q(1, 10**26)
+    root_upper = Q(2, 10**13)
+    assert A*epsilon <= z_upper**2 and 2*B*z_upper < root_upper**2
+    assert A*(z_upper+root_upper+epsilon)+B*z_upper < Q('1e-12')
+    assert Q('.98')*(a-h) > Q('1.5')*s and Q('.02')*(b-k) > epsilon
+    assert 1+s/(Q('.98')*(a-h)-s) < Q('1.43')
+    assert epsilon/(b-r-epsilon) < Q('.001')
+    assert 2*Q('.501')/Q('1.5') < Q('.67') and Q('1.001')/Q('.999') < Q('1.01')
+    assert (a-2*z_upper)**2*(k*k-2*B*z_upper) > Q('.20')**2
+    first = Q('1.5')*(h*h+(6*epsilon)**2)
+    middle = first+Q('1.18')*(A*A+r*r-k*k)/2
+    late = first+(Q('1.18')*(Q('.31')**2+r*r-k*k)
+                  +Q('1.44')*(A*A-Q('.31')**2+B*B-r*r))/2
+    assert Q('1.5')*(h+6*epsilon) < min(a-2*s,b-2*epsilon)
+    assert middle < Q('.14') and late < Q('.19')
+    print('maximum-degree theorem: middle bill < 7/50, late bill < 19/100, paid > 1/5')
+
+
 def radical_nonpositive(base, multiplier, square):
     """Test base + multiplier*sqrt(square) <= 0 using integer comparisons."""
     if multiplier == 0 or square == 0:
@@ -75,4 +97,5 @@ if __name__ == '__main__':
     if not __debug__:
         raise SystemExit('Enable assertions for certificate replay.')
     certify_constants()
+    certify_maximum_degree()
     check_graphs()
