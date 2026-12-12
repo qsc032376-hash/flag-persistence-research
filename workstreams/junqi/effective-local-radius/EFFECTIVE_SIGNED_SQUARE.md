@@ -18,7 +18,7 @@ The exact four-endpoint expansion is
 $$
  V=P_0+tJ+t^2P_2+t^3P_3+t^4P_4,\qquad J=\int J_z\,d\nu .
 $$
-Let $I_+,I_-$ be the positive and negative row inversion costs against the optimal smoothed priority path, $I=I_++I_-$. Set $R=F(a)-D^2/2-P_0$ and let $X=\int(x_f+y_f)\,df$ over ordinary missing-pair fills, with $x_f,y_f$ their radii in the internal clock $d\sigma=x\,dx+y\,dy$. The ordinary maximum-missing-degree theorem applies since $2\tau<10^{-52}$ on the smaller side and $2\tau<1/8$ on the larger side. Ignoring exceptional witnesses only increases ordinary credit, so $R\ge0$. This proves (1) directly at $t=0$. For $t>0$ it suffices to study the test
+Let $I_+,I_-$ be the positive and negative row inversion costs against the optimal smoothed priority path, $I=I_++I_-$. Set $R=F(a)-D^2/2-P_0$ and let $X=\int(x_f+y_f)\,df$ over ordinary missing-pair fills, with $x_f,y_f$ their radii in the internal clock $d\sigma=x\,dx+y\,dy$. On this symmetric-cap domain there is also a [direct degree and trim proof](../PR9_AUDIT.md#2-the-ordinary-receipt-5) of the ordinary comparison for conditional pair kernels, including $t=0$. The ordinary maximum-missing-degree theorem applies since $2\tau<10^{-52}$ on the smaller side and $2\tau<1/8$ on the larger side. Ignoring exceptional witnesses only increases ordinary credit, so $R\ge0$. This proves (1) directly at $t=0$. For $t>0$ it suffices to study the test
 $$
                          V\ge G-8N^2.                               \tag{2}
 $$
@@ -86,7 +86,7 @@ More explicitly, restrict the contact-surplus integral to good roots in the favo
 | Ordinary fill still outstanding at a $B$ contact | At most $3.3(y_f+\delta)$ per fill on the good roots, by integrating their prior contact mass. |
 | Root originals at an ordinary fill | At most $\mathbb E_\nu[(d_A+d_B)\mathbf1_{\rm good}]$ per fill, in this distinct event role. |
 | Internal events with live root originals | At most $(5+7/\tau)X+R$ after the signed delay payments, per unit of good-root probability. Each clock integral of $M$ is the sum of the corresponding prior clock lengths of each individual fill. |
-| Terminal wrong-priority rectangles | A given radius pair is counted at most once in each orientation, giving the two separate inverse-gap factors and total at most $3300 I$ per unit of good-root probability. |
+| Terminal wrong-priority rectangles | Both tests can charge the same negative-row pair. Each test counts it at most once. The sum of the two inverse-gap factors gives at most $3300 I$ per unit of good-root probability. |
 | Canonical path gain | The same positive-row functional for every good root, with total multiplicity $\nu(\mathrm{good})\le1$. |
 
 The contact and fill estimates use the same fill variable where indicated; their numerical coefficients **add**, giving the $(8.3+7/\tau)X$ allowance in the one-root proof. They are not independent uses of a subtracted $X$ budget. The total averaged allowance in (8) is multiplied by $t$. In (9) every linear use of the common $R$ has been added into $C_RtR$, the square-root gains have been added before squaring, and the unnormalized ordinary score subtracts $R$ once. This is why the bound is uniform in the number of root types and their overlaps.

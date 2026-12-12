@@ -1,6 +1,6 @@
 # PR #9 review checklist for the signed square
 
-Reference text [0491f1a](https://github.com/qsc032376-hash/flag-persistence-research/commit/0491f1a04ab70ba404ad2b637ecfb120c36e7103). Equation numbers refer to [the signed estimate](EFFECTIVE_SIGNED_SQUARE.md). This is a reading guide by the author. The analytical steps below require independent review. The [Betti bridge](../BETTI_BRIDGE.md) takes the local result as input.
+Reference text [0491f1a](https://github.com/qsc032376-hash/flag-persistence-research/commit/0491f1a04ab70ba404ad2b637ecfb120c36e7103). Equation numbers refer to [the signed estimate](EFFECTIVE_SIGNED_SQUARE.md). This is a reading guide by the author. The [independent audit from c9b0831](../PR9_AUDIT.md) records the analytical checks, repairs and verification boundary. The [Betti bridge](../BETTI_BRIDGE.md) takes the local result as input.
 
 ## Inputs and quantifiers
 

@@ -1,6 +1,8 @@
 # From the local lifetime estimate to Betti persistence
 
-**Review note for PR #9, based on 0491f1a.** The relevant graph of an arbitrary order is the graph of **all edges free at insertion**. On a normal order it is an actual triangle-free prefix. On an arbitrary order the original graph at the corresponding index can contain triangles. The local estimate controls the Betti sum when every cut limit of these free graphs has target edit at most $10^{-1000000}$. Showing this for every near-maximizing sequence is the outstanding stability step.
+**PR #9, audited from c9b0831.** [Analytical checks and limitations](PR9_AUDIT.md) · [Reverse comparison](REVERSE_TRANSFER.md) · [Finite sampling](FINITE_SAMPLING.md)
+
+The relevant graph of an arbitrary order is the graph of **all edges free at insertion**. On a normal order it is an actual triangle-free prefix. On an arbitrary order the original graph at the corresponding index can contain triangles. The local estimate controls the Betti sum when every cut limit of these free graphs has target edit at most $10^{-1000000}$. Showing this for every near-maximizing sequence is the outstanding stability step.
 
 The published Conjecture 34 asks for the balanced construction to maximize degree-one total persistence. It already fails over every field at 12 vertices, where the balanced maximum is 519 and the unbalanced witness scores 520. The remaining asymptotic questions are whether the *best split* gives the unrestricted leading coefficient and which graphs near-maximizers must approach. Even a positive answer to both would leave exact finite optimization as a separate problem. [Published question and counterexample](TRANSFER.md) · [12-vertex exhaustion](UNRESTRICTED_N12.md) · [Optimal biclique profile](BIPARTITE_OPTIMUM.md)
 
@@ -10,7 +12,7 @@ Use one edge per step on $K_n$, adding every clique with its last edge. Write $G
 $$
  D_n(G)=n^{-2}\min_{|A|=k}|E(G)\triangle E(K_{A,A^c})|.
 $$
-This is defined even for graphs containing triangles. Set $B_*=F(\alpha)$, $d=10^{-1000000}$ and use the conservative coefficient $c=0.1598167563$ from the local theorem under review. [Local statement](effective-local-radius/EFFECTIVE_LOCAL_RIGIDITY.md)
+This is defined even for graphs containing triangles. Set $B_*=F(\alpha)$, $d=10^{-1000000}$ and use the conservative coefficient $c=0.1598167563$ from the local theorem. [Local statement](effective-local-radius/EFFECTIVE_LOCAL_RIGIDITY.md)
 
 | Graph | What the Betti comparison permits |
 |---|---|
@@ -24,7 +26,7 @@ For a specified $H$, let $L_i$ consist of its present edges lying in no current 
 
 ## 2. The actual filtration and its normal order
 
-Let $\pi^\uparrow$ stably move the free edges to the front. A triangle-creating edge followed immediately by a free edge can be swapped without changing their types. The triangle-creating edge retains its earlier witness. Moving the free edge earlier cannot supply it with a witness. Only the intermediate state changes. On inserting the triangle-creating edge the homology map is surjective by eliminating that edge with a triangle boundary. The free insertion is injective and raises $\beta_1$ by one when its endpoints were already connected. Triangle-creating insertions cannot change connectivity. A free edge therefore has the same component-merge status when it moves past a triangle-creating insertion. Each such inversion involving a cycle-creating free edge gains at least one unit under sorting.
+Let $\pi^\uparrow$ stably move the free edges to the front. A triangle-creating edge followed immediately by a free edge can be swapped without changing their types. The triangle-creating edge retains its earlier witness. Moving the free edge earlier cannot supply it with a witness. Only the intermediate state changes. On inserting the triangle-creating edge the homology map is surjective by eliminating that edge with a triangle boundary. The free insertion is injective and raises $\beta_1$ by one when its endpoints were already connected. Triangle-creating insertions cannot change connectivity. A free edge therefore has the same component-merge status when it moves past a triangle-creating insertion. Each such inversion involving a cycle-creating free edge gains at least one unit under sorting. In particular the gain is at least the sum, over those free cycle births, of the number of triangle-creating insertions preceding each in the unsorted order. The component partition is determined just by the earlier free edges, whose relative order is unchanged.
 
 If $l$ of the first $h$ positions were triangle-creating, exactly $l$ free edges occur later. At most $n-1$ of these merge components. With $u_n=l/n^2$,
 $$
@@ -40,7 +42,7 @@ The first actual state is controlled unconditionally relative to the free graph.
 
 ## 3. Transfer at the same limiting edit
 
-Take any subsequence on which the equal-block representations of $H_f$ converge in cut distance to $W$. Write $V_W$ for the maximum marked prefix reward at this limit and $D_*(W)$ for the minimum prescribed-size edit, allowing atomless lifts. Then
+Take any subsequence on which the equal-block representations of $H_f$ converge in cut distance to $W$. Write $V_W$ for the maximum marked prefix reward at this limit and $D_*(W)$ for the infimum of prescribed-size edit, allowing atomless lifts. Then
 $$
  D_n(H_f)\longrightarrow D_*(W),\qquad
  \limsup \{P(\pi)/n^4+u_n^2\}\le V_W.                                \tag{3}
@@ -56,6 +58,8 @@ This is an all-fields rank inequality. A common witness set supplies unit bounda
 
 The representatives are a uniform sample without replacement. Each fixed induced pattern frequency converges in probability to that of $W$ by its expectation and the variance bound from overlapping tuples, $O_m(1/s+1/n)$ for pattern size $m$. Expansion changes this frequency by $O_m(1/s+s/n)$ from collisions and unequal part sizes. The graphon sampling theorem gives $J\to W$ in cut distance in probability. Any persistent excess of $\mathbb E Q^*(J)/n^4$ above $V_W$ would, by boundedness, yield a deterministic sequence converging to $W$ and exceeding its upper envelope. The marked compactness theorem rules this out. Since $0\le l^2-l(l-n+1)_+\le l(n-1)=O(n^3)$, combining with (1) proves (3). A labeled sampled graph need not be edit-close to the original labeled graph. Only their intrinsic target-size distances need to agree in the limit. [Fixed-limit transfer](asymptotic-rigidity/STRUCTURAL_LEMMAS.md) · [Definition and upper envelope of $V_W$](asymptotic-rigidity/GRAPH_LIMIT_REDUCTION.md)
 
+**Exact converse at the level of the envelope.** For this same $W$, [auxiliary witnesses](REVERSE_TRANSFER.md) turn arbitrary template suffixes into normal orders with free graphs tending to $W$. A single sequence attains $V_W$ for both normalized reward and normalized Betti persistence uniformly in the field. Thus (3) identifies the optimized limiting Betti value at each free-graph limit. In particular the maximizing free limits are exactly the maximizing prefix limits. The witnesses have vanishing vertex mass, so simply ignoring them in an individual order would not prove this converse.
+
 ## 4. The local consequence for Betti orders
 
 Assume $\limsup D_n(H_f)\le d$. Apply (3) to a cut-convergent subsequence realizing the upper limit below, using compactness of graphons. The local theorem (including its zero-distance case) gives
@@ -70,7 +74,9 @@ $$
 $$
 In particular if $\liminf P/n^4\ge B_*-\epsilon$ on this local branch, $\limsup D_n(H_f)\le\sqrt{\epsilon/c}$. With $\epsilon=0$ both actual states in (2) have vanishing target edit. For near-global maximizers the score hypothesis follows from the biclique lower bound. Entry into the local branch still needs justification. These are limiting inequalities. In particular (4) does not make the sampling error negligible relative to a shrinking $D_n^2$ at every finite $n$.
 
-**Finite scope.** Suppose $H_f$ is a complete blow-up with $r$ independent classes, $D_n(H_f)\le d/2$ and $n\ge 2\cdot10^{1000000}$. The direct finite bound is
+**Finite scope.** For arbitrary $H_f$ at $D_n(H_f)\le d/4$ and $n\ge2/d$, the [finite sampling estimate](FINITE_SAMPLING.md) yields an explicit penalty $c(D_n(H_f)-8\eta)_+^2/49$, $\eta=\lceil\sqrt n\rceil/n$, an $O(n^{-1/2})$ error and an additional $\tfrac12\exp(-d^2/(8\eta))$. It applies even if the representative graph has no triangle-creating completion. The finite error can dominate the penalty. The asymptotic comparison (4) retains the full $c$.
+
+For a stronger direct finite comparison, suppose $H_f$ is a complete blow-up with $r$ independent classes, $D_n(H_f)\le d/2$ and $n\ge 2\cdot10^{1000000}$. The direct finite bound is
 $$
  \frac{P(\pi)+l(l-n+1)_+}{n^4}
  \le B_*-cD_n(H_f)^2+\frac3n+\frac{N n(4\lceil\sqrt n\rceil+r)}{n^4}.
@@ -81,7 +87,7 @@ Here the prefix condition refers to the sorted graph, so (1) also covers an init
 
 ## 5. What remains for the main workstream
 
-Let $C_*=\lim M_n(\mathbb F)/n^4=\lim Q_n/n^4\ge B_*$, where $Q_n$ maximizes the designated score over all prefixes. The following are equivalent given the local theorem.
+Let $C_*=\lim M_n(\mathbb F)/n^4=\lim Q_n/n^4\ge B_*$, where $Q_n$ maximizes the designated score over all prefixes. The following are equivalent given the local theorem. Sequences may run along arbitrary increasing sizes and the coefficient field may vary. Equivalently one can fix any field throughout, since the reverse construction is simultaneous.
 
 1. All sequences with $M_n(\mathbb F)-P=o(n^4)$ satisfy $\limsup D_n(H_f)\le d$.
 2. Every such sequence satisfies $D_n(H_f)\to0$. The actual $G_{h_*}$ then also satisfies $D_n(G_{h_*})\to0$.
@@ -91,7 +97,9 @@ Let $C_*=\lim M_n(\mathbb F)/n^4=\lim Q_n/n^4\ge B_*$, where $Q_n$ maximizes the
 
 **Strict separation implies entry.** From any violating subsequence extract a cut limit with distance at least $d$ and $V_W\ge B_*$ by the fixed-limit bound (3). This contradicts separation.
 
-**Convergence implies strict separation.** First use (4) on maximizing orders to obtain $C_*=B_*$. If strict separation fails, compactness of the marked decorations and continuity of prescribed edit give a maximizing far law. The sampling direction of the upper-envelope theorem gives finite designated prefixes $H$ tending to this law's prefix and orders with $Q_H/n^4\to C_*$. Their Betti sums are near-optimal since $P\ge Q_H-N(n-1)$. If $j$ additional edges are free, sort while keeping $H$ first. This weakly increases its designated reward, and designating the full free graph adds at least $j(j+1)/2$ credits in that new block. Hence $Q_n-Q_H\ge j(j+1)/2$, so $j=o(n^2)$. The free graphs have the same positive limiting edit as $H$, contradicting (2) of the list. [Sorting and the extra-original budget](asymptotic-rigidity/STRUCTURAL_LEMMAS.md)
+**Convergence implies strict separation.** First use (4) on maximizing orders to obtain $C_*=B_*$. If strict separation fails, compactness of the marked decorations and continuity of prescribed edit give a maximizing far law. By the [reverse theorem](REVERSE_TRANSFER.md) there are normal orders with free graphs tending to its prefix and Betti scores tending after normalization to $C_*$. They contradict assertion 2. This argument also works at distance exactly $d$.
+
+**Independent check of this last implication.** Without auxiliary witnesses, the sampling direction of the upper-envelope theorem gives finite designated prefixes $H$ tending to this law's prefix and orders with $Q_H/n^4\to C_*$. Their Betti sums are near-optimal since $P\ge Q_H-N(n-1)$. If $j$ additional edges are free, sort while keeping $H$ first. This weakly increases its designated reward, and designating the full free graph adds at least $j(j+1)/2$ credits in that new block. Hence $Q_n-Q_H\ge j(j+1)/2$, so $j=o(n^2)$. The free graphs have the same positive limiting edit as $H$, contradicting (2) of the list. [Sorting and the extra-original budget](asymptotic-rigidity/STRUCTURAL_LEMMAS.md)
 
 For the value $C_*=B_*$ alone the non-strict far upper suffices. For stability, an equivalent route is to show that every maximizing free limit has zero induced one-edge-triple density. The neighborhood-cut bound gives distance at most $3\sigma$ to some biclique. At $\sigma=0$ compactness of the split parameter identifies a biclique, and the unique maximizing split selects $\alpha_*$. Mere bipartiteness permits incomplete cross neighborhoods. The existing far-set reduction supplies a concrete interface. With $\sigma$ one sixth of the probability of exactly one edge on three independent vertices, it excludes $D_*\ge d$ and $\sigma\le d^3/768$ by a strict gap. A strict upper below $B_*$ for the remaining laws with $D_*\ge d$ and $\sigma>d^3/768$ would finish the stability step. The cited moment hierarchy also permits imposing the single closed constraint $\sigma\ge d^3/768$ for a sufficient certificate. This describes a target for an independent proof. Existence of a successful certificate has yet to be established. [Far-set reduction, Theorems 1–2](second-order-rigidity/GLOBAL_EXCLUSION_BRIDGE.md) · [Moment hierarchy](global-structural-theory/UNRESTRICTED_PROOF_ARCHITECTURE.md)
 
