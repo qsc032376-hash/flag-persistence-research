@@ -1,0 +1,245 @@
+{
+ "workstream": "youyang/adaptive-defect-structure",
+ "base": "junqi/low-degree-attachment-rigidity (PR #9)",
+ "results": [
+  {
+   "id": "L",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "exact ledger Q_H(pi)=Q*(K_pq)-m(m+1)/2-sum Dead+sum_int[(p-kA)(q-kB)-|M cap IxI|+Res]-Reg",
+   "file": "MULTI_RECTANGLE.md#1",
+   "checks": [
+    "ledger_check.py"
+   ]
+  },
+  {
+   "id": "W,C,WC,T",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "witness inclusion, set/weighted capacity, triple bound",
+   "file": "MULTI_RECTANGLE.md#2",
+   "checks": [
+    "lemma_check.py"
+   ]
+  },
+  {
+   "id": "P",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "L <= (a-x)(b-y)-|M cap IxI|+2mu(Delta_A/x+Delta_B/y), no caps",
+   "file": "MULTI_RECTANGLE.md#2",
+   "checks": [
+    "lemma_check.py"
+   ]
+  },
+  {
+   "id": "I",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "T_A <= 2/(1-beta) g_A r_A + mu theta_A/beta",
+   "file": "MULTI_RECTANGLE.md#2",
+   "checks": [
+    "lemma_check.py"
+   ]
+  },
+  {
+   "id": "R2",
+   "status": "PROVED-COMPUTER-ASSISTED",
+   "statement": "degenerate paths lose >= 4.01e-5 for a in [0.42,0.45]",
+   "file": "PATH_REGRET.md",
+   "checks": [
+    "theorem_m_certificate.py",
+    "regret_replay.cpp"
+   ]
+  },
+  {
+   "id": "M",
+   "status": "PROVED-ANALYTICAL+EXACT-CERTIFICATE",
+   "statement": "a in [0.42,0.45], all missing degrees <= 1e-4 n, any hole pattern, any chronology: q <= F(a)-D^2/2 <= B*-D^2/2",
+   "file": "MULTI_RECTANGLE.md#5",
+   "depends": [
+    "L",
+    "P",
+    "I",
+    "R2",
+    "BIPARTITE_OPTIMUM Thm 1-2"
+   ],
+   "checks": [
+    "theorem_m_certificate.py"
+   ]
+  },
+  {
+   "id": "M-curv",
+   "status": "CONDITIONAL",
+   "statement": "q <= B* - K_-/(2(1+K_-)) D*^2 given certified -F''>=K_- on [0.42,0.45]",
+   "file": "MULTI_RECTANGLE.md#6"
+  },
+  {
+   "id": "A1",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "cut-relative ledger with internal originals; m >= max(nu(J_A)q, nu(J_B)p)",
+   "file": "ADAPTIVE_PARTITIONS.md#A1"
+  },
+  {
+   "id": "A3",
+   "status": "PROVED",
+   "statement": "any cut (not necessarily max/nearest) meeting Theorem M hypotheses certifies q <= F(a)-D^2/2",
+   "file": "ADAPTIVE_PARTITIONS.md#A2"
+  },
+  {
+   "id": "A4",
+   "status": "PROVED-COMPUTER-ASSISTED-EXHAUSTIVE",
+   "statement": "adaptive fill-first cut bound for all bipartite triangle-free graphs n<=7",
+   "file": "ADAPTIVE_PARTITIONS.md#A3",
+   "checks": [
+    "scan_adaptive.py"
+   ]
+  },
+  {
+   "id": "AFC",
+   "status": "DISPROVED",
+   "statement": "adaptive fill-first cut bound for all n",
+   "witness": "n=13: K_{2,11} minus 4 pairs at one vertex, Q>=574 > 573; certified infinite family a=3/26, limiting excess >= 4.1e-4",
+   "file": "AFC_DISPROOF.md"
+  },
+  {
+   "id": "nearest",
+   "status": "DISPROVED",
+   "statement": "nearest biclique as comparison cut",
+   "witness": "H={01,12,13,14,25,26}: Q*=68 > 38"
+  },
+  {
+   "id": "Jfree",
+   "status": "DISPROVED",
+   "statement": "cut bound ignoring internal originals",
+   "witness": "C5 + isolated vertex, surplus 2"
+  },
+  {
+   "id": "O6",
+   "status": "CONNECTION-NOT-EXECUTED",
+   "statement": "new rows for 52-variable relaxation",
+   "file": "OVERLAP_INEQUALITIES.md#O6"
+  },
+  {
+   "id": "C*=B*",
+   "status": "OPEN"
+  },
+  {
+   "id": "AFC_alpha",
+   "status": "OPEN",
+   "statement": "AFC for cut aspects in a window around alpha_* (e.g. [0.30,0.50])",
+   "evidence": "family gap negative for a>=0.30 (numerical); local search none at 0.38-0.50"
+  },
+  {
+   "id": "U1",
+   "status": "PROVED-ANALYTICAL-EXACT",
+   "statement": "Q_H(pi)=Q_{H-J}(pi~)+sum_J d_e - sum_{c<i<=h} i; unified ledger for all triangle-free H and all cuts",
+   "file": "UNIFIED_NONBIPARTITE.md",
+   "checks": [
+    "unified_check.py"
+   ]
+  },
+  {
+   "id": "U2",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "sum_z deg_same deg_other = sum_{M} codeg; locally optimal cuts: 4j^2 <= |V(J)| sum_M codeg; caps force J empty",
+   "file": "UNIFIED_NONBIPARTITE.md",
+   "checks": [
+    "unified_check.py"
+   ]
+  },
+  {
+   "id": "U3",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "internal originals die only at fills of holes or internal edges at their endpoints",
+   "file": "UNIFIED_NONBIPARTITE.md",
+   "checks": [
+    "unified_check.py"
+   ]
+  },
+  {
+   "id": "nonbip-exclusion",
+   "status": "OPEN",
+   "statement": "strict exclusion for nonbipartite prefixes (needs Theorem M with exceptional set)"
+  },
+  {
+   "id": "N",
+   "status": "PROVED-ANALYTICAL-FINITE-EXACT",
+   "statement": "no caps, any aspect: activation-respecting chronologies satisfy Q_H(pi) <= Q*(K_pq)-m(m+1)/2 (exact identity with nonnegative losses)",
+   "file": "ACTIVATION_RESPECTING.md",
+   "checks": [
+    "theorem_n_check.py",
+    "qstar_r.cpp"
+   ]
+  },
+  {
+   "id": "N'",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "excess over AFC is supported on late holes; T_A+E_B-S <= (2/x)mu_late^A Delta_A + (2/y) mu_late^B Delta_B",
+   "file": "ACTIVATION_RESPECTING.md",
+   "checks": [
+    "theorem_n_check.py"
+   ]
+  },
+  {
+   "id": "AFC_alpha/cap-free M",
+   "status": "OPEN",
+   "evidence": "500 local searches at aspect 0.30-0.50, n<=24, no violation; PR #7 nonclone below AFC by De^2/6"
+  },
+  {
+   "id": "E",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "AFC attained exactly for K_pq - XxY, |Y|<=2, when a lattice-optimal path starts on B (holds in all computed cases, p<q); equality iff Dead, |M cap IxI|, S, Reg vanish",
+   "file": "TIGHTNESS_AND_OBSTRUCTIONS.md",
+   "checks": [
+    "equality_family.log"
+   ]
+  },
+  {
+   "id": "O1",
+   "status": "PROOF-SKETCH-FROM-AUDITED-LEMMAS",
+   "statement": "T_A - g_A(b-y) <= mu_A^late max(sqrt(12 r_A/s), 8 r_A/s), s=b-y>=8r_A, B missing degrees unrestricted",
+   "file": "TIGHTNESS_AND_OBSTRUCTIONS.md"
+  },
+  {
+   "id": "B1-B3",
+   "status": "OPEN",
+   "statement": "B1 resolved pointwise (TWO_SIDED_CAPACITY.md); B2 debit accounting and B3 lossless remainder lower bound remain open",
+   "file": "TIGHTNESS_AND_OBSTRUCTIONS.md"
+  },
+  {
+   "id": "tight-search",
+   "status": "EVIDENCE",
+   "statement": "28 targeted searches near alpha_*, no AFC violation, equality in 18",
+   "file": "tight_family_search.log"
+  },
+  {
+   "id": "TC1",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "per-witness capacity |Lambda_v| <= g + sqrt(2 g t_v) + 2 t_v; set capacity |S| <= g + sqrt(2 sigma_S); no caps",
+   "file": "TWO_SIDED_CAPACITY.md",
+   "checks": [
+    "two_sided_check.py"
+   ]
+  },
+  {
+   "id": "TC2",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "two-sided residual bounds for all three late-hole classes; Res = O(sqrt(slack*mu_late)) + 2 mu_late, slack coefficient 1, no caps",
+   "file": "TWO_SIDED_CAPACITY.md",
+   "checks": [
+    "two_sided_check.py"
+   ]
+  },
+  {
+   "id": "TC3",
+   "status": "PROVED-EXPLICIT-FAMILY",
+   "statement": "K_{T,Lambda} family: leading constant of TC2 exact; Res/mu unbounded; tradeoff eta*c >= 1/2 optimal",
+   "file": "TWO_SIDED_CAPACITY.md",
+   "checks": [
+    "two_sided_check.py"
+   ]
+  },
+  {
+   "id": "TC-integration",
+   "status": "OPEN",
+   "statement": "time-integrated accounting of geometric-mean residuals (needed for cap-free Theorem M / AFC near alpha_*)"
+  }
+ ]
+}

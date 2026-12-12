@@ -1,0 +1,104 @@
+Sat Dec 12 02:51:10 UTC 2026
+== Theorem M certificate (exact rationals / integers)
+# Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
+  a in [0.420,0.425]  regret c0 >= 4.015e-05
+  a in [0.425,0.430]  regret c0 >= 5.221e-05
+  a in [0.430,0.435]  regret c0 >= 6.573e-05
+  a in [0.435,0.440]  regret c0 >= 7.985e-05
+  a in [0.440,0.445]  regret c0 >= 9.508e-05
+  a in [0.445,0.450]  regret c0 >= 1.115e-04
+# regret certified: c0 >= 4.0145e-05  (3s)
+  a in [0.420,0.421]: cs<=0.4332  Cmax<=0.2166  Dwin>=0.2381  deg.residual<=2.57e-05
+  a in [0.430,0.431]: cs<=0.4336  Cmax<=0.2166  Dwin>=0.2396  deg.residual<=2.55e-05
+  a in [0.440,0.441]: cs<=0.4341  Cmax<=0.2168  Dwin>=0.2408  deg.residual<=2.54e-05
+# scalar inequalities: 480 checks passed
+# PASS
+== independent regret replay (C++ __int128)
+# regret_replay N=300
+a in [420,425]/1000  m_min_scaled=8201117168000  OK
+a in [425,430]/1000  m_min_scaled=10629641975625  OK
+a in [430,435]/1000  m_min_scaled=13338606367600  OK
+a in [435,440]/1000  m_min_scaled=16155604684000  OK
+a in [440,445]/1000  m_min_scaled=19182319804800  OK
+a in [445,450]/1000  m_min_scaled=22443574332875  OK
+# PASS
+== lemma audit
+# lemma_check: 20000 trials (seed 1) passed; Lemma P exercised in 10792
+# lemma_check: 20000 trials (seed 2) passed; Lemma P exercised in 10748
+== ledger replay
+# ledger_check: 400 random chronologies (seed 7) passed; 40 also compared with exact Q*
+== capped hole scans
+# p q rA rB 4 5 1 1 instances 4 max excess (0, ((0, 4),))
+# p q rA rB 5 5 1 1 instances 3 max excess (0, ((0, 4),))
+# p q rA rB 4 5 2 2 instances 8 max excess (0, ((0, 4),))
+# p q rA rB 4 6 1 1 instances 3 max excess (0, ((0, 5),))
+== hole scans
+# p q 3 3 instances 17 max excess 0 at ((0, 0),)
+# caps rA,rB<=1: instances 3 max excess 0 at ((0, 0),)
+# p q 3 4 instances 51 max excess 0 at ((0, 0),)
+# caps rA,rB<=1: instances 3 max excess 0 at ((0, 0),)
+# p q 2 5 instances 19 max excess 5 at ((0, 0), (1, 0))
+# caps rA,rB<=1: instances 2 max excess 0 at ((0, 0),)
+# p q 3 5 instances 39 max excess 1 at ((0, 0), (1, 0), (2, 0))
+# caps rA,rB<=1: instances 3 max excess 0 at ((0, 0),)
+# p q 4 4 instances 86 max excess 1 at ((0, 0), (0, 1), (0, 2), (0, 3), (1, 0), (2, 0))
+# caps rA,rB<=1: instances 4 max excess 0 at ((0, 0),)
+== adaptive cut rules, exhaustive
+# n 5 graphs 14
+# ADAPT: failures 0; max Q*-bound 0 at [(0, 1), (1, 2)]
+# ADAPT0: failures 0; max Q*-bound 0 at [(0, 1), (1, 2)]
+# NEAREST: failures 2; max Q*-bound 3 at [(1, 3), (2, 3), (3, 4)]
+# MAXCUT: failures 0; max Q*-bound 0 at [(0, 1), (1, 2)]
+# n 6 graphs 38
+# ADAPT: failures 2; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+# ADAPT0: failures 0; max Q*-bound 0 at [(0, 3), (0, 4), (3, 5), (4, 5)]
+# NEAREST: failures 13; max Q*-bound 13 at [(0, 1), (1, 2), (1, 4), (1, 5), (2, 3)]
+# MAXCUT: failures 2; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+# n 7 graphs 107
+# ADAPT: failures 8; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+# ADAPT0: failures 0; max Q*-bound 0 at [(0, 2), (0, 5), (1, 2), (1, 5), (2, 4), (4, 5)]
+# NEAREST: failures 36; max Q*-bound 30 at [(0, 1), (1, 2), (1, 3), (1, 4), (2, 5), (2, 6)]
+# MAXCUT: failures 8; max Q*-bound 2 at [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+== AFC counterexamples (exact)
+s=1 c=1 e=4 v=7 n=13 p=2 q=11 h=18 m=4
+Q_H(pi)            = 574   (/n^4 = 0.0200973)
+Q*(K_{p,q})        = 583   (/n^4 = 0.0204125)
+AFC bound          = 573   (/n^4 = 0.0200623)
+Q_H(pi) - AFC      = 1   AFC VIOLATED
+Q_H(pi) - Q*(K_pq) = -9
+s=10 c=5 e=40 v=75 n=130 p=15 q=115 h=1325 m=400
+Q_H(pi)            = 5293125   (/n^4 = 0.0185327)
+Q*(K_{p,q})        = 5192705   (/n^4 = 0.0181811)
+AFC bound          = 5112505   (/n^4 = 0.0179003)
+Q_H(pi) - AFC      = 180620   AFC VIOLATED
+Q_H(pi) - Q*(K_pq) = 100420
+Q 574 AFC 573 diff 1
+lower limit of Q_H(pi_k)/n^4 : 0.01875335539138452
+upper for F(a)-D^2/2 (N=200)  : 0.01834282633038989
+certified asymptotic gap     >= 0.0004105290609946328 (exact rational, positive)
+== AFC local search (heuristic)
+# trials=50 seed=11 iters=5000 n in [12,20] aspect in [0.380,0.500]: violations=0, max(best found - AFC bound)=0
+== unified nonbipartite comparison
+# unified_check: 3000 random prefixes/cuts/chronologies (seed 1) passed U1, U1L, U2, U3
+# unified_check: 3000 random prefixes/cuts/chronologies (seed 2) passed U1, U1L, U2, U3
+== Theorem N (activation-respecting)
+# N1: 165 hole classes (n<=9): R* <= AFC in all; max(R*-AFC)=0; delayed fills gain Q*-R*>0 in 26 classes, max gain 8
+# N2: 3000 random delayed-fill chronologies: excess vanishes without late holes; late-hole triple bound holds
+# N3: AFC witness orders fill X x Y only after the Y clique activates every Y vertex -> not activation-respecting (by construction, step 1 precedes step 5)
+== equality family (exact, fill-first only)
+fam=1 n=20 p=9 s1=8 s2=2 m=16 seed=1: best found 6397  AFC 6397  diff 0 
+fam=1 n=20 p=9 s1=8 s2=3 m=24 seed=1: best found 6225  AFC 6233  diff -8 
+fam=1 n=36 p=16 s1=15 s2=2 m=30 seed=1: best found 70067  AFC 70067  diff 0 
+fam=1 n=36 p=16 s1=15 s2=3 m=45 seed=1: best found 69482  AFC 69497  diff -15 
+fam=1 n=52 p=22 s1=21 s2=2 m=42 seed=1: best found 309537  AFC 309537  diff 0 
+fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21 
+== two-sided capacity (TC1-TC3)
+# two_sided_check: 20000 random cap-free states (seed 1), 10580 witness sets: W, S, TC-A, TC-B, AA hold
+# sharpness (t, l, Res, mu, Res/mu, Res/sqrt(2 gB IA mu), TC holds):
+#   (1, 8, 40, 10, 4.0, 1.414, True)
+#   (1, 32, 80, 10, 8.0, 1.155, True)
+#   (1, 128, 160, 10, 16.0, 1.069, True)
+#   (2, 128, 220, 20, 11.0, 1.068, True)
+#   (1, 512, 320, 10, 32.0, 1.033, True)
+#   (4, 512, 610, 40, 15.25, 1.016, True)
+== ALL PASS

@@ -1,0 +1,21 @@
+# Youyang — adaptive partitions and overlapping defects
+
+Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md) [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md) [TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md) and [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
+
+To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random tests).
+
+| file | role |
+|---|---|
+| `qstar.cpp` | exact $Q^*(H)$ over all chronologies (subset DP), independent of earlier code |
+| `common.py` | shared helpers: the biclique lattice optimum $S^*(p,q)$ and the batch interface |
+| `theorem_m_certificate.py` | exact regret DP and 480 interval inequalities for Theorem M |
+| `regret_replay.cpp` | independent `__int128` replay of the regret margins |
+| `lemma_check.py`, `ledger_check.py` | exact randomised audits of every finite lemma and of the ledger |
+| `scan_holes.py`, `scan_caps.py`, `scan_adaptive.py`, `random_adaptive.py` | exact counterexample searches |
+| `path_dp.py`, `Fnum.py`, `explore_regret.py` | exploration only (floating point); not part of any certificate |
+| `afc_counterexample.cpp`, `afc_check.py`, `afc_continuum_certificate.py` | exact AFC counterexamples (two independent implementations) and the certified infinite family |
+| `afc_local_search.cpp` | heuristic search over chronologies for AFC violations by aspect |
+| `unified_check.py` | exact audit of the unified nonbipartite identities U1–U3 |
+| `qstar_r.cpp`, `theorem_n_check.py` | exact activation-respecting optimum and Theorem N/N′ checks |
+| `tight_family_search.cpp` | targeted search on the families where AFC is tight; equality-family replays |
+| `two_sided_check.py` | exact audit of the two-sided capacity theorem and its sharpness family |
