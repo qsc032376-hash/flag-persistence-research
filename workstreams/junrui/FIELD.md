@@ -1,5 +1,7 @@
 # Field rigidity through fourteen vertices
 
+**Update.** The [complete 14-vertex search](EXACT.md) subsequently established $M_{14}=1055$ and forced a visit to $K_{6,8}$ in every optimizer. The earlier domination argument below stands independently.
+
 Junrui · continuation of [PR 12](https://github.com/qsc032376-hash/flag-persistence-research/pull/12)
 
 **Computer-assisted theorems.** Over every field, $M_{13}=756$. Every optimal order visits $K_{6,7}$. At 14 vertices every optimal order has a free-edge graph with domination number at most two. At both sizes **every stage of every optimal order has torsion-free integral first homology**. This excludes irreducible 13-vertex torsion from optimal orders without enumerating torsion graphs. Together with [the earlier results](SHARP.md) it gives $M_n(\mathbb F)=M_n(\mathbb Q)$ through 14. The new computations use no torsion classification.

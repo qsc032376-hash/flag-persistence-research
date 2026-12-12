@@ -121,8 +121,8 @@ def layer_upper(n, m):
 
 
 N=int(sys.argv[1])
-assert N in (13,14)
-lo,limit=(32,756) if N==13 else (36,1055)
+assert N in (13,14,15)
+lo,limit={13:(32,756),14:(36,1055),15:(41,1441)}[N]
 def U(i):
     return i+1-next(s for s in range(1,N+1) if s*s//4>=i)
 env=[U(i) if i<=N*N//4 else layer_upper(N,i) for i in range(comb(N,2)+1)]

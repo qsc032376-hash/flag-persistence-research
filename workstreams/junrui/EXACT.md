@@ -1,0 +1,35 @@
+# Exact unrestricted optimum at 14 vertices
+
+**Computer-assisted theorem.** For every field, $M_{14}=1055$. Every maximizing order passes through $K_{6,8}$. In particular the return to a balanced split at 13 vertices ends at 14. This statement concerns the unrestricted maximum.
+
+The [earlier proof](FIELD.md) excluded all normal orders with at most 35 free edges (ceiling 1036) and all remaining prefixes lacking a dominating pair (ceiling 1054). Normalization puts the free edges first without decreasing persistence. The same census leaves 31,436 dominated connected triangle-free graphs up to isomorphism. Four are complete bipartite. For smaller sides 4, 5, 6 and 7 the exact restricted scores are respectively 854, 996, 1055 and 1046 by the prefix and clique-expansion formulas of [PR 11](RESULTS.md). See the [attaining order](bipartite_witness_n14.json).
+
+The new [binary replay](complete14.log) bounds all other 31,432 dominated cases by 1054, including potential ties with the balanced score. For each such graph H, every supergraph has two induced cones covering its vertices as a partition. The two-piece lemma in FIELD.md proves integral first homology is free. Thus computing binary ranks in this part gives the answer over every field. The previous proof and this run together account for every normal order.
+
+For an independent check of the suffix rank method, the [signed replay](signed14.log) certifies the same ceiling for **all 84,964** non-complete-bipartite cases, with no domination assumption. The two methods share the census, stage envelope, prefix bound, twin test and recursion principle. These checks are not a formal verification of those shared components.
+
+For every optimizer, sorting preserves the identity of its free set. This set must therefore be $K_{6,8}$. If the first internal insertion preceded a remaining cross edge, all cross edges at both endpoints of that insertion must already be present. Otherwise the later cross edge to some opposite vertex would not be free. Moving the next free insertion left across intervening nonfree insertions cannot hurt. Swapping it over the first internal insertion then strictly improves the middle Betti number, since the latter kills at least five units by the independent new triangles. Thus even the unsorted optimizer visits $K_{6,8}$.
+
+## Incremental rank certificates
+
+At a connected m-edge state the first Betti number equals $m-(n-1)-r$ with r the triangle boundary rank. The search starts with no triangles. The new triangles for an insertion are exactly those indexed by current common neighbors. Maintain the span along the recursion, pushing each new pivot index to a stack. Rows of the previous basis are never changed. On returning to a sibling, clearing exactly the pushed pivots restores the old state. The binary version uses full edge coordinates and XOR. The signed version uses the chord coordinates of a fixed spanning tree of the initial connected H. Projection is injective on graph cycles over every field, because a forest has no nonzero cycles.
+
+In the signed version each stored row has entries in $\{0,1,-1\}$, with the first nonzero entry equal to 1. The row for vertices $a<b<c$ has signs $+,+,-$ on $ab,bc,ac$. Carry out signed integer elimination, switching to integer arrays when mask subtraction would produce a coefficient of magnitude two. The array path stops on multipliers above one million in absolute value. At most 105 updates of size at most one million each occur per coordinate, within signed 32-bit range. A row without an admissible unit pivot or with an unrepresentable tail may be discarded. Every retained row is an integral combination of triangle columns and their distinct unit pivots certify independence over every field. The count remains a lower bound even after discards. The parent Betti cap remains valid by suffix monotonicity.
+
+At a child, even a partial rank lower bound gives a valid cap c. If c plus the sum of future layer bounds capped at c fits the remaining budget, skip the rest of its triangles and the child. Otherwise complete the update and recurse with c charged to the budget. As in FIELD.md, memoized budgets apply to the labeled graph, since each proved bound holds for every field and every continuation. Clearing the cache loses only speed. Both programs enumerate all legal children up to actual twin transpositions.
+
+An unsuccessful attempt proves nothing. The signed checker retries a deterministic vertex permutation to change the spanning tree and pivot order, restarting with an empty cache. A single successful labeling suffices by isomorphism. On 14 vertices 84,960 cases passed immediately and four required a second labeling. All cases passed. The first binary run expanded 99,792,561 states and generated 1,798,925,596 children. The signed run counted 213,592,990 expansions and 4,014,978,336 children including retries.
+
+## Replay
+
+Run in this directory after the 14-vertex build and original replay described in FIELD.md. Both C++ programs include search.cpp, and require a GCC or Clang compatible compiler with unsigned 128-bit integers. The recorded compiler was Zig 0.13.0 in C++ mode. On Windows append .exe to executable names.
+
+~~~sh
+python -B build.py 14
+c++ -O3 -std=c++17 dominated.cpp -o dominated
+python -B complete14.py ./dominated 8
+c++ -O3 -std=c++17 -DSIZE=14 signed.cpp -o signed14
+python -B signed.py ./signed14 10 14
+~~~
+
+The Python drivers check graph rows, classify exceptions and require every scheduled case to succeed. Hashes cover sorted per-class records. The graph files are regenerated by build.py. The worker count is configurable. No enumeration of flag torsion graphs is required.
