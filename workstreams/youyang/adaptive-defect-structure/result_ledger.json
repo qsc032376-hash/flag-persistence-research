@@ -299,6 +299,44 @@
    "id": "verification-function",
    "status": "OPEN",
    "statement": "potential V on relaxed state with V(start)=AFC and L+dV<=0 for all moves"
+  },
+  {
+   "id": "LXXIII-A",
+   "status": "PROVED-ANALYTICAL+EXHAUSTIVE",
+   "statement": "triangle-free iff (core bipartite, root neighbourhoods independent, adjacent roots disjoint neighbourhoods, H[E] triangle-free); canonical type map total; decomposition count exact (66,452 graphs)",
+   "file": "EXCEPTIONAL_DECOMPOSITION.md",
+   "checks": [
+    "exceptional_decomposition_check.py"
+   ]
+  },
+  {
+   "id": "LXXIII-B",
+   "status": "PROVED",
+   "statement": "exact repartition budget identity; clone-like roots independent; absorption into Theorem M: q <= F(a')-D'^2/2 <= B*-D'^2/2 with 0 <= D'-D_core <= e*rho+eA*eB when max(r_c,rho)+e <= 1e-4 and a' in [0.42,0.45]",
+   "file": "EXCEPTIONAL_DECOMPOSITION.md",
+   "checks": [
+    "exceptional_decomposition_check.py"
+   ]
+  },
+  {
+   "id": "LXXIII-C1-C2",
+   "status": "PROVED",
+   "statement": "forced internal originals >= odd-cycle packing (fractional); unplaceable mass >= w(E)-2 alpha_w; internal originals force holes via codegree identity",
+   "file": "EXCEPTIONAL_DECOMPOSITION.md",
+   "checks": [
+    "exceptional_decomposition_check.py"
+   ]
+  },
+  {
+   "id": "LXXIII-C3",
+   "status": "EXACT-COMPUTATION",
+   "statement": "n<=7 nonbipartite strictly below BIC (gaps 3,8,8); core+C5 n<=9: 40/40 below BIC, 29/40 beat every bipartite reduct",
+   "file": "exceptional_c_tests.log"
+  },
+  {
+   "id": "LXXIII-C4",
+   "status": "PARTIAL/OPEN",
+   "statement": "non-bipartiteness is not a loss vs reducts nor at first order; strict loss vs benchmark must come from forced holes (second order, open)"
   }
  ]
 }

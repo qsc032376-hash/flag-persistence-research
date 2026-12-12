@@ -25,7 +25,9 @@ echo "== equality family (exact, fill-first only)"; for n in 20 36 52; do p=$(py
 echo "== two-sided capacity (TC1-TC3)"; python3 -B two_sided_check.py 20000 1
 echo "== joint charging: necessity witnesses"; python3 -B payer_witness_check.py; ./projection_test 10 1 0.38 0.5 1500 10 14
 ./projection_test 8 3 0.38 0.5 800 10 12 payer free
+echo "== LXXIII exceptional decomposition"; python3 -B exceptional_decomposition_check.py
 if [ "$1" = "--full" ]; then
+  echo "== LXXIII-C exact tests (slow)"; python3 -B exceptional_c_tests.py 40 1
   echo "== adaptive cut rule, random (slow)"; for n in 8 9 10; do python3 -B random_adaptive.py $n 150 $n; done
 fi
 echo "== ALL PASS"

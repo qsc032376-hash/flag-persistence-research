@@ -1,4 +1,4 @@
-Sat Dec 12 18:10:11 UTC 2026
+Sat Dec 12 20:06:38 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -106,4 +106,8 @@ fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21
 #   residual - (isolated holes + fill debits) = 13 > 0 : fills+slack+isolated holes cannot pay; regret 16 pays
 # aspect [0.38,0.50] n in [10,14]: 10 prefixes, adversarial search; projection LOSES (Q(pi)>Q(P pi)) in 10; max Q(pi)-Q(P pi) = 372
 # free-time test aspect [0.38,0.50] n in [10,12]: 8 prefixes; Xhat>0 (needs explicit regret) in 7; max Xhat=87
+== LXXIII exceptional decomposition
+# A: 55 (core, holes, k) cases, 66452 legal graphs: characterisation exact, type map total, decomposition count exact
+# B: repartition budget identity exact on 12000 random placements; same-side clone-like roots never adjacent
+# C: 400 random exceptional graphs: min internal originals >= edge-disjoint odd-cycle packing (with and without side preferences)
 == ALL PASS

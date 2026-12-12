@@ -100,6 +100,15 @@ Not completed. Results:
 
 [JOINT_CHARGING.md](JOINT_CHARGING.md)
 
+## LXXIII: exceptional sets
+
+- **A1/A2 (proved; exhaustive over 66,452 graphs):** an exact characterisation of legal configurations with arbitrary triangle-free $H[E]$, giving a canonical type decomposition that misses nothing.
+- **B1–B3 (proved):** an exact repartition-budget identity; clone-like roots are automatically independent; **absorption**: clone-like exceptional populations with arbitrary $H[E]$ reduce to Theorem M, so $q\le B_*-D'^2/2$, with budget change at most $e\rho+e_Ae_B$.
+- **C1/C2 (proved):** odd-cycle packing, weighted independent set and fractional-chromatic lower bounds on forced internal originals; internal originals force holes.
+- **C3/C4 (exact tests):** non-bipartiteness is **not** a loss relative to bipartite reducts (29 of 40 beat them), nor at first order. Every tested nonbipartite graph is strictly below the biclique benchmark. A strict loss must come from forced holes; that part is open.
+
+[EXCEPTIONAL_DECOMPOSITION.md](EXCEPTIONAL_DECOMPOSITION.md)
+
 ## Reproduction
 
 ```sh

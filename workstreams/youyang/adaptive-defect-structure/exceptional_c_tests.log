@@ -1,0 +1,6 @@
+# C3a n=5: 1 nonbipartite triangle-free graphs; BIC=23; max nonbipartite Q*=20 (strict gap 3); best bipartite non-biclique Q*=22
+# C3a n=6: 3 nonbipartite triangle-free graphs; BIC=49; max nonbipartite Q*=41 (strict gap 8); best bipartite non-biclique Q*=46
+# C3a n=7: 19 nonbipartite triangle-free graphs; BIC=91; max nonbipartite Q*=83 (strict gap 8); best bipartite non-biclique Q*=90
+# C3b: 40 core+C5 configurations (n<=9): best bipartite reduct beats H in 9, H beats every reduct in 29, ties 2; Q*(H) < BIC(n) in 40/40
+#   largest advantage of the nonbipartite H over its best bipartite reduct: 7 (n=8, core 1x2)
+#   witness edges: [(0, 1), (0, 2), (3, 4), (4, 5), (5, 6), (6, 7), (7, 3)]
