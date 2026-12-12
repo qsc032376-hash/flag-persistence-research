@@ -1,4 +1,4 @@
-# Exact unrestricted optimum at 14 vertices
+# Exact unrestricted optima through 15 vertices
 
 **Computer-assisted theorem.** For every field, $M_{14}=1055$. Every maximizing order passes through $K_{6,8}$. In particular the return to a balanced split at 13 vertices ends at 14. This statement concerns the unrestricted maximum.
 
@@ -52,3 +52,17 @@ The [small-size replay](small.log) applies exactly the same signed argument to 7
 The strict interchange argument above works throughout the table, as the smaller side is at least three. In particular the first strict failure of balanced optimality is 12 even among unrestricted orders. For 2 through 6 the earlier labeled DP and the balanced construction attain the same maximum. The 10- and 11-vertex rows close the gaps left by PR 11. The 12-vertex row rechecks the previous result with a different suffix implementation sharing the same layer recurrence and census method.
 
 Run `python -B small.py` from this directory with c++ on PATH, or supply a compiler command such as `python -B small.py zig c++`. The earlier n=14 signed run used the same calculation before the size and ceiling constants were generalized to include smaller sizes.
+
+## Fifteen vertices
+
+**Computer-assisted theorem.** Over every coefficient field $M_{15}=1441$, and every maximizing order visits $K_{7,8}$. In particular any field-dependent global optimum must have at least 16 vertices.
+
+The [generated layer bounds and census](build15.log) give a maximum upper bound of 1425 for normal prefixes through 40 edges. The remaining 41–56 edge layers contain 730,594 connected triangle-free isomorphism classes. The four complete bipartite cases, with smaller parts 4, 5, 6 and 7, give respectively 1103, 1310, 1420 and 1441. The [attaining order](bipartite_witness_n15.json) includes signed profiles. For the other 730,590 classes the [signed search](signed15.log) certifies the strict ceiling 1440. Of these, 730,534 passed on the first labeling and 56 on the second. The search counted 10,075,474,679 expanded states and 240,780,651,411 generated children including retries. The same strict swap argument forces the visit even before normalizing. The two-piece lemma then implies that the entire order has torsion-free first homology at every stage.
+
+All 16 layer counts agree between the generator and the search after adding back one complete bipartite class at each of 44, 50, 54 and 56 edges. The full search was run once. Its engine is the signed method above with 15 vertices, 105 possible edges, maximum cap 42 and budget 1440. The size dispatch was subsequently generalized to the smaller replays without changing that recursion. This is a computational proof subject to the census and search implementation, without a separate independent 15-vertex search or Lean formalization.
+
+~~~sh
+python -B build.py 15
+c++ -O3 -std=c++17 -DSIZE=15 signed.cpp -o signed15
+python -B signed.py ./signed15 10 15
+~~~

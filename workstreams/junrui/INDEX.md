@@ -4,7 +4,7 @@ Use the latest results below when earlier notes give a smaller verified range. A
 
 | Question | Established result | Argument and evidence |
 |---|---|---|
-| Unrestricted persistence | Exact values through 14, including 221, 350, 520, 756, 1055 at sizes 10–14. The first balanced failure is 12. | [Exact certificates](EXACT.md), [census and pruning proof](FIELD.md), [small replay](small.log) |
+| Unrestricted persistence | Exact values through 15, including 221, 350, 520, 756, 1055, 1441 at sizes 10–15. The first balanced failure is 12. | [Exact certificates](EXACT.md), [census and pruning proof](FIELD.md), [small replay](small.log), [15-vertex search](signed15.log) |
 | All-size field independence | A dominating pair in the free-edge graph suffices. A link criterion covers more graphs. The unrestricted statement remains open. | [Two-piece theorem](FIELD.md), [missing-pair thresholds](HOLES.md) |
 | Transfer | Uniform upper error at most $(\sqrt3/4)n^{7/2}+O(n^3)$ and exact cubic order for the difference of the two restricted optima. The global cubic target remains open. | [Proof and checks](SHARP.md) |
 | Characteristic effects on one order | Sharp polynomial exponent four for each prime. A nearly quartic discrepancy can coexist with asymptotic optimality. | [Construction](WINDING.md), [irreducible example](winding13.json), [combined order](graft.log) |
