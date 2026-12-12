@@ -1,5 +1,7 @@
 # Sharp transfer bounds and field rigidity
 
+**Follow-up.** [Field rigidity through fourteen vertices](FIELD.md) settles the 13-vertex case left open below, proves the exact unrestricted optimum at 13 and extends field independence through 14.
+
 Junrui, Assignment II, based on [PR 11](https://github.com/qsc032376-hash/flag-persistence-research/pull/11). See [the previous note](RESULTS.md) for definitions, normal ordering and the original proofs. All sums count stages after insertion. Write $N=\binom n2$, $T=\binom{N+1}2$ and $D=N+n\binom{n-1}2$.
 
 **Proved here.** Uniformly in the field,
