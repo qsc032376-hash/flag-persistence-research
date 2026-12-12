@@ -57,6 +57,16 @@ Neither is proved in full; they are one open problem, at the level of PR #7's OP
 
 Evidence: 500 searches near $\alpha_*$ found no violation. [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md)
 
+## Fourth round: late holes, exact remainders, signed regret
+
+None of the three is achieved in full. Results:
+
+- **Proposition E** (proved): AFC is attained **exactly** near $\alpha_*$ for $K_{p,q}\setminus(X\times Y)$ with $|Y|\le2$ (48 of 48 exact replays, $n\le52$). Any proof must therefore be lossless.
+- **O1** (proof sketch from audited lemmas): A-side late-hole control with $B$ missing degrees unrestricted.
+- **Obstructions B1–B3**, quantified. The concrete next step is a capacity lemma with factor $1+o(1)$ in place of $2/(1-\beta)$. Signed regret alone raises the caps by at most a constant factor.
+
+[TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md)
+
 ## Reproduction
 
 ```sh

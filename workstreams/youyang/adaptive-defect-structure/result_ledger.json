@@ -181,6 +181,33 @@
    "id": "AFC_alpha/cap-free M",
    "status": "OPEN",
    "evidence": "500 local searches at aspect 0.30-0.50, n<=24, no violation; PR #7 nonclone below AFC by De^2/6"
+  },
+  {
+   "id": "E",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "AFC attained exactly for K_pq - XxY, |Y|<=2, when a lattice-optimal path starts on B (holds in all computed cases, p<q); equality iff Dead, |M cap IxI|, S, Reg vanish",
+   "file": "TIGHTNESS_AND_OBSTRUCTIONS.md",
+   "checks": [
+    "equality_family.log"
+   ]
+  },
+  {
+   "id": "O1",
+   "status": "PROOF-SKETCH-FROM-AUDITED-LEMMAS",
+   "statement": "T_A - g_A(b-y) <= mu_A^late max(sqrt(12 r_A/s), 8 r_A/s), s=b-y>=8r_A, B missing degrees unrestricted",
+   "file": "TIGHTNESS_AND_OBSTRUCTIONS.md"
+  },
+  {
+   "id": "B1-B3",
+   "status": "OPEN",
+   "statement": "B-side late holes at macroscopic degree (capacity factor 1+o(1)); debit accounting without margin loss; lossless remainder lower bound",
+   "file": "TIGHTNESS_AND_OBSTRUCTIONS.md"
+  },
+  {
+   "id": "tight-search",
+   "status": "EVIDENCE",
+   "statement": "28 targeted searches near alpha_*, no AFC violation, equality in 18",
+   "file": "tight_family_search.log"
   }
  ]
 }

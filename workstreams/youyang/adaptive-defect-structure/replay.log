@@ -1,4 +1,4 @@
-Sat Dec 12 01:57:54 UTC 2026
+Sat Dec 12 02:21:09 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -85,4 +85,11 @@ certified asymptotic gap     >= 0.0004105290609946328 (exact rational, positive)
 # N1: 165 hole classes (n<=9): R* <= AFC in all; max(R*-AFC)=0; delayed fills gain Q*-R*>0 in 26 classes, max gain 8
 # N2: 3000 random delayed-fill chronologies: excess vanishes without late holes; late-hole triple bound holds
 # N3: AFC witness orders fill X x Y only after the Y clique activates every Y vertex -> not activation-respecting (by construction, step 1 precedes step 5)
+== equality family (exact, fill-first only)
+fam=1 n=20 p=9 s1=8 s2=2 m=16 seed=1: best found 6397  AFC 6397  diff 0 
+fam=1 n=20 p=9 s1=8 s2=3 m=24 seed=1: best found 6225  AFC 6233  diff -8 
+fam=1 n=36 p=16 s1=15 s2=2 m=30 seed=1: best found 70067  AFC 70067  diff 0 
+fam=1 n=36 p=16 s1=15 s2=3 m=45 seed=1: best found 69482  AFC 69497  diff -15 
+fam=1 n=52 p=22 s1=21 s2=2 m=42 seed=1: best found 309537  AFC 309537  diff 0 
+fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21 
 == ALL PASS
