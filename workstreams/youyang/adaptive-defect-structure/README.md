@@ -1,6 +1,6 @@
 # Youyang — adaptive partitions and overlapping defects
 
-Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) and [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
+Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md) and [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
 
 To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random tests).
 
@@ -16,3 +16,4 @@ To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random t
 | `afc_counterexample.cpp`, `afc_check.py`, `afc_continuum_certificate.py` | exact AFC counterexamples (two independent implementations) and the certified infinite family |
 | `afc_local_search.cpp` | heuristic search over chronologies for AFC violations by aspect |
 | `unified_check.py` | exact audit of the unified nonbipartite identities U1–U3 |
+| `qstar_r.cpp`, `theorem_n_check.py` | exact activation-respecting optimum and Theorem N/N′ checks |

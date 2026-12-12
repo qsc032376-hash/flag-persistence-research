@@ -27,6 +27,7 @@ Every search below is exact, over all chronologies (`qstar.cpp` subset DP).
 
 ## OPEN
 
+0. **AFC near $\alpha_*$ / cap-free Theorem M.** Theorem N settles activation-respecting chronologies, and Theorem N′ localises the rest on late holes. A residual estimate for late holes at macroscopic missing degree, exact to third order, is the missing piece (ACTIVATION_RESPECTING.md).
 1. **Larger caps.** Theorem M needs both missing-degree caps at $10^{-4}$. The bottleneck is the regret of degenerate chronology paths, $c_0\approx4\cdot10^{-5}$. The early and late fill charging has a margin of about 10%. A one-sided cap, as in PR #8's $(10^{-52},1/8)$ theorem, is open with these tools.
 2. **Conjecture AFC$_\alpha$**: the adaptive fill-first cut bound restricted to aspects in a window around $\alpha_*$, such as $[0.30,0.50]$. The unrestricted version is disproved.
 3. **Nonbipartite exclusion.** The unified identity U1 and the codegree bound $j\le\frac12\sqrt{\zeta D}$ (UNIFIED_NONBIPARTITE.md) reduce this to a version of Theorem M with an exceptional set of positive mass. That version is open.

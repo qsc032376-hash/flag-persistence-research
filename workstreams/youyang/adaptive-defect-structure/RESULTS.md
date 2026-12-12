@@ -34,7 +34,8 @@ The proof rests on three ingredients:
 | PROVED — ANALYTICAL (exact) | Unified comparison for **all triangle-free prefixes and all cuts**: the deletion identity U1 and the unified ledger; the hole-codegree identity and $4j^2\le|V(J)|\sum_M\mathrm{codeg}$; incompatibility of caps with internal originals; the death certificate for internal originals | UNIFIED_NONBIPARTITE |
 | CONDITIONAL | $q\le B_*-\frac{K_-}{2(1+K_-)}D_*^2$, given a certified curvature lower bound $K_-$ on $[0.42,0.45]$. As $K_-\to-F''(\alpha_*)$ the constant tends to PR #9's $0.1598$. | MULTI_RECTANGLE §6 |
 | CONNECTION (not executed) | O1–O5 as new valid rows for the 52-variable relaxation | OVERLAP_INEQUALITIES O6 |
-| OPEN | Larger or one-sided caps; AFC$_\alpha$ (aspect window); Theorem M with an exceptional set (which would give nonbipartite exclusion); macroscopic exclusion; $C_*=B_*$ | COUNTEREXAMPLES_AND_OPEN |
+| PROVED — ANALYTICAL (finite, exact, no caps) | **Theorem N**: AFC holds for every $n$ and every aspect over activation-respecting chronologies (no hole left open after an endpoint activates); the continuum gives cap-free $F(a)-D^2/2$ for this class. **Theorem N′**: in general the excess over AFC comes only from late holes, bounded by $\frac2x\mu^A_{\rm late}\Delta_A+\frac2y\mu^B_{\rm late}\Delta_B$ | ACTIVATION_RESPECTING |
+| OPEN | AFC near $\alpha_*$ for arbitrary chronologies, and cap-free Theorem M (both imply PR #7's open quadratic-loss problem); larger or one-sided caps; AFC$_\alpha$ (aspect window); Theorem M with an exceptional set (which would give nonbipartite exclusion); macroscopic exclusion; $C_*=B_*$ | COUNTEREXAMPLES_AND_OPEN |
 
 ## What is new relative to PRs #8 and #9
 
@@ -46,6 +47,15 @@ The proof rests on three ingredients:
 
 - **AFC cannot be proved for arbitrary $n$: it is false.** It holds for $n\le7$ but fails at $n=13$. A certified infinite family exists at aspect $3/26$, with limiting excess at least $4.1\cdot10^{-4}$. No violation was found near $\alpha_*$. [AFC_DISPROOF.md](AFC_DISPROOF.md)
 - **Unified comparison for nonbipartite prefixes.** This is an exact identity that turns any triangle-free prefix into a bipartite prefix plus explicitly paid internal-original lifetimes, relative to any cut. Non-bipartiteness is shown to cost holes, $j\le\frac12\sqrt{\zeta D}$. Strict nonbipartite exclusion remains open. [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md)
+
+## Third round: AFC near $\alpha_*$ and removing the caps
+
+Neither is proved in full; they are one open problem, at the level of PR #7's OPEN item. Proved instead:
+
+- **Theorem N** (cap-free, every $n$, every aspect, for activation-respecting chronologies).
+- **Theorem N′**: every possible violation is localised on late holes, with an explicit bound.
+
+Evidence: 500 searches near $\alpha_*$ found no violation. [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md)
 
 ## Reproduction
 

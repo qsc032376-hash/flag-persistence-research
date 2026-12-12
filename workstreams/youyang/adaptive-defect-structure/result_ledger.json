@@ -157,6 +157,30 @@
    "id": "nonbip-exclusion",
    "status": "OPEN",
    "statement": "strict exclusion for nonbipartite prefixes (needs Theorem M with exceptional set)"
+  },
+  {
+   "id": "N",
+   "status": "PROVED-ANALYTICAL-FINITE-EXACT",
+   "statement": "no caps, any aspect: activation-respecting chronologies satisfy Q_H(pi) <= Q*(K_pq)-m(m+1)/2 (exact identity with nonnegative losses)",
+   "file": "ACTIVATION_RESPECTING.md",
+   "checks": [
+    "theorem_n_check.py",
+    "qstar_r.cpp"
+   ]
+  },
+  {
+   "id": "N'",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "excess over AFC is supported on late holes; T_A+E_B-S <= (2/x)mu_late^A Delta_A + (2/y) mu_late^B Delta_B",
+   "file": "ACTIVATION_RESPECTING.md",
+   "checks": [
+    "theorem_n_check.py"
+   ]
+  },
+  {
+   "id": "AFC_alpha/cap-free M",
+   "status": "OPEN",
+   "evidence": "500 local searches at aspect 0.30-0.50, n<=24, no violation; PR #7 nonclone below AFC by De^2/6"
   }
  ]
 }

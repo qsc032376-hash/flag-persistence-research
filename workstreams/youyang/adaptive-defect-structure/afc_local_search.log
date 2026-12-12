@@ -1,3 +1,5 @@
 # trials=200 seed=11 iters=20000 n in [12,24] aspect in [0.380,0.500]: violations=0, max(best found - AFC bound)=0
 VIOLATION n=18 p=2 m=5 Q>=1635 bound=1633 gap=2
 # trials=200 seed=12 iters=20000 n in [12,24] aspect in [0.050,0.250]: violations=1, max(best found - AFC bound)=2
+# trials=150 seed=21 iters=20000 n in [14,20] aspect in [0.380,0.500]: violations=0, max(best found - AFC bound)=0
+# trials=150 seed=22 iters=20000 n in [14,20] aspect in [0.300,0.380]: violations=0, max(best found - AFC bound)=0
