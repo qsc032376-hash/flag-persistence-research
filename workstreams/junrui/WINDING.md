@@ -56,3 +56,20 @@ The remaining edge graph has fewer than $\delta n^3$ triangles by summing edge c
 ## Verification
 
 Run `python -B winding.py` in this directory. [The log](winding.log) checks the integer presentations in seven examples, every single-vertex deletion in the 13-vertex case, signed stage profiles, finite slope equations and all 34,320 triangles in a 120-block test. The asymptotic arguments are written proofs. The examples do not certify any dependence of the unrestricted optimum.
+
+## 5. A near-optimal order can still have a nearly quartic field gap
+
+The preceding packing can coexist with near-optimal persistence. Write $P_F$ for the score of a given order in field F. Fix a prime p and take $n=m+t$ with $t$ tending to infinity and $t=o(n)$. There exists a normal order on n vertices with
+$$
+ 0\le M_n(\mathbb F_p)-P_{\mathbb F_p}\le 2tn^3,\qquad
+ P_{\mathbb F_p}-P_{\mathbb Q}\ \ge\ n^2t^2\exp(-O_p(\sqrt{\log t})).
+$$
+One may replace the first inequality with the analogous rational deficit by starting with a rational optimum instead.
+
+First, for any field, $M_n-M_m\le 2tn^3$. Restrict an optimal order to m vertices. Each of the at most tn removed insertion indices costs at most $\binom n2$ Betti units. At every retained index, deleting t vertices costs at most tn more units, since attaching a vertex increases first Betti number by at most the reduced component count of the link, at most n. There are at most $\binom m2$ retained indices. This proves the stated bound with room to spare.
+
+Use a normal optimum on m vertices as the main block. On the t others perform the packing of Section 3. Place the main free prefix first, then the other free edges including any filler star, joining all components by tree bridges, including a single bridge between blocks. Complete the gadget cycles. Now execute the main legal suffix while leaving the second block alone. Finish the remaining order by distance-two insertions. All steps have the required insertion type. During the main steps its homology is a direct summand, since one bridge creates neither a cycle nor a triangle. Thus the selected field retains at least its m-vertex optimum. During every main suffix stage the torsion gain from the second block is present, plus a nonnegative gain from the main graph. Mantel gives at least $\binom m2-\lfloor m^2/4\rfloor$ such stages. This proves the claim.
+
+Taking $t=\lfloor n/\log n\rfloor$ and a rational optimum gives **one sequence of normal orders asymptotically optimal over every field**, with a field gap $n^{4-o(1)}$ for the prescribed p. Indeed every field's score is at least the rational score, and the separately optimized field spread is $O(n^{7/2})$ by the uniform transfer. For $t=\lfloor\sqrt n\rfloor$ the same construction has deficit $O(n^{7/2})$ in every field and a gap at least $n^{3-o(1)}$. This explains why knowing just the leading constant, even for nearly optimal orders, cannot remove individual-order field effects. No exact optimizer is claimed for the combined order.
+
+[The finite check](graft.py) combines the 13-vertex optimum with one 13-vertex torsion block. It validates all 325 insertion types and computes signed ranks through stage 123. The extra binary class survives at least 37 indices. See [graft.log](graft.log).
