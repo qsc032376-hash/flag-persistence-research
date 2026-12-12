@@ -1,0 +1,24 @@
+python -B workstreams/junrui/sharp.py
+12-vertex irreducible / extension ceilings (375, 'KCp`fjiV~{Vk', 0, 1) (506, 'JEhbtj{rve?', 10, 3)
+All 407 cases below 520. Largest ceilings: [(506, 'JEhbtj{rve?', 10, 3), (490, 'JEhbtj{rve?', 9, 3), (478, 'JCZJdq}xuu?', 10, 3), (474, 'JEhbtj{rve?', 8, 3)]
+13-vertex extensions 3706 largest ceilings [(752, 'JEhbtj{rve?', 18, 6), (749, 'JEhbtj{rve?', 17, 6), (744, 'JEhbtj{rve?', 16, 6), (737, 'JEhbtj{rve?', 15, 6), (727, 'JEhbtj{rve?', 14, 6), (722, 'JCZJdq}xuu?', 18, 6)]
+n,k,upper error floor 12 6 1913
+n,k,upper error floor 50 12 327209
+n,k,upper error floor 100 17 3843790
+n,k,upper error floor 1000 54 13245320306
+n,k,upper error floor 10000 173 42656143484657
+n,k,upper error floor 1000000 1732 432318156844702134517
+Conditioned rank and subset counts passed on 100 normal orders
+restricted n,B,Q,gap,B splits,Q splits 11 350 575 225 [5] [5]
+restricted n,B,Q,gap,B splits,Q splits 12 520 815 295 [5] [5]
+restricted n,B,Q,gap,B splits,Q splits 13 756 1133 377 [6] [6]
+restricted n,B,Q,gap,B splits,Q splits 20 5111 6533 1422 [9] [9]
+restricted n,B,Q,gap,B splits,Q splits 40 96051 107851 11800 [18] [17]
+restricted n,B,Q,gap,B splits,Q splits 60 512389 552756 40367 [26] [26]
+PASS
+exit 0
+../lean-4.8.0-windows/bin/lean.exe --version
+Lean (version 4.8.0, x86_64-w64-windows-gnu, commit df668f00e6c0, Release)
+exit 0
+../lean-4.8.0-windows/bin/lean.exe workstreams/junrui/Sharp.lean
+exit 0
