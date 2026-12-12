@@ -119,6 +119,17 @@ Not completed. Results:
 
 [SECOND_ORDER_NONBIPARTITE.md](SECOND_ORDER_NONBIPARTITE.md)
 
+## LXXV: attempt at an unconditional strict loss (not completed)
+
+- **Proved:**
+  - K1: the biclique bound controls the clone $K$ term.
+  - K2: one domination lemma (DL) implies unconditional strict loss, with $\Gamma_0=(a-D)^2/2+\Lambda^*$; this would also cover independent profiles with $D<a$.
+  - Lemmas A–C: the first-order parts of DL.
+- **Open:** DL itself. The gap is the timing of within-exception events against the clone's originals (G1), and cores that are not clique-nested (G2).
+- **Finite:** all 660 configurations are strictly below BIC, but the same-split biclique can be beaten.
+
+[UNCONDITIONAL_LOSS_ATTEMPT.md](UNCONDITIONAL_LOSS_ATTEMPT.md)
+
 ## Reproduction
 
 ```sh

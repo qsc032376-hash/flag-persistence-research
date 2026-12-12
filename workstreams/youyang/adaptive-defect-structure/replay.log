@@ -1,4 +1,4 @@
-Sat Dec 12 21:09:30 UTC 2026
+Sat Dec 12 21:40:41 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -120,4 +120,8 @@ fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21
 # C: uniform C21: face P2 max in [0.167282057145, 0.167282057145], whole-graph face loss >= 0.095081708184
 # C: uniform C201: face P2 max in [0.169277035330, 0.169277035330], whole-graph face loss >= 0.093086729999
 # C: odd-cycle limit: extra face loss >= a^2/4 >= 0.046782238450
+== LXXV clone domination
+# Lemma A: phi >= 0 on the box for a=0.4325840424700965; min nonzero corner 0.101022
+# Lemma A: phi >= 0 on the box for a=0.4325840424700966; min nonzero corner 0.101022
+# all LXXV checks pass
 == ALL PASS

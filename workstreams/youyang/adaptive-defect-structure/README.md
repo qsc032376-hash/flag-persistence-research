@@ -1,6 +1,6 @@
 # Youyang — adaptive partitions and overlapping defects
 
-Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md) [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md) [TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md) [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md) [JOINT_CHARGING.md](JOINT_CHARGING.md) [EXCEPTIONAL_DECOMPOSITION.md](EXCEPTIONAL_DECOMPOSITION.md) and [SECOND_ORDER_NONBIPARTITE.md](SECOND_ORDER_NONBIPARTITE.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
+Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md) [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md) [TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md) [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md) [JOINT_CHARGING.md](JOINT_CHARGING.md) [EXCEPTIONAL_DECOMPOSITION.md](EXCEPTIONAL_DECOMPOSITION.md) [SECOND_ORDER_NONBIPARTITE.md](SECOND_ORDER_NONBIPARTITE.md) and [UNCONDITIONAL_LOSS_ATTEMPT.md](UNCONDITIONAL_LOSS_ATTEMPT.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
 
 To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random tests).
 
@@ -22,3 +22,4 @@ To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random t
 | `projection_test.cpp`, `payer_witness_check.py` | non-monotone projection search; payer-necessity witness and its independent replay |
 | `exceptional_decomposition_check.py`, `exceptional_c_tests.py` | LXXIII: exhaustive decomposition check, budget identity, odd-cycle bounds; exact nonbipartite tests |
 | `second_order_nonbipartite.py` | LXXIV: embedding identity, fill–kill game DP, face constants |
+| `clone_domination_check.py`, `same_split_test.py` | LXXV: Lemma A rational check; exact finite same-split comparison |

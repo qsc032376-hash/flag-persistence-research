@@ -374,6 +374,48 @@
    "id": "LXXIV-neg",
    "status": "PROVED",
    "statement": "odd cycles of empty roots (D'=0) have no extra second-order face loss"
+  },
+  {
+   "id": "LXXV-K1",
+   "status": "PROVED",
+   "statement": "clone profile: limsup j^2/(4 delta) <= 6B* - liminf P2_c",
+   "file": "UNCONDITIONAL_LOSS_ATTEMPT.md"
+  },
+  {
+   "id": "LXXV-K2",
+   "status": "PROVED",
+   "statement": "domination lemma DL(eps,Gamma0) implies q <= B* - Gamma0 e^2 + O(e^3)",
+   "file": "UNCONDITIONAL_LOSS_ATTEMPT.md"
+  },
+  {
+   "id": "LXXV-A",
+   "status": "PROVED",
+   "statement": "advance kills paid by fill gains: ay+bx-xy-b(x^2+y^2)/2 >= 0",
+   "file": "UNCONDITIONAL_LOSS_ATTEMPT.md",
+   "checks": [
+    "clone_domination_check.py"
+   ]
+  },
+  {
+   "id": "LXXV-B",
+   "status": "PROVED",
+   "statement": "activation extension vanishes for clique-nested cores"
+  },
+  {
+   "id": "LXXV-C",
+   "status": "PROVED",
+   "statement": "late first B contact dominated while A dormant"
+  },
+  {
+   "id": "LXXV-DL",
+   "status": "OPEN",
+   "statement": "domination lemma; gaps G1 (within-exception timing vs clone originals) and G2 (non-nested cores)"
+  },
+  {
+   "id": "LXXV-finite",
+   "status": "EXACT-COMPUTATION",
+   "statement": "660 core+partial-root configs n<=9 strictly below BIC(n); same-split biclique beaten (127>118)",
+   "file": "same_split_test.log"
   }
  ]
 }

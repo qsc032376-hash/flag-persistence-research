@@ -1,0 +1,3 @@
+# configurations: 660 (342 with root-root originals); all strictly below BIC(n)
+# smallest gap to the same-split biclique K_(p,q+k): -9 at p,q,k=(2, 3, 3), N=[[], [], [0]], R=[(0, 2), (1, 2)], Q*=127 vs 118
+# neighbourhood profiles where some nonempty R beats R-free: 113

@@ -27,7 +27,9 @@ echo "== joint charging: necessity witnesses"; python3 -B payer_witness_check.py
 ./projection_test 8 3 0.38 0.5 800 10 12 payer free
 echo "== LXXIII exceptional decomposition"; python3 -B exceptional_decomposition_check.py
 echo "== LXXIV second-order nonbipartite"; python3 -B second_order_nonbipartite.py
+echo "== LXXV clone domination"; python3 -B clone_domination_check.py
 if [ "$1" = "--full" ]; then
+  echo "== LXXV same-split test (slow)"; python3 -B same_split_test.py
   echo "== LXXIII-C exact tests (slow)"; python3 -B exceptional_c_tests.py 40 1
   echo "== adaptive cut rule, random (slow)"; for n in 8 9 10; do python3 -B random_adaptive.py $n 150 $n; done
 fi
