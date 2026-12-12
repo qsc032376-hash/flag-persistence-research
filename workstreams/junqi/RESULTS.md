@@ -23,6 +23,10 @@ The archive's 12-vertex competitor has 24 bars of total length 520. The balanced
 
 The equations here refer to [TRANSFER.md](TRANSFER.md). The finite counterexample originates in [Phase III](../../phases/persistence_phase3/README.md). Its proof in §6 uses the join formula and supplies a six-by-six certificate for the optimal balanced continuation. No full optimization at 12 vertices or claim about the least size of a counterexample is needed.
 
+## Joint structural budgets
+
+The [separate LXXIII-E investigation](JOINT_BUDGETS.md) uses the published LX test domains. The positive-defect box is infeasible after adding fixed Jensen tangents, and the variance box violates a cut inequality. The larger seven-coordinate projection has [unresolved cells](joint_cover.json), including realizable prefix projections. It leaves macroscopic separation open.
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.
