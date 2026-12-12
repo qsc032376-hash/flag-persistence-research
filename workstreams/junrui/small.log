@@ -1,0 +1,216 @@
+n=7
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 4, 3, 2, 1, 0, 0, 0, 0, 0]
+small prefix ceiling 35
+2 1
+3 1
+4 1
+5 1
+6 3
+7 2
+[(11, 1), (12, 1)]
+complete splits and scores [(3, 37)]
+searching 1
+h classes expanded children
+11 1 1 4
+totals 1 1 4
+sha256 429d3e363369c18bd0270da50ccb36543ca18d4f30d0450c5bb8f940c81578d2
+attempts [(1, 1)]
+unresolved []
+PASS
+n=8
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8, 9, 6, 4, 4, 2, 2, 1, 0, 0, 0, 0, 0, 0]
+small prefix ceiling 71
+2 1
+3 1
+4 1
+5 1
+6 3
+7 2
+8 6
+[(14, 3), (15, 2), (16, 1)]
+complete splits and scores [(3, 70), (4, 74)]
+searching 4
+h classes expanded children
+14 3 2 9
+15 1 6 26
+totals 4 8 35
+sha256 0f4b8fab6539dac58f915f5664134a1a7274174376ba3e97ac3f173843b87a8a
+attempts [(1, 4)]
+unresolved []
+PASS
+n=9
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 9, 8, 6, 5, 5, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0]
+small prefix ceiling 130
+2 1
+3 1
+4 1
+5 1
+6 3
+7 2
+8 6
+9 15
+[(17, 9), (18, 4), (19, 1), (20, 1)]
+complete splits and scores [(3, 117), (4, 134)]
+searching 13
+h classes expanded children
+17 9 32 200
+18 3 15 82
+19 1 15 69
+totals 13 62 351
+sha256 4217dc2312ae5b6db2ff4d7703b6866b619a30734f8a7e1a77cdc0ee77d920b7
+attempts [(1, 13)]
+unresolved []
+PASS
+n=10
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, 14, 15, 16, 12, 10, 10, 8, 7, 6, 5, 4, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+small prefix ceiling 216
+2 1
+3 1
+4 1
+5 1
+6 3
+7 7
+8 15
+9 40
+10 78
+[(20, 44), (21, 20), (22, 7), (23, 3), (24, 2), (25, 1)]
+complete splits and scores [(3, 180), (4, 218), (5, 221)]
+searching 74
+batches completed 64
+h classes expanded children
+20 44 237 2389
+21 19 558 4171
+22 7 248 1775
+23 3 219 1414
+24 1 146 908
+totals 74 1408 10657
+sha256 29401f6618c7aa76aac5124e15566a8d627052d37aea64c4598fdde567e606b5
+attempts [(1, 74)]
+unresolved []
+PASS
+n=11
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 17, 18, 19, 20, 16, 15, 13, 12, 10, 9, 9, 7, 7, 5, 4, 4, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+small prefix ceiling 344
+2 1
+3 1
+4 1
+5 1
+6 3
+7 7
+8 15
+9 40
+10 78
+11 208
+[(24, 122), (25, 49), (26, 21), (27, 7), (28, 4), (29, 1), (30, 1)]
+complete splits and scores [(3, 261), (4, 329), (5, 350)]
+searching 202
+batches completed 64
+batches completed 128
+batches completed 192
+h classes expanded children
+24 121 973 11973
+25 49 2525 24024
+26 21 3380 26757
+27 7 1545 12400
+28 3 857 6157
+29 1 315 2067
+totals 202 9595 83378
+sha256 f14a61d0402934e0726ecb3541b5b38c275542a946d75ae1813e88adfa717a9b
+attempts [(1, 202)]
+unresolved []
+PASS
+n=12
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 17, 18, 19, 20, 20, 21, 22, 23, 24, 25, 20, 18, 17, 17, 15, 13, 11, 11, 11, 8, 7, 7, 5, 4, 4, 3, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+small prefix ceiling 518
+2 1
+3 1
+4 1
+5 1
+6 3
+7 7
+8 15
+9 40
+10 78
+11 208
+12 955
+[(28, 553), (29, 229), (30, 96), (31, 41), (32, 17), (33, 7), (34, 3), (35, 2), (36, 1)]
+complete splits and scores [(4, 470), (5, 520), (6, 519)]
+searching 946
+batches completed 64
+batches completed 128
+batches completed 192
+batches completed 256
+batches completed 320
+batches completed 384
+batches completed 448
+batches completed 512
+batches completed 576
+batches completed 640
+batches completed 704
+batches completed 768
+batches completed 832
+batches completed 896
+h classes expanded children
+28 553 46638 650710
+29 229 82006 1074731
+30 96 71467 819730
+31 41 51321 527146
+32 16 23738 236878
+33 7 12508 117176
+34 3 4626 39516
+35 1 1789 14351
+totals 946 294093 3480238
+sha256 f15b7d6661c3e8099a9d96b58690d56e92f3d7494e1b967561b091e4e6ac191f
+attempts [(1, 946)]
+unresolved []
+PASS
+n=13
+[0, 0, 0, 0, 1, 1, 2, 2, 3, 4, 4, 5, 6, 6, 7, 8, 9, 9, 10, 11, 12, 12, 13, 14, 15, 16, 16, 17, 18, 19, 20, 20, 21, 22, 23, 24, 25, 25, 26, 27, 28, 29, 30, 25, 24, 22, 21, 20, 18, 18, 16, 14, 13, 12, 11, 9, 9, 7, 7, 5, 5, 4, 3, 3, 3, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+small prefix ceiling 746
+2 1
+3 1
+4 1
+5 1
+6 3
+7 7
+8 15
+9 40
+10 78
+11 208
+12 955
+13 6855
+[(32, 4062), (33, 1632), (34, 672), (35, 267), (36, 117), (37, 43), (38, 19), (39, 7), (40, 4), (41, 1), (42, 1)]
+complete splits and scores [(4, 644), (5, 734), (6, 756)]
+searching 6822
+batches completed 64
+batches completed 128
+batches completed 192
+batches completed 256
+batches completed 320
+batches completed 384
+batches completed 448
+batches completed 512
+batches completed 576
+batches completed 640
+batches completed 704
+batches completed 768
+batches completed 832
+batches completed 896
+batches completed 960
+batches completed 1024
+h classes expanded children
+32 4062 327298 5789919
+33 1632 858996 14682439
+34 672 982593 15840686
+35 267 899778 12829759
+36 116 614638 7641166
+37 43 325806 3686060
+38 19 137784 1503999
+39 7 48291 485507
+40 3 17997 164824
+41 1 4358 37639
+totals 6822 4217539 62661998
+sha256 55c973b40c1dc4a89a5595002e4a0d140f9d991fd0be6d8c688d4a0383859631
+attempts [(1, 6822)]
+unresolved []
+PASS

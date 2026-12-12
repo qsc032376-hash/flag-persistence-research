@@ -1,0 +1,37 @@
+complete splits and scores [(4, 854), (5, 996), (6, 1055), (7, 1046)]
+searching 84964
+batches completed 64
+batches completed 128
+batches completed 192
+batches completed 256
+batches completed 320
+batches completed 384
+batches completed 448
+batches completed 512
+batches completed 576
+batches completed 640
+batches completed 704
+batches completed 768
+batches completed 832
+batches completed 896
+batches completed 960
+batches completed 1024
+h classes expanded children
+36 50478 258320 5306460
+37 20589 22062081 506090426
+38 8300 47544468 1027770834
+39 3335 51402655 983864010
+40 1342 41696864 721257128
+41 542 26862058 429168996
+42 222 13877576 206639384
+43 92 6042233 84999157
+44 37 2425756 32460814
+45 16 1022532 12893864
+46 7 291484 3394410
+47 3 84709 907318
+48 1 22254 225535
+totals 84964 213592990 4014978336
+sha256 1508d4f07a857900fa5b1f342a01cede9f3e7d4bf5f532d46ed89b31d57d2b23
+attempts [(1, 84960), (2, 4)]
+unresolved []
+PASS

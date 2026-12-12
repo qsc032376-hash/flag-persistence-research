@@ -16,7 +16,7 @@ The archive contains all matching research directories and ZIPs available in the
 
 ## Start here
 
-- [Junrui: size and field boundaries](workstreams/junrui/RESULTS.md) — field independence of the optimum through 11 vertices, explicit torsion witnesses, exact finite computations, and sharpened transfer errors. General size classification and the optimal error exponent remain open.
+- [Junrui’s finite optima, transfer bounds and torsion results](workstreams/junrui/INDEX.md)
 - [Latest research note](lean/FlagPersistenceLean-XVII/README-XVII.md)
 - [Latest Lean project](lean/FlagPersistenceLean-XVII/)
 - [Earlier XCIV phase](phases/persistence_phase93/)

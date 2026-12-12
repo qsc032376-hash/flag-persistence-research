@@ -1,0 +1,5 @@
+n,all,nonsingular 1 3 2
+n,all,nonsingular 2 81 48
+n,all,nonsingular 3 6859 3264
+nonsingular exceptional-row cases 1656
+PASS
