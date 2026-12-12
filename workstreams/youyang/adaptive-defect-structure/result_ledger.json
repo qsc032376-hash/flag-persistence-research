@@ -337,6 +337,43 @@
    "id": "LXXIII-C4",
    "status": "PARTIAL/OPEN",
    "statement": "non-bipartiteness is not a loss vs reducts nor at first order; strict loss vs benchmark must come from forced holes (second order, open)"
+  },
+  {
+   "id": "LXXIV-E",
+   "status": "PROVED",
+   "statement": "Q_H(pi)=Q_{H-G}(G,pi)+C(g+1,2)+suffix lifetime of G; Q*(H)<=Q*(H-G)+C(g+1,2)+max G-lifetime",
+   "file": "SECOND_ORDER_NONBIPARTITE.md",
+   "checks": [
+    "second_order_nonbipartite.py"
+   ]
+  },
+  {
+   "id": "LXXIV-F",
+   "status": "PROVED",
+   "statement": "fill-kill game loss >= kappa(R) D'^2/2 (discrete kappa D'(D'+1)/2 vs exact DP); exact for uniform odd cycles",
+   "file": "SECOND_ORDER_NONBIPARTITE.md",
+   "checks": [
+    "second_order_nonbipartite.py"
+   ]
+  },
+  {
+   "id": "LXXIV-C",
+   "status": "PROVED-FACE",
+   "statement": "on the joint face P2 <= a/2-(a-D)^2/2-Lambda*_R (exact face optimum); uniform C_{2k+1}: a/2-(k+1)a^2/(2(2k+1)); C5 whole-graph face loss >= 0.1022",
+   "file": "SECOND_ORDER_NONBIPARTITE.md",
+   "checks": [
+    "second_order_nonbipartite.py"
+   ]
+  },
+  {
+   "id": "LXXIV-K",
+   "status": "PROVED-INEQUALITY/CONDITIONAL",
+   "statement": "c2bar(R)<=c2bar(empty) and <= a/2-(a-D)^2/2-Lambda*+sup K; strict loss vs biclique conditional on sup K < 6B*-a/2+(a-D)^2/2+Lambda*; K bound open"
+  },
+  {
+   "id": "LXXIV-neg",
+   "status": "PROVED",
+   "statement": "odd cycles of empty roots (D'=0) have no extra second-order face loss"
   }
  ]
 }

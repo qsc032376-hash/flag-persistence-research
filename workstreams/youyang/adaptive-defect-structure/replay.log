@@ -1,4 +1,4 @@
-Sat Dec 12 20:06:38 UTC 2026
+Sat Dec 12 21:09:30 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -110,4 +110,14 @@ fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21
 # A: 55 (core, holes, k) cases, 66452 legal graphs: characterisation exact, type map total, decomposition count exact
 # B: repartition budget identity exact on 12000 random placements; same-side clone-like roots never adjacent
 # C: 400 random exceptional graphs: min internal originals >= edge-disjoint odd-cycle packing (with and without side preferences)
+== LXXIV second-order nonbipartite
+# E: embedding identity exact on 3000 random (H, G, order) triples
+# F: discrete fill-kill game: exact minimum >= kappa*D'(D'+1)/2 on 250 random instances (84 tight); C5 pair columns: loss 33, kappa 3/2, D' 6
+# C: 6B* - a/2 >= 0.046071744094 (independent face loss; PR #7)
+# C: uniform C5: face P2 max in [0.160153335095, 0.160153335095], whole-graph face loss >= 0.102210430234
+# C: uniform C7: face P2 max in [0.162826605864, 0.162826605864], whole-graph face loss >= 0.099537159465
+# C: uniform C9: face P2 max in [0.164311756291, 0.164311756291], whole-graph face loss >= 0.098052009038
+# C: uniform C21: face P2 max in [0.167282057145, 0.167282057145], whole-graph face loss >= 0.095081708184
+# C: uniform C201: face P2 max in [0.169277035330, 0.169277035330], whole-graph face loss >= 0.093086729999
+# C: odd-cycle limit: extra face loss >= a^2/4 >= 0.046782238450
 == ALL PASS

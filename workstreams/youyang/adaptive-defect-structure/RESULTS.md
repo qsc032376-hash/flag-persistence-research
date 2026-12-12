@@ -109,6 +109,16 @@ Not completed. Results:
 
 [EXCEPTIONAL_DECOMPOSITION.md](EXCEPTIONAL_DECOMPOSITION.md)
 
+## LXXIV: second-order loss of nonbipartite structure
+
+- **E (proved, exact finite identity):** deleting a set $G$ of originals loses at most their own suffix lifetime plus $\binom{g+1}2$.
+- **F (proved):** the fill–kill game. Root–core originals die at the first fill by an $R$-neighbour, and the loss is $\Lambda\ge\kappa(R)D'^2/2$.
+- **C (proved on the face):** $P_2\le a/2-(a-D)^2/2-\Lambda^*_R$, exact for the face-restricted optimum. For uniform $C_5$ the face coefficient is $a/2-3a^2/10$, so the whole-graph face loss is at least $0.1022$, against $0.0461$ for independent roots. Odd cycles cost at least $a^2/4$ extra.
+- **Off-face:** $\bar c_2(R)\le\bar c_2(\varnothing)$ is proved. A strict loss relative to the biclique is **conditional** on $\sup K<6B_*-a/2+(a-D)^2/2+\Lambda^*_R$; bounding $K$ is open.
+- **Negative:** odd cycles of empty roots ($D'=0$) cost nothing extra.
+
+[SECOND_ORDER_NONBIPARTITE.md](SECOND_ORDER_NONBIPARTITE.md)
+
 ## Reproduction
 
 ```sh
