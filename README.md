@@ -2,12 +2,16 @@
 
 Research archive for degree-one total persistence in flag-complex filtrations, motivated by Conjecture 34 in Beers & Botnan, *Extremal Betti Numbers and Persistence in Flag Complexes* (SoCG 2025; DOI: 10.4230/LIPIcs.SoCG.2025.14).
 
-**Status: ongoing research, not a completed proof.** The archived results are research drafts, not independently audited theorems. Lean proof sources have not been kernel-verified in the recorded environment. The latest reported numerical bounds rely on earlier reductions, which remain subject to audit. No claim is made that the conjecture is solved.
+**Research status.** The published balanced construction is beaten at 12 vertices over every field, with total persistence 520 versus 519. Whether the best complete bipartite split gives the unrestricted asymptotic optimum remains open. [All-fields comparison](workstreams/junqi/TRANSFER.md) · [Finite certificate](workstreams/junqi/UNRESTRICTED_N12.md)
+
+Junqi's local rigidity argument is under review in [PR #9](https://github.com/qsc032376-hash/flag-persistence-research/pull/9). It bounds the normalized lifetime of designated originals by $B_*-0.1598167563D_*^2$ for target-size edit $D_*\le10^{-1000000}$. For actual Betti filtrations the relevant limit is that of all edges free at insertion. Establishing that every near-maximizer enters this neighborhood is an open stability problem. [Betti bridge](workstreams/junqi/BETTI_BRIDGE.md) · [Review checklist](workstreams/junqi/effective-local-radius/REVIEW.md)
+
+The local rigidity and transfer proofs have no full Lean kernel verification. The recorded Lean 4.24.0 run covers twelve scalar lemmas in the attachment argument. Rational certificates and finite replays have separate scopes. [Kernel log](workstreams/junqi/low-degree-attachment-rigidity/lean_replay.log) · [Numerical checks](workstreams/junqi/effective-local-radius/RESULTS.md)
 
 ## Contents
 
 - `phases/`: 54 available original numerical/research phase directories (some directories span multiple phases).
-- `lean/`: 16 available Lean project snapshots through Lean-XVII.
+- `lean/` contains historical project snapshots and research notes through LXVI.
 - `archives/`: 69 original ZIP packages, kept unchanged.
 - `SHA256SUMS.txt`: checksums for 1056 copied original files.
 - `publish-private.sh`: optional GitHub CLI helper for first publication as a private repository.
@@ -16,11 +20,13 @@ The archive contains all matching research directories and ZIPs available in the
 
 ## Start here
 
-- [Latest research note](lean/FlagPersistenceLean-XVII/README-XVII.md)
-- [Latest Lean project](lean/FlagPersistenceLean-XVII/)
+- [LXIV concentration and exceptional vertices](lean/FlagPersistenceLean-LXIV/README-LXIV.md)
+- [LXV–LXVI chronological capacity and reported parameter boxes](lean/FlagPersistenceLean-LXV-LXVI/README.md)
+- [Local rigidity and reproducible checks](workstreams/junqi/effective-local-radius/RESULTS.md)
+- [Historical Lean XVII project](lean/FlagPersistenceLean-XVII/)
 - [Earlier XCIV phase](phases/persistence_phase93/)
 
-To try the latest Lean snapshot, install Elan/Lean and run from the project directory (this is a reproduction attempt, not a claim of a successful build):
+To try the historical XVII snapshot, install Elan/Lean and run the following commands from the repository root.
 
 ```sh
 cd lean/FlagPersistenceLean-XVII

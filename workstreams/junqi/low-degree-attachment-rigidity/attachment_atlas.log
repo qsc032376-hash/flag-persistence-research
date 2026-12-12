@@ -1,0 +1,7 @@
+Unlabelled triangle-free counts [1, 2, 3, 7, 14, 38, 107]
+4+1 tests 20 range -2 0 positive 0 zero 12
+4+2 tests 156 range -5 0 positive 0 zero 64
+4+3 tests 772 range -10 1 positive 4 zero 132
+5+1 tests 270 range -7 0 positive 0 zero 180
+5+2 tests 1638 range -16 0 positive 0 zero 520
+6+1 tests 2260 range -15 0 positive 0 zero 1184

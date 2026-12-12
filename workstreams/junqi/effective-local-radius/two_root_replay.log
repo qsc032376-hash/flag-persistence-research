@@ -1,0 +1,6 @@
+rational two-root gates passed, including sample actual edit 10^-13200
+ordinary sides (1,1), roots 2: 41 prefixes, 636 optimal-through-cut checks
+ordinary sides (1,2), roots 2: 247 prefixes, 31296 optimal-through-cut checks
+ordinary sides (2,1), roots 2: 247 prefixes, 31296 optimal-through-cut checks
+ordinary sides (1,1), roots 3: 388 prefixes, 43168 optimal-through-cut checks
+all exact two-root receipts passed

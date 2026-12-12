@@ -1,0 +1,12 @@
+# Proof dependencies
+
+All manuscripts in this directory build on the pinned commit 099297235e2f2c433b00c83af835493631dbea2d. The relative first variation, smoothed biclique priorities, and one-root equality conditions are the previous mathematical inputs. The universal upper can be read in the following order.
+
+1. The biclique path supplies the unique near-optimal chronology, the inversion identity and the sharp gain on its positive row perturbations. The one-root limiting face supplies partial-root equality and the direct two-root count. [Core path](../second-order-rigidity/CORE_ORDER_STABILITY.md) · [Root equality](../exceptional-vertex-rigidity/EXCEPTIONAL_PROFILE_OPTIMIZATION.md) · [Ordered compactness](../asymptotic-rigidity/GRAPH_LIMIT_REDUCTION.md)
+2. The new common trimmed rectangles, retained fill moment and signed contact clock bound give equations (2) and (8) over a genuinely incomplete core. The PR #8 maximum-degree theorem provides numerical corridor bounds and common degree-sum trims. [New estimates](UNIFORM_TRIMMED_CLOCK.md) · [Previous trims](../second-order-rigidity/MAXIMUM_MISSING_DEGREE.md)
+3. Absorption in both orientations creates that ordinary core, and the partial-root square covers all ratios of ordinary defect and exceptional mass. A deterministic rounding argument preserves prescribed-size edit in equal blow-ups. [Unrestricted theorem](UNRESTRICTED_LOCAL_RIGIDITY.md) · [Partial-root details](PARTIAL_ROOT_AUDIT.md) · [Rounding lemma](FINITE_EDIT_TRANSFER.md)
+4. The centered estimate for any retained core follows by the exact normalized decomposition. The sharp limiting coefficient uses the signed square, strict aspect curvature and an attaining isolated-population construction. [Centered estimate](CENTERED_ATTACHMENT_INEQUALITY.md) · [Sharp coefficient](SHARP_LOCAL_MODULUS.md)
+
+The band calculation also has its own proof through small-cap perturbations, with a separate lower schedule and rank minimization. The adaptive degree criterion, front demotion, alarm clocks, oriented-bond estimate and finite synchronization are companion results. They are not needed as hypotheses of the universal bound. [Band theorem](TWO_CLASS_RESIDUAL_MODEL.md) · [Machine-readable dependency graph](result_ledger.json)
+
+The kernel-checked lemmas implement scalar algebra used in these comparisons. The finite search, its counterexamples and the general analytical theorems have separate evidence. [Replays and verification scope](CERTIFICATES.md)

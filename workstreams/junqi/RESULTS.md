@@ -1,6 +1,8 @@
 # Transfer audit and reproduction record
 
-The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, uniformly in the coefficient field. A complete blow-up with $r$ nonempty classes has a fixed-prefix upper transfer with error $O(n^{7/2}+rn^3)$ for triangle-creating suffixes. The archive's 12-vertex competitor has 24 bars of total length 520. The balanced candidate has 25 bars of total length 519. The difference between maximizing bar count and maximizing their total length is already visible on these two filtrations. [Proofs, §§2–6](TRANSFER.md)
+The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, uniformly in the coefficient field. A complete blow-up with $r$ nonempty classes has a fixed-prefix upper transfer with error $O(n^{7/2}+rn^3)$ for triangle-creating suffixes. For an arbitrary order the limiting comparison uses the full free graph. [How to apply the local theorem](BETTI_BRIDGE.md)
+
+The archive's 12-vertex competitor has 24 bars of total length 520. The balanced candidate has 25 bars of total length 519. The difference between maximizing bar count and maximizing their total length is already visible on these two filtrations. [Proofs, §§2–6](TRANSFER.md)
 
 ## Status of the implications
 
@@ -11,6 +13,8 @@ The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, un
 | Betti persistence through an arbitrary designated prefix is at least its optimal reward minus $N(n-1)$ | Proved | Equation (3), arbitrary suffix, $N=\binom n2$ |
 | A fixed-prefix reward upper bound transfers to arbitrary Betti continuations of that prefix | False in general | The spanning double star in §5 has $O(n^3)$ reward and a continuation with $\Theta(n^4)$ Betti persistence |
 | A reward bound on a complete blow-up transfers to its optimal legal Betti continuation | Proved with finite error | Equation (8) uses the reward optimum over all suffixes. A maximal triangle-free prefix makes every suffix legal |
+| A local estimate applies at the limiting target edit of the full free graph | Conditional on the local proof under review | Normal sorting and the fixed-cut-limit upper preserve this edit. The Betti sum also pays for displaced free edges. [Bridge §§2–4](BETTI_BRIDGE.md) |
+| Every near-optimal Betti order enters the local neighborhood | Open for the free graph, false for an arbitrary initial segment | The missing input is strict far-set separation. The longest triangle-free prefix can be a spanning tree. [Scope and stability](BETTI_BRIDGE.md) |
 | A uniform reward bound transfers to the unrestricted Betti optimum | Proved with finite error | Equation (1). Both optima have the same field-independent leading coefficient |
 | The published balanced construction is globally optimal | Disproved over every field | $520>519$ at $n=12$. The explicit $7:9$ family also exceeds the balanced leading coefficient by $77/98304$ along multiples of 16 |
 | The best choice of a spanning biclique is globally optimal | Open in this audit | The transfer determines the leading coefficient only after a matching global lifetime bound and lower construction. Exact finite extremizers require a further argument |
