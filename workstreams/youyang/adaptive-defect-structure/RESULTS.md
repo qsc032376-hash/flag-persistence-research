@@ -29,16 +29,23 @@ The proof rests on three ingredients:
 | PROVED — ANALYTICAL | Cut-relative ledger with internal originals (A1); $m\ge\max(\nu(J_A)q,\nu(J_B)p)$ (A1′); adaptive reduction Theorem A3 | ADAPTIVE_PARTITIONS |
 | PROVED — COMPUTER-ASSISTED (exhaustive) | Theorem A4: the adaptive fill-first cut bound for every bipartite triangle-free graph on $n\le7$ | ADAPTIVE_PARTITIONS §A3 |
 | EVIDENCE (not proof) | No failure of A4 in 450 random exact bipartite instances, $n=8,9,10$; capped hole scans on $n\le10$; 40,000 random lemma audits; 400 random ledger replays | logs |
+| DISPROVED | **Conjecture AFC** for all $n$: exact counterexample at $n=13$ and a certified infinite family at $a=3/26$ | AFC_DISPROOF |
 | DISPROVED | Nearest biclique as the comparison cut (surplus up to 30 at $n=7$); cut bounds ignoring internal originals; cap-free $F(a)-D^2/2$ | COUNTEREXAMPLES_AND_OPEN |
+| PROVED — ANALYTICAL (exact) | Unified comparison for **all triangle-free prefixes and all cuts**: the deletion identity U1 and the unified ledger; the hole-codegree identity and $4j^2\le|V(J)|\sum_M\mathrm{codeg}$; incompatibility of caps with internal originals; the death certificate for internal originals | UNIFIED_NONBIPARTITE |
 | CONDITIONAL | $q\le B_*-\frac{K_-}{2(1+K_-)}D_*^2$, given a certified curvature lower bound $K_-$ on $[0.42,0.45]$. As $K_-\to-F''(\alpha_*)$ the constant tends to PR #9's $0.1598$. | MULTI_RECTANGLE §6 |
 | CONNECTION (not executed) | O1–O5 as new valid rows for the 52-variable relaxation | OVERLAP_INEQUALITIES O6 |
-| OPEN | Larger or one-sided caps; Conjecture AFC for all $n$; quantitative $\Psi_J$; macroscopic exclusion; $C_*=B_*$ | COUNTEREXAMPLES_AND_OPEN |
+| OPEN | Larger or one-sided caps; AFC$_\alpha$ (aspect window); Theorem M with an exceptional set (which would give nonbipartite exclusion); macroscopic exclusion; $C_*=B_*$ | COUNTEREXAMPLES_AND_OPEN |
 
 ## What is new relative to PRs #8 and #9
 
 - PR #8 handles arbitrary hole patterns in two restricted settings: inside one rectangle of sufficiently small fast width (exactly up to $e\le10^{-15}$), or with a row cap of $10^{-52}$ at $a\in[.432,.433]$. Theorem M covers arbitrary overlapping or nested patterns with **both** caps at $10^{-4}$, for all $a\in[0.42,0.45]$, relative to $F(a)$ with the sharp $1/2$.
 - PR #9's universal theorem has radius $10^{-1000000}$. Theorem M has explicit radius $4.5\cdot10^{-5}$ for this class. It uses an independent mechanism: Lemma P and Lemma I with fill charging, instead of trimmed root clocks.
 - The adaptive-partition data shows concretely that the nearest biclique is the wrong comparison, and that the best compatible cut is right in every tested bipartite case.
+
+## Follow-up round: AFC and nonbipartite prefixes
+
+- **AFC cannot be proved for arbitrary $n$: it is false.** It holds for $n\le7$ but fails at $n=13$. A certified infinite family exists at aspect $3/26$, with limiting excess at least $4.1\cdot10^{-4}$. No violation was found near $\alpha_*$. [AFC_DISPROOF.md](AFC_DISPROOF.md)
+- **Unified comparison for nonbipartite prefixes.** This is an exact identity that turns any triangle-free prefix into a bipartite prefix plus explicitly paid internal-original lifetimes, relative to any cut. Non-bipartiteness is shown to cost holes, $j\le\frac12\sqrt{\zeta D}$. Strict nonbipartite exclusion remains open. [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md)
 
 ## Reproduction
 

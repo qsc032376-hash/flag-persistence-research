@@ -67,9 +67,7 @@ All ADAPT and MAXCUT failures are nonbipartite: a 5-cycle plus extra vertices, w
 - the nearest biclique is the star $K_{1,6}$ with edit 4 and value 38;
 - the adaptive cut $\{0,2,3,4\}\mid\{1,5,6\}$ has $m=6$ and value $70\ge68$.
 
-**Conjecture AFC (OPEN).** Theorem A4 holds for every $n$. Its continuum form,
-$$q(H)\le\sup\{F(a)-D^2/2\}\ \text{over cuts compatible with }H,$$
-would exclude every bipartite prefix with positive defect. Theorem M proves the capped case. We have not tested AFC against the isolated-class constructions of PR #9 in the continuum.
+**Conjecture AFC — DISPROVED.** The first version of this note conjectured that Theorem A4 holds for every $n$. It fails at $n=13$ and along a certified infinite family at skew aspect $a=3/26$ (see [AFC_DISPROOF.md](AFC_DISPROOF.md)). Theorem A4 itself, for $n\le7$, stands. The corrected window form AFC$_\alpha$ is OPEN.
 
 ## Why not maximum cut or nearest biclique?
 

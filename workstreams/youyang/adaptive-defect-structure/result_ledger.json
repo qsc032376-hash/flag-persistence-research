@@ -93,9 +93,10 @@
   },
   {
    "id": "AFC",
-   "status": "OPEN",
-   "statement": "A4 for all n; continuum version",
-   "evidence": "random n=8,9,10, 450 instances, no failure"
+   "status": "DISPROVED",
+   "statement": "adaptive fill-first cut bound for all n",
+   "witness": "n=13: K_{2,11} minus 4 pairs at one vertex, Q>=574 > 573; certified infinite family a=3/26, limiting excess >= 4.1e-4",
+   "file": "AFC_DISPROOF.md"
   },
   {
    "id": "nearest",
@@ -118,6 +119,44 @@
   {
    "id": "C*=B*",
    "status": "OPEN"
+  },
+  {
+   "id": "AFC_alpha",
+   "status": "OPEN",
+   "statement": "AFC for cut aspects in a window around alpha_* (e.g. [0.30,0.50])",
+   "evidence": "family gap negative for a>=0.30 (numerical); local search none at 0.38-0.50"
+  },
+  {
+   "id": "U1",
+   "status": "PROVED-ANALYTICAL-EXACT",
+   "statement": "Q_H(pi)=Q_{H-J}(pi~)+sum_J d_e - sum_{c<i<=h} i; unified ledger for all triangle-free H and all cuts",
+   "file": "UNIFIED_NONBIPARTITE.md",
+   "checks": [
+    "unified_check.py"
+   ]
+  },
+  {
+   "id": "U2",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "sum_z deg_same deg_other = sum_{M} codeg; locally optimal cuts: 4j^2 <= |V(J)| sum_M codeg; caps force J empty",
+   "file": "UNIFIED_NONBIPARTITE.md",
+   "checks": [
+    "unified_check.py"
+   ]
+  },
+  {
+   "id": "U3",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "internal originals die only at fills of holes or internal edges at their endpoints",
+   "file": "UNIFIED_NONBIPARTITE.md",
+   "checks": [
+    "unified_check.py"
+   ]
+  },
+  {
+   "id": "nonbip-exclusion",
+   "status": "OPEN",
+   "statement": "strict exclusion for nonbipartite prefixes (needs Theorem M with exceptional set)"
   }
  ]
 }
