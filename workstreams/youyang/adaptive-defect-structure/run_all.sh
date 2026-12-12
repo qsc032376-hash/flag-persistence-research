@@ -9,6 +9,7 @@ g++ -O2 -std=c++17 -o afc_ce afc_counterexample.cpp
 g++ -O2 -std=c++17 -o afc_ls afc_local_search.cpp
 g++ -O2 -std=c++17 -o qstar_r qstar_r.cpp
 g++ -O2 -std=c++17 -o tight_search tight_family_search.cpp
+g++ -O2 -std=c++17 -o projection_test projection_test.cpp
 echo "== Theorem M certificate (exact rationals / integers)"; python3 -B theorem_m_certificate.py 300
 echo "== independent regret replay (C++ __int128)"; ./regret_replay 300
 echo "== lemma audit"; python3 -B lemma_check.py 20000 1; python3 -B lemma_check.py 20000 2
@@ -22,6 +23,7 @@ echo "== unified nonbipartite comparison"; python3 -B unified_check.py 3000 1; p
 echo "== Theorem N (activation-respecting)"; python3 -B theorem_n_check.py
 echo "== equality family (exact, fill-first only)"; for n in 20 36 52; do p=$(python3 -c "print(round(0.4326*$n))"); ./tight_search 1 $n $((p-1)) 2 0 1; ./tight_search 1 $n $((p-1)) 3 0 1; done
 echo "== two-sided capacity (TC1-TC3)"; python3 -B two_sided_check.py 20000 1
+echo "== joint charging: necessity witnesses"; python3 -B payer_witness_check.py; ./projection_test 10 1 0.38 0.5 1500 10 14
 if [ "$1" = "--full" ]; then
   echo "== adaptive cut rule, random (slow)"; for n in 8 9 10; do python3 -B random_adaptive.py $n 150 $n; done
 fi

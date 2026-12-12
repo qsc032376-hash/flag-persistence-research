@@ -1,0 +1,3 @@
+# payer test aspect [0.38,0.50] n in [10,16]: 40 prefixes; X=Q-AFC+Reg>0 (regret necessary) in 7; max X=13 at n=11 p=5 (there Q-AFC=-3, Reg=16)
+# payer witness n=11 p=5 m=5: Q-AFC=-3  late residual sum=88  |M cap IxI| sum=0  fill debits=75  Reg=16
+#   residual - (isolated holes + fill debits) = 13 > 0 : fills+slack+isolated holes cannot pay; regret 16 pays

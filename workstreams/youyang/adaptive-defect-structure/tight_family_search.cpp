@@ -37,6 +37,8 @@ int main(int argc,char**argv){
     // A = 0..p-1, B = p..n-1
     if(fam==1){ for(int a=0;a<s1;a++) for(int j=0;j<s2;j++) M.insert({a,p+j}); }           // S x E
     else if(fam==2){ for(int a=0;a<s1;a++) for(int j=0;j<s2;j++) M.insert({a,p+j}); }      // same shape, both small
+    else if(fam==4){ // near-isolated T: |T|=s2 B-vertices see only the first s1 A-vertices
+           for(int a=s1;a<p;a++) for(int j=0;j<s2;j++) M.insert({a,p+j}); }
     else { for(int a=0;a<s1;a++) for(int j=0;j<s2;j++) M.insert({a,p+j});                  // nested: big S x E plus thin extra
            for(int a=0;a<max(1,s1/2);a++) for(int j=s2;j<s2+2&&j<q;j++) M.insert({a,p+j}); }
     isH.assign(n,vector<char>(n,0)); Hedges.clear();
@@ -47,13 +49,20 @@ int main(int argc,char**argv){
     auto nestedOrder=[&](vector<int> verts){ vector<pair<int,int>> v; for(size_t i=1;i<verts.size();i++) for(size_t j=0;j<i;j++) v.push_back({verts[j],verts[i]}); return v; };
     vector<int> Aord(p),Bord(q); iota(Aord.begin(),Aord.end(),0); iota(Bord.begin(),Bord.end(),p);
     vector<vector<pair<int,int>>> seeds;
-    for(int variant=0;variant<6;variant++){
+    for(int variant=0;variant<8;variant++){
         vector<int> Ao=Aord,Bo=Bord;
         if(variant%2==1){ reverse(Ao.begin(),Ao.end()); reverse(Bo.begin(),Bo.end()); } // defect vertices last vs first
         auto iA=nestedOrder(Ao), iB=nestedOrder(Bo);
         vector<pair<int,int>> internal; size_t a=0,b=0; for(int s:path){ if(s==0) internal.push_back(iA[a++]); else internal.push_back(iB[b++]); }
         vector<pair<int,int>> suf;
-        if(variant<2){ suf=fills; suf.insert(suf.end(),internal.begin(),internal.end()); }          // fill-first
+        if(variant>=6){ // K_{T,Lambda} first (T = first s2 B vertices), then optimal internal order, fills last or first
+            vector<pair<int,int>> tl; for(int j=0;j<s2;j++) for(int k=s2;k<q;k++) tl.push_back({p+j,p+k});
+            set<pair<int,int>> used; for(auto&e:tl) used.insert({min(e.first,e.second),max(e.first,e.second)});
+            if(variant==6) suf=tl; else { suf=fills; suf.insert(suf.end(),tl.begin(),tl.end()); }
+            for(auto&e:internal){ auto k=make_pair(min(e.first,e.second),max(e.first,e.second)); if(!used.count(k)) suf.push_back(e); }
+            if(variant==6) suf.insert(suf.end(),fills.begin(),fills.end());
+        }
+        else if(variant<2){ suf=fills; suf.insert(suf.end(),internal.begin(),internal.end()); }          // fill-first
         else if(variant<4){ suf=internal; suf.insert(suf.end(),fills.begin(),fills.end()); }        // all fills last (late holes)
         else { // fill each hole just after both endpoints are active (maximally late, activation-violating)
             vector<char> actv(n,0); vector<char> done(fills.size(),0);

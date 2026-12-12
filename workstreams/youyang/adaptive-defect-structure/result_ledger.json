@@ -240,6 +240,42 @@
    "id": "TC-integration",
    "status": "OPEN",
    "statement": "time-integrated accounting of geometric-mean residuals (needed for cap-free Theorem M / AFC near alpha_*)"
+  },
+  {
+   "id": "JC",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "lossless joint charging criterion: Q-AFC <= int[TC2 late bracket] - (sum Dead + int|M cap IxI| + Reg); reduces to Theorem N without late holes",
+   "file": "JOINT_CHARGING.md"
+  },
+  {
+   "id": "NEC-1",
+   "status": "PROVED-EXACT-COUNTEREXAMPLES",
+   "statement": "activation projection not monotone: Q(pi)>Q(P pi) in 40/40 prefixes at aspect 0.38-0.50",
+   "file": "JOINT_CHARGING.md",
+   "checks": [
+    "projection_test.cpp"
+   ]
+  },
+  {
+   "id": "NEC-2",
+   "status": "PROVED-EXACT-WITNESS",
+   "statement": "path regret is a necessary payer near alpha_*: n=11,p=5: late residual 88 > fill debits 75 + isolated holes 0; Reg=16 pays",
+   "file": "JOINT_CHARGING.md",
+   "checks": [
+    "payer_witness_check.py",
+    "payer_witness.txt"
+   ]
+  },
+  {
+   "id": "near-cut-change-search",
+   "status": "EVIDENCE",
+   "statement": "45 searches on near-isolated T at aspect 0.4326: no violation, equality in 30",
+   "file": "near_isolated_search.log"
+  },
+  {
+   "id": "JC-inequality",
+   "status": "OPEN",
+   "statement": "late bracket <= payers near alpha_* (equivalent to AFC_alpha); route: activity-aware regret on (x,y,gA,gB)"
   }
  ]
 }

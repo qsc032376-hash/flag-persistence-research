@@ -1,6 +1,6 @@
 # Youyang — adaptive partitions and overlapping defects
 
-Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md) [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md) [TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md) and [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
+Start with [RESULTS.md](RESULTS.md). The follow-up round is in [AFC_DISPROOF.md](AFC_DISPROOF.md) [UNIFIED_NONBIPARTITE.md](UNIFIED_NONBIPARTITE.md) [ACTIVATION_RESPECTING.md](ACTIVATION_RESPECTING.md) [TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md) [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md) and [JOINT_CHARGING.md](JOINT_CHARGING.md). The main proof is in [MULTI_RECTANGLE.md](MULTI_RECTANGLE.md), supported by [PATH_REGRET.md](PATH_REGRET.md), [ADAPTIVE_PARTITIONS.md](ADAPTIVE_PARTITIONS.md), [OVERLAP_INEQUALITIES.md](OVERLAP_INEQUALITIES.md) and [COUNTEREXAMPLES_AND_OPEN.md](COUNTEREXAMPLES_AND_OPEN.md).
 
 To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random tests).
 
@@ -19,3 +19,4 @@ To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random t
 | `qstar_r.cpp`, `theorem_n_check.py` | exact activation-respecting optimum and Theorem N/N′ checks |
 | `tight_family_search.cpp` | targeted search on the families where AFC is tight; equality-family replays |
 | `two_sided_check.py` | exact audit of the two-sided capacity theorem and its sharpness family |
+| `projection_test.cpp`, `payer_witness_check.py` | non-monotone projection search; payer-necessity witness and its independent replay |

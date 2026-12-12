@@ -77,6 +77,18 @@ The single-state problem is solved, cap-free on both sides:
 
 [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md)
 
+## Sixth round: lossless joint charging
+
+The theorem is not proved in full. Results:
+
+- **JC (proved):** the exact lossless criterion, with sharp constants; it reduces to Theorem N when there are no late holes.
+- **NEC-1 (exact counterexamples):** activation projection is not monotone, even near $\alpha_*$ (40 of 40 prefixes), so no chronology-wise exchange proof exists.
+- **NEC-2 (exact witness, independently replayed):** at $n=11$, aspect $0.45$, fill debits and isolated holes fall short by 13 and only path regret (16) pays. Regret is a necessary payer.
+- **Evidence:** the extremal near-cut-change configuration gives no violation in 45 searches, with equality in 30.
+- **Route proposed:** an activity-aware regret on $(x,y,g_A,g_B)$.
+
+[JOINT_CHARGING.md](JOINT_CHARGING.md)
+
 ## Reproduction
 
 ```sh
