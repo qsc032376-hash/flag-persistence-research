@@ -1,4 +1,4 @@
-Sat Dec 12 02:21:09 UTC 2026
+Sat Dec 12 02:51:10 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -92,4 +92,13 @@ fam=1 n=36 p=16 s1=15 s2=2 m=30 seed=1: best found 70067  AFC 70067  diff 0
 fam=1 n=36 p=16 s1=15 s2=3 m=45 seed=1: best found 69482  AFC 69497  diff -15 
 fam=1 n=52 p=22 s1=21 s2=2 m=42 seed=1: best found 309537  AFC 309537  diff 0 
 fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21 
+== two-sided capacity (TC1-TC3)
+# two_sided_check: 20000 random cap-free states (seed 1), 10580 witness sets: W, S, TC-A, TC-B, AA hold
+# sharpness (t, l, Res, mu, Res/mu, Res/sqrt(2 gB IA mu), TC holds):
+#   (1, 8, 40, 10, 4.0, 1.414, True)
+#   (1, 32, 80, 10, 8.0, 1.155, True)
+#   (1, 128, 160, 10, 16.0, 1.069, True)
+#   (2, 128, 220, 20, 11.0, 1.068, True)
+#   (1, 512, 320, 10, 32.0, 1.033, True)
+#   (4, 512, 610, 40, 15.25, 1.016, True)
 == ALL PASS

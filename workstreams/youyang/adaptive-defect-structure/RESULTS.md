@@ -67,6 +67,16 @@ None of the three is achieved in full. Results:
 
 [TIGHTNESS_AND_OBSTRUCTIONS.md](TIGHTNESS_AND_OBSTRUCTIONS.md)
 
+## Fifth round: two-sided late-hole capacity
+
+The single-state problem is solved, cap-free on both sides:
+
+- **TC1/TC2 (proved):** the residual is bounded by $\sqrt{2\,\text{slack}\cdot\mu_{\rm late}}+2\mu_{\rm late}$, with slack coefficient exactly 1. This removes the factor $2/(1-\beta)$ of Lemma I.
+- **TC3 (proved):** the $K_{T,\Lambda}$ family shows the leading constant is exact, that no linear bound $c\mu$ exists without caps, and that the trade-off $\eta c\ge1/2$ is optimal.
+- The time-integrated accounting remains OPEN.
+
+[TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md)
+
 ## Reproduction
 
 ```sh

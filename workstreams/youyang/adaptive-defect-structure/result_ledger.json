@@ -200,7 +200,7 @@
   {
    "id": "B1-B3",
    "status": "OPEN",
-   "statement": "B-side late holes at macroscopic degree (capacity factor 1+o(1)); debit accounting without margin loss; lossless remainder lower bound",
+   "statement": "B1 resolved pointwise (TWO_SIDED_CAPACITY.md); B2 debit accounting and B3 lossless remainder lower bound remain open",
    "file": "TIGHTNESS_AND_OBSTRUCTIONS.md"
   },
   {
@@ -208,6 +208,38 @@
    "status": "EVIDENCE",
    "statement": "28 targeted searches near alpha_*, no AFC violation, equality in 18",
    "file": "tight_family_search.log"
+  },
+  {
+   "id": "TC1",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "per-witness capacity |Lambda_v| <= g + sqrt(2 g t_v) + 2 t_v; set capacity |S| <= g + sqrt(2 sigma_S); no caps",
+   "file": "TWO_SIDED_CAPACITY.md",
+   "checks": [
+    "two_sided_check.py"
+   ]
+  },
+  {
+   "id": "TC2",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "two-sided residual bounds for all three late-hole classes; Res = O(sqrt(slack*mu_late)) + 2 mu_late, slack coefficient 1, no caps",
+   "file": "TWO_SIDED_CAPACITY.md",
+   "checks": [
+    "two_sided_check.py"
+   ]
+  },
+  {
+   "id": "TC3",
+   "status": "PROVED-EXPLICIT-FAMILY",
+   "statement": "K_{T,Lambda} family: leading constant of TC2 exact; Res/mu unbounded; tradeoff eta*c >= 1/2 optimal",
+   "file": "TWO_SIDED_CAPACITY.md",
+   "checks": [
+    "two_sided_check.py"
+   ]
+  },
+  {
+   "id": "TC-integration",
+   "status": "OPEN",
+   "statement": "time-integrated accounting of geometric-mean residuals (needed for cap-free Theorem M / AFC near alpha_*)"
   }
  ]
 }

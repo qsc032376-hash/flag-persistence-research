@@ -90,7 +90,7 @@ It found **no violation** (`tight_family_search.log`). Equality is attained exac
 |---|---|
 | PROVED | Proposition E and the exact equality family: AFC is sharp at finite $n$ near $\alpha_*$ |
 | PROVED (proof sketch from audited lemmas) | O1: one-sided late-hole control, with $B$ missing degrees unrestricted |
-| OPEN | B1: the $B$-side lemma with factor $1+o(1)$, the concrete missing step |
+| RESOLVED (single state) | B1: see [TWO_SIDED_CAPACITY.md](TWO_SIDED_CAPACITY.md). The optimal two-sided bound is a geometric mean, sharp; the time integration is open. |
 | OPEN | B2: debit accounting without losing the margin $a(b-a)$ |
 | OPEN | B3: a lossless lower bound on the remainder for late-hole chronologies; AFC$_\alpha$; cap-free Theorem M |
 | EVIDENCE | 28 targeted searches near $\alpha_*$: no violation, equality in 18 |
