@@ -118,9 +118,10 @@ bool visit(const Graph &g,int m,int budget,int b){
 }
 }
 int main(){
-    static_assert(n==14||n==15);
+    static_assert(n>=7&&n<=15);
+    constexpr int limits[]={0,0,0,0,0,0,0,37,74,134,221,350,520,756,1055,1441};
     constexpr int N=n*(n-1)/2;
-    std::ifstream input(n==14?"env14.txt":"env15.txt");
+    std::ifstream input("env"+std::to_string(n)+".txt");
     for(int i=0;i<=N;++i)if(!(input>>env[i])||env[i]<0||env[i]>42)return 2;
     for(int m=N-1;m>=0;--m)for(int b=0;b<=42;++b)
         tail[m][b]=tail[m+1][b]+std::min(b,env[m+1]);
@@ -129,7 +130,7 @@ int main(){
         for(int i=1;i<n;++i)if(!(std::cin>>g[i]))return 3;
         int h=edge_count(g),p=0;
         for(int i=1;i<=h;++i)p+=env[i];
-        if(p+tail[h][h-n+1]>(n==14?1054:1440))p=prefix_upper(g);
+        if(p+tail[h][h-n+1]>(limits[n]-1))p=prefix_upper(g);
 
         if(component(g,all,0,true)!=all)return 4;
         visits=children=0;
@@ -145,7 +146,7 @@ int main(){
                 if(g[i]>>j&1)add(permuted,a[i],a[j]);
             memo.clear();
             initialize(permuted);
-            ok=visit(permuted,h,(n==14?1054:1440)-p,h-n+1);
+            ok=visit(permuted,h,(limits[n]-1)-p,h-n+1);
         }
         std::cout<<h<<" "<<p<<" "<<ok<<" "<<visits<<" "<<children<<" "<<trial<<std::endl;
     }

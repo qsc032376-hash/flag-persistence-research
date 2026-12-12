@@ -1,4 +1,4 @@
-"""Replay all connected non-complete-bipartite classes at n=14 or 15."""
+"""Replay all connected non-complete-bipartite classes for 7 through 15 vertices."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from itertools import combinations
@@ -11,7 +11,7 @@ root=Path(__file__).resolve().parent
 exe=Path(sys.argv[1]).resolve()
 assert __debug__
 n=int(sys.argv[3])
-assert n in (14,15)
+assert 7<=n<=15
 tasks=[]
 complete=[]
 for index,s in enumerate((root/f'graphs{n}.txt').read_text().splitlines(),1):
@@ -26,6 +26,7 @@ for index,s in enumerate((root/f'graphs{n}.txt').read_text().splitlines(),1):
         continue
     tasks.append((index,s))
 assert index==len(tasks)+len(complete) and index>0
+assert max(bipartite(p,n-p) for p in complete)==(37,74,134,221,350,520,756,1055,1441)[n-7]
 print('complete splits and scores',[(p,bipartite(p,n-p)) for p in complete],flush=True)
 print('searching',len(tasks),flush=True)
 def run(batch):
@@ -42,7 +43,7 @@ def run(batch):
 
 records=[]
 with ThreadPoolExecutor(max_workers=int(sys.argv[2])) as pool:
-    jobs=[pool.submit(run,tasks[i::1024]) for i in range(1024)]
+    jobs=[pool.submit(run,tasks[i::1024]) for i in range(min(len(tasks),1024))]
     for k,job in enumerate(as_completed(jobs),1):
         records.extend(job.result())
         if k%64==0: print('batches completed',k,flush=True)

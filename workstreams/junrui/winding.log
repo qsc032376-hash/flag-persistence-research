@@ -1,0 +1,14 @@
+k,r,n,edges,cyclic order 4 2 13 44 2
+all 13 deletions have H1=Z. Totals {'0': 345, '2': 346, '3': 345} sensitive stages [44]
+k,r,n,edges,cyclic order 4 3 17 64 3
+k,r,n,edges,cyclic order 4 4 21 84 4
+k,r,n,edges,cyclic order 4 5 25 104 5
+k,r,n,edges,cyclic order 5 2 16 65 2
+k,r,n,edges,cyclic order 6 3 25 132 3
+k,r,n,edges,cyclic order 7 2 22 119 2
+d,m,slopes,blocks 2 3 2 3042
+d,m,slopes,blocks 3 3 6 355914
+d,m,slopes,blocks 4 3 12 27761292
+d,m,slopes,blocks 3 5 9 2471625
+explicit complete block packing: 1478 vertices, 9360 edges, 34320 triangles
+PASS
