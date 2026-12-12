@@ -18,6 +18,8 @@ For a finite prefix at $D_n\le10^{-1000000}/2$ the same upper on $Q^*(H)/n^4$ ho
 
 The complementary macroscopic edit regime and equality of the global unrestricted constant with $B_*$ remain open. Whether the *exact* limiting quadratic coefficient works on a neighborhood of positive radius also remains open. These results concern the designated-prefix lifetime objective. The proof is an ordinary mathematical proof with exact numerical replay.
 
+The [author's review checklist](REVIEW.md) gives the dependencies of equations (2)–(10). The [Betti bridge](../BETTI_BRIDGE.md) explains the role of the free graph in a true filtration.
+
 ## Independent replay
 
 Use Python 3.10 or later and its standard library. From this directory run
