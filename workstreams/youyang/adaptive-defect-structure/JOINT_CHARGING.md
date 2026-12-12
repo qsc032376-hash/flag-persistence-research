@@ -78,3 +78,39 @@ This is the configuration where the theorem is hardest: $T\subset B$ sees only $
 | PROVED (exact witnesses) | NEC-1: chronology-wise projection fails; NEC-2: path regret is a necessary payer near $\alpha_*$ |
 | EVIDENCE | extremal near-cut-change configuration: no violation in 45 searches, equality in 30 |
 | OPEN | the joint inequality itself (late bracket ≤ payers) near $\alpha_*$, equivalently AFC$_\alpha$ and cap-free Theorem M. The proposed route is an activity-aware regret on $(x,y,g_A,g_B)$. |
+
+## Proof attempt: the free-time reformulation (round 7)
+
+### FT. Free-time identity (PROVED — ANALYTICAL, finite and exact, no caps)
+
+Let $K_A$ be the set of **dead-active** $A$ vertices: active, with no live original left. $K_A$ only grows. Let $J_A=A\setminus K_A$, and define $K_B$, $J_B$ the same way. Every live original lies in $J_A\times J_B$. Let $N_i$ be the number of non-live originals in $J_A\times J_B$ at internal step $i$. Then exactly
+$$
+Q-\mathrm{AFC}=\sum_{\rm int}\Big[(p-|K_A|)(q-|K_B|)-|M\cap J_A\times J_B|-N_i\Big]-S^*(p,q)-\sum\mathrm{Dead}.
+$$
+The edge budget obeys
+$$e_A\le\binom{|K_A|}2+\sigma(\Lambda_A),\qquad \sigma(\Lambda_A)=\sum_{u\in\Lambda_A}\deg_A(u),$$
+where $\Lambda_A$ is the set of active $A$ vertices that still have a live original.
+
+**Interpretation.** The internal edges at shielded vertices, $\sigma(\Lambda)$, are **free time**, exactly like fills. A shielded edge created at potential $w(s)$ and released when its vertex dies at $w(t)$ gains at most $w(s)-w(t)$. Here $w=(p-|K_A|)(q-|K_B|)$ is the potential.
+
+### N+. AFC for shielding-free chronologies (PROVED — ANALYTICAL)
+
+Suppose that at every internal step no active vertex keeps a live original ($\Lambda_A=\Lambda_B=\varnothing$). Late holes are allowed; they just must shield nothing. Then $T_A=E_B=0$, and the identity of Theorem N′ gives $Q\le\mathrm{AFC}$. This class strictly contains the activation-respecting chronologies.
+
+**Corollary.** Any AFC violation, at any aspect, needs an active vertex that keeps a live original. The $n=13$ witness and the PR #8 family do this: the $X$ rows keep their $U$ originals while $Y$ grows.
+
+### Where the attempt stops
+
+The natural lossless inequality would drop the $N$ term:
+$$\sum_{\rm int}w(K)-S^*\ \le\ \sum\mathrm{Dead}+\sum|M\cap J\times J| .$$
+It is **false** near $\alpha_*$. An adversarial search (`projection_test.cpp`, free-time mode) found it exceeded in **27 of 30** prefixes, by up to 202 (`freetime_test.log`). In all of these $Q\le\mathrm{AFC}$ still held, so the loss is in the inequality, not in AFC.
+
+So a proof must control $N$, the originals already dead between survivors, *jointly* with the free time and the path regret. Together with NEC-1 (no chronology-wise exchange) and NEC-2 (regret is necessary), this points to one method: a **verification function**. That is a potential $V$ on a relaxed state $(e_A,e_B,|K_A|,|K_B|,\text{shielded mass},\text{unfilled mass})$ with
+$$V(\text{start})=\mathrm{AFC}\quad\text{and}\quad L_{\rm step}+\Delta V\le0\ \text{for every possible move}.$$
+Such a $V$ carries regret, free time and $N$ simultaneously. Finding it is the open problem. A natural first test is to compute the exact value function on the relaxed state for small $n$, and look for a closed form that dominates it.
+
+| status | statement |
+|---|---|
+| PROVED | FT (exact free-time identity); N+ (AFC for shielding-free chronologies; violations need shielding) |
+| DISPROVED (exact search) | free-time inequality without $N$ near $\alpha_*$ (27/30) |
+| OPEN | the joint inequality; the proposed route is a verification function on the relaxed state |

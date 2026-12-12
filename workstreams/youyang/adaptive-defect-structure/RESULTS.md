@@ -89,6 +89,17 @@ The theorem is not proved in full. Results:
 
 [JOINT_CHARGING.md](JOINT_CHARGING.md)
 
+## Seventh round: proof attempt
+
+Not completed. Results:
+
+- **FT (proved):** an exact free-time identity. Internal edges at shielded vertices act as free time, like fills.
+- **N+ (proved):** AFC holds for every chronology in which no active vertex keeps a live original. Violations therefore require shielding.
+- **Disproved (exact search):** the free-time inequality without the term $N$ (originals already dead between survivors), in 27 of 30 prefixes near $\alpha_*$.
+- **Route:** a verification function on a relaxed state that carries regret, free time and $N$ at once.
+
+[JOINT_CHARGING.md](JOINT_CHARGING.md)
+
 ## Reproduction
 
 ```sh

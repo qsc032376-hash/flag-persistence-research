@@ -1,4 +1,4 @@
-Sat Dec 12 18:03:14 UTC 2026
+Sat Dec 12 18:10:11 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -105,4 +105,5 @@ fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21
 # payer witness n=11 p=5 m=5: Q-AFC=-3  late residual sum=88  |M cap IxI| sum=0  fill debits=75  Reg=16
 #   residual - (isolated holes + fill debits) = 13 > 0 : fills+slack+isolated holes cannot pay; regret 16 pays
 # aspect [0.38,0.50] n in [10,14]: 10 prefixes, adversarial search; projection LOSES (Q(pi)>Q(P pi)) in 10; max Q(pi)-Q(P pi) = 372
+# free-time test aspect [0.38,0.50] n in [10,12]: 8 prefixes; Xhat>0 (needs explicit regret) in 7; max Xhat=87
 == ALL PASS

@@ -276,6 +276,29 @@
    "id": "JC-inequality",
    "status": "OPEN",
    "statement": "late bracket <= payers near alpha_* (equivalent to AFC_alpha); route: activity-aware regret on (x,y,gA,gB)"
+  },
+  {
+   "id": "FT",
+   "status": "PROVED-ANALYTICAL-FINITE",
+   "statement": "free-time identity Q-AFC = sum_int[(p-|K_A|)(q-|K_B|)-|M cap JxJ|-N] - S* - sum Dead; e_A <= C(|K_A|,2)+sigma(Lambda_A)",
+   "file": "JOINT_CHARGING.md"
+  },
+  {
+   "id": "N+",
+   "status": "PROVED-ANALYTICAL",
+   "statement": "AFC for shielding-free chronologies (no active vertex keeps a live original); every violation needs shielding",
+   "file": "JOINT_CHARGING.md"
+  },
+  {
+   "id": "FT-without-N",
+   "status": "DISPROVED-EXACT-SEARCH",
+   "statement": "sum w(K) - S* <= sum Dead + sum|M cap JxJ| fails in 27/30 prefixes near alpha_*",
+   "file": "freetime_test.log"
+  },
+  {
+   "id": "verification-function",
+   "status": "OPEN",
+   "statement": "potential V on relaxed state with V(start)=AFC and L+dV<=0 for all moves"
   }
  ]
 }
