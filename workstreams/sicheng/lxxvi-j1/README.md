@@ -83,3 +83,12 @@ together with (2) and (5) in the respective notes. On an annulus s≥d>0 the exc
 Run `python3 -S verify.py` with assertions enabled. This checks the rational constants, the pivot identities and prescribed-size edit geometry on all labeled triangle-free graphs through six vertices. The finite test uses every integer target size. It checks the new algebra, without recomputing PR #9's chronology theorem.
 
 Run `python3 -S verify_middle.py` for the intermediate constants, rank tests and both QR input replays. The script uses the C++17 equal-side routine and the Python pentagon routine in the pinned PR #9 tree. For the upper tail run `python3 -S replay_high.py --sanitize` as detailed in HIGH.md.
+
+
+## Central research dispatch — J1-20261213-14-S
+
+Status: DISPATCHED; acknowledgement and execution not yet confirmed. Shared active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6 (PR #9 comparison inputs, not a claim that all branch HEADs coincide). Also use PR #18 and PR #9 J1.2/J1.3, recording exact fetched revisions before research. Preserve existing work; if an active task conflicts, report and coordinate rather than overwrite it.
+
+Task: Derive a joint structural and chronological loss inequality on the residual annulus; integrate the four outputs.
+
+Common domain: triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.
