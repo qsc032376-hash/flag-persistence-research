@@ -1,0 +1,2 @@
+{"full_density_time_rejection_replayed": false, "full_paired_table_replayed": false, "sampled_endpoint_quadratics": 719640, "small_density_cells": 500, "small_density_gap_floor_1e12": 4370735, "small_density_loss_floor_1e12": 1654104537, "time_cells": 7000}
+PASS: exact partial high-tail audit; no uniform high-tail loss certification

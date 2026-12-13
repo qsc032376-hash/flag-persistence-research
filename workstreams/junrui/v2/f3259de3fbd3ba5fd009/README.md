@@ -223,3 +223,78 @@ independent full replay before labeling their exclusions verified here.
 Git publication metadata belongs to the controller. This execution
 created research files only in this output folder and did not commit,
 push, change a PR, or mark the shared node closed.
+
+## Resumed audit: independent high-tail arithmetic
+
+Observed working HEAD on resumption:
+`e1fc222c7f9836e55bc1b230251f9540eaa711c4`. Status remains **PARTIAL**.
+Re-read with `git show` Junqi's ANNULI.md at
+`fb073b762606464a43855d2b7b28f51df7330990`, Sicheng's HIGH.md,
+high.cpp, check_pairs.cpp and replay_high.py at
+`994566d1b464eaa609271013f488902e7e8933c7`, and Youyang's
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+No upstream code was executed. The earlier strip result was preserved.
+
+New replay, from the repository root:
+
+```
+python -BS workstreams/junrui/v2/f3259de3fbd3ba5fd009/high_audit.py
+```
+
+Actual successful stdout is saved in `high_audit.log`; exit code 0.
+The independently written integer/Fraction implementation verifies:
+
+* All 7,000 static time intervals: strict monotonicity of T and E,
+  downward rounding of each integration width and right-endpoint E,
+  and upward rounding of the omission mass. It does not test the
+  density/time rejection decisions that determine the uniform loss.
+* The complete 500-cell small-density cap integral and a rational
+  Machin upper enclosure for pi. Its loss is at least
+  `1654104537/10^12` (downward rounding). Its benchmark gap is at least
+  `4370735/10^12`, hence strictly greater than `4/10^6`.
+* 719,640 endpoint quadratic inequalities over all 30 dual parameter
+  choices and all 2,000 omission bins, using the first, middle and last
+  available x interval in each bin, both orientations, and both
+  endpoints. This is explicitly a subset of the full paired table.
+  Each individual check proves nonnegativity on the entire permitted
+  degree interval by exact quadratic minimization, not degree sampling.
+
+**Conditional theorem.** Assuming the static comparison and its limiting
+integration interface stated in Sicheng's HIGH.md, every triangle-free
+designated-prefix sequence with limiting original density at most
+`389/2000` and arbitrary completions has
+`limsup q < B_* - 4/10^6`. Indeed the static cap loss decreases with h,
+so the h=389/2000 right-endpoint sum bounds every smaller h. The
+remaining integral beyond u=2 is discarded with nonnegative loss.
+This independently verifies numerical inputs to an existing exclusion;
+it is not a new expansion of the residual domain or a new static theorem.
+
+For each endpoint price y the code proves, in the integer-scaled degree
+variable d, `w*d^2-(2*w*c+100*y)*d+C >= 0` on `0<=d<=S-x`,
+where `C=w*c^2+100*(x-z+price)*S`. If its vertex is beyond the right
+endpoint, it checks that endpoint; otherwise it checks the discriminant.
+The coefficients have nonnegative b and C, covering d=0 as well.
+This independently checks the rounding direction of sampled A values.
+It does not certify the minimum K over unsampled x intervals.
+
+An initial development assertion requested a gap greater than
+`547/10^8` and failed. That value belongs to a different cited
+low-density certificate and was not established by this 500-cell cap.
+The final checker instead asserts the supported bound `4/10^6`.
+This failed test is not a counterexample to any upstream theorem.
+
+**Team interface.** Sicheng can use this as an independent replay of
+the small-h cap and all time-grid rounding, plus a partial check of A.
+The uniform high-sigma loss `1649793714680991/10^18` remains an upstream
+dependency: neither its complete density/time loop nor the 120,060,000
+oriented-interval checker was replayed. Junqi's N=44/5 interface is
+unchanged. Youyang may retain the existing full-free-graph transfer
+interface; this audit does not verify that transfer.
+
+No C++ compiler named c++, g++, or clang++ was found on PATH, preventing
+the published C++ replay in this environment as currently configured.
+The exact Python checks need only the standard library. No Lean claim,
+global residual separation, node closure, ledger update, or publication
+is made. Next: replay the complete high-tail certificate in a supported
+compiler environment and strengthen the unresolved high-variance
+chronological inequalities, rather than repeat the completed strip.
