@@ -26,3 +26,12 @@ To reproduce everything, run `sh run_all.sh` (add `--full` for the slow random t
 | `e5/` | E5: residual-box ledgers, score certificate, coupled rules, exact witnesses, block capacity; replay `verify_e5.py` |
 | `j3/` | J3: inversion-penalty checks, localization table |
 | `j4/` | J4: pinned dependency chain + replay checker, interface checks, finite-size ledger |
+
+
+## Central research dispatch — J1-20261213-14-Y
+
+Status: DISPATCHED; acknowledgement and execution not yet confirmed. Shared active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6 (PR #9 comparison inputs, not a claim that all branch HEADs coincide). Also use PR #18 and PR #9 J1.2/J1.3, recording exact fetched revisions before research. Preserve existing work; if an active task conflicts, report and coordinate rather than overwrite it.
+
+Task: Audit joint charging and search counterexamples to the J1 candidate inequality; check full-free-graph Betti transfer interfaces.
+
+Common domain: triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.
