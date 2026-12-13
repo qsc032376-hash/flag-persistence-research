@@ -1,5 +1,7 @@
 # Joint structural budgets and the positive-defect box
 
+**Follow-up.** The [E5 and E6 results](E5_E6.md) add chronological bounds to the projection tests below. They use a new extracted partition and retain a separate unresolved ledger.
+
 **Scope for LXXIII-E.** The reproducible source available here is [LX §1](../../lean/FlagPersistenceLean-LX/README-LX.md) with the [LIX moment definitions](../../lean/FlagPersistenceLean-LIX/README-LIX.md). The checkout and remote branches inspected for this review contain no separate LXXIII-E parameter file. I use the **positive-defect box of LX** as the named test, and distinguish that choice from any other version of the test. The calculations below require no old LP solution, and do not claim to rerun the absent LIX price files. A recorded upper on the old objective alone would not certify infeasibility.
 
 **Results.** The positive-defect box is empty after adding two side-specific Jensen tangents, even in a single outward-relaxed LP. This remains true for the actual graph parameters through common halfwidth $.001$ by a second constant choice of tangents. The variance box is graph-empty by an independent present-versus-missing pair inequality. In both results the obstruction occurs already at the original prefix. We also give a separate continuous cover using original holes, exceptional originals and common witnesses, with all unresolved cells retained. **E remains open.** Emptiness of these boxes supplies no unrestricted persistence gap.

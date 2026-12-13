@@ -1,0 +1,68 @@
+aspect floor 4541/10000 z floor 24789319/100000000
+aspect polynomial lower bound 980976218256797690667/12500000000000000000000000000
+derivative lower bound 327180374897/2500000000000
+focused (scale 1000000) k=195000, D=31300, M=40000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 1526383842000/8000000000000
+ceiling in 1e-8 units 19079799
+margin to target in 1e-8 units 68201
+core (scale 1000000) k=160000, D=18000, M=25000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 2375118921600/12800000000000
+ceiling in 1e-8 units 18555617
+margin to target in 1e-8 units 44383
+cut (scale 1000000) k=150000, D=30000, M=32000, weights 832010 1202160, blocks 1600 1600 100
+weighted upper 2107582401575/10000000000000
+ceiling in 1e-8 units 21075825
+margin to target in 1e-8 units 14175
+joint (scale 1000000) k=160000, D=0, M=5000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 11862985249600/64000000000000
+ceiling in 1e-8 units 18535915
+margin to target in 1e-8 units 11464085
+joint (scale 1000000) k=160000, D=5000, M=10000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 5933349072400/32000000000000
+ceiling in 1e-8 units 18541716
+margin to target in 1e-8 units 11458284
+joint (scale 1000000) k=160000, D=10000, M=15000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 11870104352800/64000000000000
+ceiling in 1e-8 units 18547039
+margin to target in 1e-8 units 11452961
+joint (scale 1000000) k=160000, D=15000, M=20000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 2968217392400/16000000000000
+ceiling in 1e-8 units 18551359
+margin to target in 1e-8 units 11448641
+joint (scale 1000000) k=160000, D=20000, M=25000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 2374926405600/12800000000000
+ceiling in 1e-8 units 18554113
+margin to target in 1e-8 units 11445887
+joint (scale 1000000) k=160000, D=25000, M=30000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 5937611018800/32000000000000
+ceiling in 1e-8 units 18555035
+margin to target in 1e-8 units 11444965
+joint (scale 1000000) k=160000, D=30000, M=35000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 11874502589600/64000000000000
+ceiling in 1e-8 units 18553911
+margin to target in 1e-8 units 11446089
+joint (scale 1000000) k=160000, D=35000, M=40000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 1484057940700/8000000000000
+ceiling in 1e-8 units 18550725
+margin to target in 1e-8 units 11449275
+joint (scale 1000000) k=160000, D=40000, M=45000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 11868202406400/64000000000000
+ceiling in 1e-8 units 18544067
+margin to target in 1e-8 units 11455933
+joint (scale 1000000) k=160000, D=45000, M=50000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 1186051092000/6400000000000
+ceiling in 1e-8 units 18532049
+margin to target in 1e-8 units 11467951
+joint (scale 1000000) k=160000, D=50000, M=55000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 11850034046400/64000000000000
+ceiling in 1e-8 units 18515679
+margin to target in 1e-8 units 11484321
+joint (scale 1000000) k=160000, D=55000, M=60000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 2959118192400/16000000000000
+ceiling in 1e-8 units 18494489
+margin to target in 1e-8 units 11505511
+joint (scale 1000000) k=160000, D=60000, M=65000, weights 1000000 1000000, blocks 1600 1600 100
+weighted upper 11819117744000/64000000000000
+ceiling in 1e-8 units 18467372
+margin to target in 1e-8 units 11532628
+All comparisons passed.

@@ -27,6 +27,8 @@ The equations here refer to [TRANSFER.md](TRANSFER.md). The finite counterexampl
 
 The [separate LXXIII-E investigation](JOINT_BUDGETS.md) uses the published LX test domains. The positive-defect box is infeasible after adding fixed Jensen tangents, and the variance box violates a cut inequality. The larger seven-coordinate projection has [unresolved cells](joint_cover.json), including realizable prefix projections. It leaves macroscopic separation open.
 
+The [E5 and E6 update](E5_E6.md) proves a strict lifetime gap throughout the released variance domain, the narrow unconditional focus entry strip and several broader classes. The [new joint ledger](e6-joint/README.md) distinguishes arbitrary-order exclusions from stationarity tests. Both the released focus domain and global separation remain open.
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.

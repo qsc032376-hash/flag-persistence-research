@@ -1,0 +1,11 @@
+linear comparison, high-density cutoff, variance and grid endpoints passed
+C5 attachment neighborhood upper 435036357 / 10000000000
+global 11151360 {'?': 471982, 'C': 621, 'E': 118352, 'G': 3652096, 'J': 47505, 'L': 1053184, 'P': 2825312, 'S': 840, 'T': 368912, 'V': 2416128, 'W': 196428}
+focus 4685824 {'?': 145035, 'C': 6526, 'E': 52960, 'G': 1554432, 'J': 688643, 'P': 2126880, 'S': 70996, 'T': 27800, 'W': 12552}
+pentagon focus (366247, [0, 0, 10, 0, 20, 7], 'C')
+pentagon global (9732119, [10, 7, 2, 0, 2, 7], '?')
+two patches focus (1397792, [0, 0, 38, 19, 0, 0], '?')
+two patches global (9732352, [10, 7, 2, 2, 0, 0], '?')
+labeled triangle-free prefixes through order six in global density range Counter({'?': 172, 'L': 18})
+single-root triple decompositions 14330 with one-contact holes 12868
+all single-root post-contact sums on four rectangle sizes 376896
