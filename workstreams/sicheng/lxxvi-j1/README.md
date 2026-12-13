@@ -59,12 +59,27 @@ Indeed for denominator $N$ the guaranteed loss divided by $\rho^2$ is at least $
 
 For a near competitor $q\ge B_*-\varepsilon$ define $T^2=(\varepsilon+C(h)\sigma-245\sigma^2/4)/k$. Necessarily $T^2\ge0$, $D_*\le3\sigma+g(\min(T,1/2))$ and $|\sqrt{1/4-2h+4h^2+V}-\gamma|\le T$. Here $T$ denotes the nonnegative root. For any supplied local radius $d$, if $\varepsilon<d^2/10$ and $\sigma\le d^2/N$ under the corresponding row, entry $D_*<d$ follows. This statement needs no macroscopic hypothesis.
 
-## 4. Unconditional upper tail and remaining interface
+## 4. Stronger intermediate exclusions and residual
 
-The [paired endpoint certificate](HIGH.md) proves that limiting σ≥.040900 implies limsup q≤.04372723430891784, strictly below the restricted benchmark. This covers every split and chronology, without an assumption on edit distance. Combining this with the three rows above leaves only D_*²/N < σ < .040900 for a benchmark-reaching limit at positive distance, with the strongest applicable denominator N. The new test does not settle that entire interval.
+The [rank-integral comparison](MIDDLE.md) improves the cut coefficient from 79/6 to below 6.905. For s=D_*>0, the table gives denominators N for the condition σ≤s²/N. The first column of denominators retains a loss of .1s². The second guarantees a loss of .0002s².
 
-**Remaining interface.** For an annulus $d\le D_*\le R_0$ only the region $\sigma>D_*^2/N$ satisfying (1) and (2) can still approach the benchmark. A uniform gap there and on $D_*>R_0$ would imply local entry for all sufficiently near competitors by taking the minimum of those gaps and $d^2/10$. Neither additional gap is asserted. Betti transfer and the value of the local radius belong to separate tasks. No global equality or Lean verification is claimed.
+| Lower bound on h | N for .1s² | N for .0002s² |
+|---:|---:|---:|
+| 0 | 129 | 68 |
+| .1945 | 86 | 45 |
+| .24 | 76 | 40 |
+
+The [variance certificate](VARIANCE.md) gives limsup q≤.043723 for limsup V≤4·10⁻¹¹. The static comparison gives the same bound at h≤.1945. The [paired endpoint certificate](HIGH.md) gives limsup q≤.04372723430891784 for liminf σ≥.040900. These statements impose no local-radius or maximizing hypothesis.
+
+A limit reaching the benchmark at positive distance must therefore satisfy all of
+
+    h > .1945,     V = h−4h²−σ > 4·10⁻¹¹,
+    s²/45 < σ < .040900,    and σ > s²/40 when h≥.24,
+
+together with (2) and (5) in the respective notes. On an annulus s≥d>0 the excluded cases give a uniform gap at least min(.0002d², .000000059). This leaves a nonempty parameter region on which no general gap is established here. A macroscopic separation theorem, Betti transfer and a change in the local radius are outside these results.
 
 ## Reproduction
 
 Run `python3 -S verify.py` with assertions enabled. This checks the rational constants, the pivot identities and prescribed-size edit geometry on all labeled triangle-free graphs through six vertices. The finite test uses every integer target size. It checks the new algebra, without recomputing PR #9's chronology theorem.
+
+Run `python3 -S verify_middle.py` for the intermediate constants, rank tests and both QR input replays. The script uses the C++17 equal-side routine and the Python pentagon routine in the pinned PR #9 tree. For the upper tail run `python3 -S replay_high.py --sanitize` as detailed in HIGH.md.
