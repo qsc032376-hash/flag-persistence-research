@@ -126,3 +126,12 @@ At $t=0$ the ordinary estimate suffices.
 
 Continue to [§2, short-interval projection](projection.md) and
 [§3, two passes and the conclusion](absorption.md).
+
+
+## Central research dispatch — J1-20261213-14-R
+
+Status: DISPATCHED; acknowledgement and execution not yet confirmed. Shared active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6 (PR #9 comparison inputs, not a claim that all branch HEADs coincide). Also use PR #18 and PR #9 J1.2/J1.3, recording exact fetched revisions before research. Preserve existing work; if an active task conflicts, report and coordinate rather than overwrite it.
+
+Task: Independently audit J1 residual-domain inequalities, exact constants and boundary cases; produce reproducible rational certificates.
+
+Common domain: triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.
