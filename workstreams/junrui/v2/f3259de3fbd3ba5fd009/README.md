@@ -298,3 +298,51 @@ global residual separation, node closure, ledger update, or publication
 is made. Next: replay the complete high-tail certificate in a supported
 compiler environment and strengthen the unresolved high-variance
 chronological inequalities, rather than repeat the completed strip.
+
+## Resumed audit: universal price rounding
+
+Working HEAD observed: `160b7983cab928ed66b492cf6109c0a2679fedaa`.
+Status remains **PARTIAL**, active node **LXXVI-J1**. The new
+[price-rounding proof](PRICE_ROUNDING.md) proves validity of the exact
+integer endpoint formula for every positive integer scale and weight,
+nonnegative center and price, and `0<=z<=x<S`. It covers perfect-square
+roots, zero radicands, the cap/interior boundary, zero prices, and the
+difference between Python floor division and C++ signed truncation.
+Its paired-cell theorem covers the full continuum, including x=1/2,
+and proves the residual-charge test analytically for every production
+table interval, conditional on computing the table as specified.
+
+This is **PROVED** scalar arithmetic and interval coverage, with exact
+regression checks classified **COMPUTATIONALLY CERTIFIED**. It adds no
+new graph exclusion or improved constant. It supersedes the sampling
+limitation for validity of the endpoint formula, but does not establish
+the actual production uniform-loss value or machine overflow safety.
+No full high-tail executable replay is claimed.
+
+Actual command (exit 0):
+
+```
+python -BS workstreams/junrui/v2/f3259de3fbd3ba5fd009/price_rounding.py
+```
+
+Actual stdout is saved in `price_rounding.log`: 51,870 endpoint cases
+(45,245 cap and 6,625 interior, including 1,634 zero prices), plus
+1,680 oriented intervals from complete paired tables at three smaller
+scales. Every check minimizes a quadratic on the whole real degree
+interval with exact rational arithmetic. No upstream code was executed.
+The original strip and low-density artifacts were left unchanged.
+
+Re-inspected via git show: Sicheng's HIGH.md/high.cpp/check_pairs.cpp at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi's ANNULI.md at
+`fb073b762606464a43855d2b7b28f51df7330990`, and Youyang's
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Precise interfaces and hypotheses are in PRICE_ROUNDING.md. Sicheng
+receives an all-parameter endpoint proof; Junqi's N=44/5 annular
+interface and Youyang's full-free-graph transfer requirement are
+unchanged. The static graph comparison, uniform high-tail integration,
+and transfer remain upstream dependencies. The high-variance residual
+has no full annular separation here. No counterexample was obtained.
+
+Next work: independent production loss replay, then additional joint
+chronological bounds in the remaining residual. Controller retains all
+ACK, ledger, Git publication and PR work. No node closure or Lean claim.
