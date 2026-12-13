@@ -1,0 +1,486 @@
+{
+ "note": "Proof dependency chain for J4 (PROOF_CHAIN.md). WORKTREE = this branch.",
+ "nodes": [
+  {
+   "id": "A1",
+   "title": "All-fields transfer: Betti optimum and designated-prefix optimum share the leading coefficient C*",
+   "status": "PROVED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/TRANSFER.md"
+    }
+   ],
+   "deps": []
+  },
+  {
+   "id": "A2",
+   "title": "Biclique profile F, unique alpha*, certified B* enclosure",
+   "status": "PROVED+CERTIFIED",
+   "pr": 3,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/BIPARTITE_OPTIMUM.md"
+    },
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/certify_constant.py"
+    }
+   ],
+   "deps": [],
+   "replay": {
+    "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+    "dir": "workstreams/junqi/",
+    "cmd": [
+     "python3",
+     "-B",
+     "certify_constant.py"
+    ]
+   }
+  },
+  {
+   "id": "A3",
+   "title": "Graph-limit reduction, marked compactness and the envelope V_W",
+   "status": "PROVED",
+   "pr": 5,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/asymptotic-rigidity/GRAPH_LIMIT_REDUCTION.md"
+    }
+   ],
+   "deps": []
+  },
+  {
+   "id": "A4",
+   "title": "Inversion budget (1)-(2) and fixed-limit Betti transfer (3)",
+   "status": "PROVED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/BETTI_BRIDGE.md"
+    },
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/asymptotic-rigidity/STRUCTURAL_LEMMAS.md"
+    }
+   ],
+   "deps": [
+    "A1",
+    "A3"
+   ]
+  },
+  {
+   "id": "A5",
+   "title": "Reverse transfer: V_W is attained by normal Betti orders, uniformly in the field",
+   "status": "PROVED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/REVERSE_TRANSFER.md"
+    }
+   ],
+   "deps": [
+    "A3"
+   ]
+  },
+  {
+   "id": "A6",
+   "title": "Effective local rigidity: D*<=1e-1000000 implies q<=B*-0.1598 D*^2",
+   "status": "PROVED+CERTIFIED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/effective-local-radius/RESULTS.md"
+    }
+   ],
+   "deps": [
+    "A2",
+    "A3",
+    "A11"
+   ],
+   "replay": {
+    "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+    "dir": "workstreams/junqi/effective-local-radius/",
+    "cmd": [
+     "python3",
+     "-BS",
+     "verify_effective_radius.py"
+    ]
+   }
+  },
+  {
+   "id": "A7",
+   "title": "Betti local consequence (4)-(5) on the local branch",
+   "status": "PROVED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/BETTI_BRIDGE.md"
+    }
+   ],
+   "deps": [
+    "A4",
+    "A6"
+   ]
+  },
+  {
+   "id": "A8",
+   "title": "Equivalence: Betti entry <=> D_n(H_f)->0 <=> strict far-set separation",
+   "status": "PROVED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/BETTI_BRIDGE.md"
+    }
+   ],
+   "deps": [
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  {
+   "id": "A9",
+   "title": "Static score certificate: h<=9729/50000 implies q<B*",
+   "status": "PROVED+CERTIFIED",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/E5_RESIDUAL_BOXES.md"
+    },
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/e5/score_static.py"
+    }
+   ],
+   "deps": [
+    "A10"
+   ],
+   "replay": {
+    "commit": "WORKTREE",
+    "dir": "workstreams/youyang/adaptive-defect-structure/e5/",
+    "cmd": [
+     "python3",
+     "-B",
+     "score_static.py"
+    ]
+   }
+  },
+  {
+   "id": "A10",
+   "title": "Static envelope (Gruslys-Letzter) and global upper C*<=0.0453553...",
+   "status": "PROVED+CERTIFIED",
+   "pr": 6,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/global-structural-theory/GLOBAL_CERTIFICATE_AUDIT.md"
+    },
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/second-order-rigidity/GLOBAL_EXCLUSION_BRIDGE.md"
+    }
+   ],
+   "deps": []
+  },
+  {
+   "id": "A11",
+   "title": "Split curvature: -F''>=.4697... near alpha*",
+   "status": "PROVED+CERTIFIED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/effective-local-radius/SPLIT_CURVATURE.md"
+    }
+   ],
+   "deps": [
+    "A2"
+   ]
+  },
+  {
+   "id": "A12",
+   "title": "Linear cut comparison and cut-free band .1945<h<.249935",
+   "status": "PROVED+CERTIFIED",
+   "pr": 9,
+   "src": [
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/e6-joint/LINEAR.md"
+    }
+   ],
+   "deps": [
+    "A2",
+    "A3"
+   ],
+   "replay": {
+    "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+    "dir": "workstreams/junqi/",
+    "cmd": [
+     "python3",
+     "-B",
+     "e6-joint/verify.py"
+    ]
+   }
+  },
+  {
+   "id": "A13",
+   "title": "J1 joint distance-moment estimate (1), localization (2), annular exclusion sigma<=rho^2/250",
+   "status": "CLAIMED (PR #18, unmerged)",
+   "pr": 18,
+   "src": [
+    {
+     "commit": "88f91a708976ffc228cb1b5212ed98a5cd0124ef",
+     "branch": "sicheng/lxxvi-j1",
+     "path": "workstreams/sicheng/lxxvi-j1/README.md"
+    }
+   ],
+   "deps": [
+    "A11",
+    "A12"
+   ],
+   "replay": {
+    "commit": "88f91a708976ffc228cb1b5212ed98a5cd0124ef",
+    "dir": "workstreams/sicheng/lxxvi-j1/",
+    "cmd": [
+     "python3",
+     "-S",
+     "verify.py"
+    ]
+   }
+  },
+  {
+   "id": "A14",
+   "title": "J4.1 unified low-sigma exclusion: sigma<=D*^2/250 implies V_W<=B*-D*^2/10 for every D*>0",
+   "status": "PROVED (given A6, A13)",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/PROOF_CHAIN.md"
+    }
+   ],
+   "deps": [
+    "A6",
+    "A13"
+   ]
+  },
+  {
+   "id": "A15",
+   "title": "J3.1 exact inversion penalty P(pi_up)-P(pi)>=Inv(pi)",
+   "status": "PROVED+CHECKED",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/BETTI_LOCAL_ENTRY.md"
+    },
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/j3/inversion_penalty_check.py"
+    }
+   ],
+   "deps": [],
+   "replay": {
+    "commit": "WORKTREE",
+    "dir": "workstreams/youyang/adaptive-defect-structure/j3/",
+    "cmd": [
+     "python3",
+     "-B",
+     "inversion_penalty_check.py"
+    ]
+   }
+  },
+  {
+   "id": "A16",
+   "title": "J3.3 Betti quantitative localization (limsup form)",
+   "status": "PROVED (given A13)",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/BETTI_LOCAL_ENTRY.md"
+    }
+   ],
+   "deps": [
+    "A4",
+    "A13",
+    "A15"
+   ]
+  },
+  {
+   "id": "A17",
+   "title": "J3.5 Betti quantitative entry criterion (low-sigma branch)",
+   "status": "PROVED (given A13)",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/BETTI_LOCAL_ENTRY.md"
+    }
+   ],
+   "deps": [
+    "A16",
+    "A7",
+    "A14"
+   ]
+  },
+  {
+   "id": "A18",
+   "title": "Residual ledgers E5 (Youyang) and E5/E6 (Junqi): outer descriptions of the open region",
+   "status": "PROVED (exclusions) / OPEN (residual)",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/E5_RESIDUAL_BOXES.md"
+    },
+    {
+     "commit": "493f3c09b895a5b62d545f48b1582b6080b1e2f4",
+     "branch": "junqi/low-degree-attachment-rigidity",
+     "path": "workstreams/junqi/E5_E6.md"
+    }
+   ],
+   "deps": [
+    "A9",
+    "A12"
+   ],
+   "replay": {
+    "commit": "WORKTREE",
+    "dir": "workstreams/youyang/adaptive-defect-structure/e5/",
+    "cmd": [
+     "python3",
+     "-B",
+     "verify_e5.py"
+    ]
+   }
+  },
+  {
+   "id": "A19",
+   "title": "Theorem M: capped multi-rectangle defect q<=F(a)-D^2/2",
+   "status": "PROVED+CERTIFIED",
+   "pr": 10,
+   "src": [
+    {
+     "commit": "WORKTREE",
+     "branch": "youyang/adaptive-defect-structure",
+     "path": "workstreams/youyang/adaptive-defect-structure/MULTI_RECTANGLE.md"
+    }
+   ],
+   "deps": [
+    "A2"
+   ]
+  },
+  {
+   "id": "A20",
+   "title": "High one-edge-triple exclusion sigma>=.041073 (LXII)",
+   "status": "PROVED+CERTIFIED (inherited)",
+   "pr": 0,
+   "src": [
+    {
+     "commit": "101a20922f894935e87debefd1356fd6d1e2c900",
+     "branch": "main",
+     "path": "lean/FlagPersistenceLean-LXII/README-LXII.md"
+    }
+   ],
+   "deps": [
+    "A10"
+   ]
+  },
+  {
+   "id": "A21",
+   "title": "J1 midscale checkpoint (two-patch and Focus centre exclusions, capped cubic loss)",
+   "status": "PROVED (partial classification)",
+   "pr": 17,
+   "src": [
+    {
+     "commit": "f00e226a9fe01e01b4256a42c233b18c58a2a73a",
+     "branch": "sicheng/lxxvi-j1-midscale",
+     "path": "phases/persistence_phase76/j1/README.md"
+    }
+   ],
+   "deps": [
+    "A12"
+   ]
+  },
+  {
+   "id": "O1",
+   "title": "Far-set upper bound: sup{V_W : D*>=1e-1000000, D*^2/250<sigma<.041073, .19458<h<.249935} <= B*",
+   "status": "OPEN",
+   "pr": 0,
+   "src": [],
+   "deps": []
+  },
+  {
+   "id": "O2",
+   "title": "Strict far-set separation (same region, < B*)",
+   "status": "OPEN",
+   "pr": 0,
+   "src": [],
+   "deps": [
+    "O1"
+   ]
+  },
+  {
+   "id": "T1",
+   "title": "C* = B* (leading coefficient of unrestricted degree-one persistence)",
+   "status": "TARGET",
+   "pr": 0,
+   "src": [],
+   "deps": [
+    "A1",
+    "A3",
+    "A14",
+    "A9",
+    "A12",
+    "A20",
+    "O1"
+   ]
+  },
+  {
+   "id": "T2",
+   "title": "Stability: every near-optimal Betti order has free graph and actual states converging to the optimal biclique",
+   "status": "TARGET",
+   "pr": 0,
+   "src": [],
+   "deps": [
+    "T1",
+    "A8",
+    "A7",
+    "A17",
+    "O2"
+   ]
+  }
+ ]
+}

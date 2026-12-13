@@ -1,0 +1,10 @@
+static certificate margin at H0=9729/50000: 5.344791e-07
+(1) e(H)<=H0 n^2 implies Q*(H) < B* n^4 for n >= 701620; and Q*(H) < max_p T(p,n-p) for n >= 6314560
+(2) Betti transfer error < 1e-03 for n >= 4000499
+(2) Betti transfer error < 1e-05 for n >= 40000049999
+(2) Betti transfer error < 1e-07 for n >= 400000004999999
+(3) effective local rigidity: finite form needs n >= 2*10^1000000 (error 3/n); its quadratic gap c*d^2 with d=1e-1000000 is below every sampling error at any physically meaningful n
+(4) J1 estimate (1): +1/(8n^2) on the designated score, plus the inputs' finite corrections (split curvature via |T-n^4F|<=3n^3)
+(5) finite sampling penalty c(D-8eta)^2/49 with eta=ceil(sqrt n)/n, error O(n^-1/2) + exp(-d^2/(8 eta))/2
+(6) J3.1 inversion penalty: exact for every n and every field (no correction)
+(7) E5/PR9 box rules other than S: identities and Mantel bounds valid for every finite triangle-free graph

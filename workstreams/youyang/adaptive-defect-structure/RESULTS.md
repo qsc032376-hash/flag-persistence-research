@@ -141,6 +141,25 @@ Not completed. Results:
 
 [E5_RESIDUAL_BOXES.md](E5_RESIDUAL_BOXES.md)
 
+## J3: Betti local entry
+
+- **J3.1/J3.2 (proved, exact at every $n$ and every field):**
+  - exact inversion penalty $P(\pi^\uparrow)-P(\pi)\ge\mathrm{Inv}(\pi)\ge l(l-n+1)_+$; the swap identity is checked with equality over $\mathbb F_2$ and $\mathbb F_3$;
+  - $\mathrm{NF}(i)\cdot\mathrm{CF}^+(i)\le M_n-P$.
+- **J3.3 (proved given PR #18):** near-extremal free graphs and actual states lie within $O(\sqrt{\sigma+\varepsilon})$ of the optimal biclique.
+- **J3.4 (proved given PR #18):** if $\varepsilon<\min(d^2/10,5.47\cdot10^{-6})$ and $\sigma\le d^2/170$, then $D_n(H_f)<d$; inside the local radius the bounds are quadratic.
+- **Open:** full entry, which is equivalent to strict separation on the high-$\sigma$ annulus.
+
+[BETTI_LOCAL_ENTRY.md](BETTI_LOCAL_ENTRY.md)
+
+## J4: proof-chain integration
+
+- **J4.1 (proved given PR #9 and PR #18):** $\sigma\le D_*^2/250\Rightarrow V_W\le B_*-D_*^2/10$, splicing local rigidity and macroscopic separation with no gap.
+- **Finite-size ledger:** static exclusion effective from $n\ge701{,}620$; Betti transfer error about $2/\sqrt n$.
+- **Dependency chain:** 25 pinned nodes and 7 replays pass. The only open nodes are O1 (giving $C_*=B_*$) and O2 (giving stability) on $\{D_*>d,\ D_*^2/170<\sigma<.041073,\ .19458<h<.249935\}$.
+
+[PROOF_CHAIN.md](PROOF_CHAIN.md)
+
 ## Reproduction
 
 ```sh

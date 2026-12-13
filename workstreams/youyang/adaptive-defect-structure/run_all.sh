@@ -29,6 +29,8 @@ echo "== LXXIII exceptional decomposition"; python3 -B exceptional_decomposition
 echo "== LXXIV second-order nonbipartite"; python3 -B second_order_nonbipartite.py
 echo "== LXXV clone domination"; python3 -B clone_domination_check.py
 echo "== E5 residual boxes"; (cd e5 && python3 -B verify_e5.py | tail -n 3)
+echo "== J3 inversion penalty"; (cd j3 && python3 -B inversion_penalty_check.py | tail -n 1)
+echo "== J4 interface and chain"; (cd j4 && python3 -B interface_check.py | tail -n 1 && python3 -B check_chain.py | tail -n 1)
 if [ "$1" = "--full" ]; then
   echo "== LXXV same-split test (slow)"; python3 -B same_split_test.py
   echo "== LXXIII-C exact tests (slow)"; python3 -B exceptional_c_tests.py 40 1

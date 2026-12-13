@@ -456,6 +456,59 @@
    "id": "E5-open",
    "status": "OPEN",
    "statement": "36,901 global / 33,160 focused boxes unresolved; chronological bound removing U(h)-B* (up to 1.65e-3) for h >= H0 needed"
+  },
+  {
+   "id": "J3.1",
+   "status": "PROVED",
+   "statement": "P(pi_up)-P(pi) >= Inv(pi) >= l(l-n+1)_+; adjacent swap identity exact",
+   "file": "BETTI_LOCAL_ENTRY.md",
+   "checks": [
+    "j3/inversion_penalty_check.py"
+   ]
+  },
+  {
+   "id": "J3.2",
+   "status": "PROVED",
+   "statement": "NF(i)*CF+(i) <= M_n - P for every step i, every field"
+  },
+  {
+   "id": "J3.3",
+   "status": "PROVED (given PR #18 (1))",
+   "statement": "limsup{P/n^4+u^2+k m^2-C(h)sigma+245sigma^2/4} <= B*; near-extremal D_n(H_f) <= 3sigma+g(T)"
+  },
+  {
+   "id": "J3.4",
+   "status": "PROVED (given PR #18)",
+   "statement": "eps<min(d^2/10,5.47e-6), sigma<=d^2/170 => limsup D_n(H_f)<d; quadratic inside local radius"
+  },
+  {
+   "id": "J3-open",
+   "status": "OPEN",
+   "statement": "entry for all near-optimal orders <=> strict separation on {D*>d, D*^2/170<sigma<.041073, .1945<h<.249935}"
+  },
+  {
+   "id": "J4.1",
+   "status": "PROVED (given PR #9 local theorem, PR #18 row)",
+   "statement": "sigma <= D*^2/250 => V_W <= B* - D*^2/10",
+   "checks": [
+    "j4/interface_check.py"
+   ]
+  },
+  {
+   "id": "J4-finite",
+   "status": "PROVED/LEDGER",
+   "statement": "finite corrections per link; static exclusion from n>=701,620",
+   "checks": [
+    "j4/finite_budget.py"
+   ]
+  },
+  {
+   "id": "J4-chain",
+   "status": "CHECKED",
+   "statement": "25-node pinned dependency chain; open nodes O1 (C*=B*), O2 (stability)",
+   "checks": [
+    "j4/check_chain.py --replay"
+   ]
   }
  ]
 }

@@ -1,0 +1,4 @@
+(i) sigma identities exact on 400 random triangle-free graphs
+(ii) PR #18 row N=250: loss coefficient >= 190753283/1875000000 = 0.101735 >= 1/10; c1 = 0.159817 > 1/10
+(iii) static threshold H0 = 0.19458 (E5) and cut-free band floor 0.1945 (PR #9 E6) are consistent: H0 > .1945
+== J4 interface checks pass

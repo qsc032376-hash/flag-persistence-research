@@ -1,0 +1,15 @@
+25 nodes, 27 pinned sources present, graph acyclic
+T1: C* = B* (leading coefficient of unrestricted degree-one persistence)
+   open ancestors: ['O1']
+   conditional/claimed ancestors: ['A13', 'A14']
+T2: Stability: every near-optimal Betti order has free graph and actual states converging to the optimal biclique
+   open ancestors: ['O1', 'O2']
+   conditional/claimed ancestors: ['A13', 'A14', 'A16', 'A17']
+replay A2   ok  (python3 -B certify_constant.py @ 493f3c0)
+replay A6   ok  (python3 -BS verify_effective_radius.py @ 493f3c0)
+replay A9   ok  (python3 -B score_static.py @ WORKTRE)
+replay A12  ok  (python3 -B e6-joint/verify.py @ 493f3c0)
+replay A13  ok  (python3 -S verify.py @ 88f91a7)
+replay A15  ok  (python3 -B inversion_penalty_check.py @ WORKTRE)
+replay A18  ok  (python3 -B verify_e5.py @ WORKTRE)
+== J4 CHAIN CHECK PASS

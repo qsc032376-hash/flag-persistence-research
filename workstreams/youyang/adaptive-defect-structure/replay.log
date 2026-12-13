@@ -1,4 +1,4 @@
-Sun Dec 13 03:18:22 UTC 2026
+Sun Dec 13 03:35:33 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -128,4 +128,9 @@ fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21
 focused {'?': 33160, 'R': 16435, 'r': 1561, 's': 6609}
 E5 ledgers replayed identically: {'global': {'?': 36901, 'O': 1372, 'R': 11896, 'S': 184849, 'r': 4096, 's': 4818}, 'focused': {'?': 33160, 'R': 16435, 'r': 1561, 's': 6609}}
 == E5 ALL PASS
+== J3 inversion penalty
+== J3 inversion checks pass
+== J4 interface and chain
+== J4 interface checks pass
+== J4 CHAIN CHECK PASS
 == ALL PASS

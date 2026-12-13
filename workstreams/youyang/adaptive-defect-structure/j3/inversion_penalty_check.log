@@ -1,0 +1,11 @@
+n=4 GF(2): 2000 random orders, 380 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 0
+n=4 GF(3): 2000 random orders, 392 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 0
+n=5 GF(2): 3000 random orders, 1618 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 659
+n=5 GF(3): 3000 random orders, 1626 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 673
+n=6 GF(2): 1000 random orders, 910 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 478
+n=6 GF(3): 1000 random orders, 924 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 498
+n=7 GF(2): 300 random orders, 408 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 222
+n=7 GF(3): 300 random orders, 407 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 212
+n=8 GF(2): 60 random orders, 115 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 56
+n=8 GF(3): 60 random orders, 118 adjacent swaps: (a),(b),(c) hold; Inv strictly stronger than l(l-n+1)_+ in 57
+== J3 inversion checks pass
