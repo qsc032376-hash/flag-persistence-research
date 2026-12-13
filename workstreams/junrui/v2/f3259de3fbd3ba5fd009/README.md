@@ -1,5 +1,40 @@
 # Junrui — J1 residual-strip audit
 
+## Latest continuation: snapshot rejection and machine ranges
+
+Status **PARTIAL**, task **J1-20261213-14-R**, node **LXXVI-J1**.
+Actual working HEAD: `b49f0326d89326d8d42ee404da23d99c88223a27`.
+New evidence is in [SNAPSHOT_ROUNDING.md](SNAPSHOT_ROUNDING.md):
+an analytical audit of the rounded covariance rejection, the thinning
+argument that makes bisection safe without predicate monotonicity, and
+conservative integer bounds for the inspected high.cpp. These supplement
+the earlier price proof; no completed strip result was recomputed.
+
+Actual replay (exit 0):
+
+```
+python -BS workstreams/junrui/v2/f3259de3fbd3ba5fd009/snapshot_audit.py
+```
+
+See [snapshot_audit.log](snapshot_audit.log): 2,380 exact root checks,
+including 611 zero-variance cases; all printed signed 64/128-bit bounds
+pass. This is not a C++ sanitizer run or a production uniform-loss replay.
+The arithmetic implications are **PROVED**; regression checks are
+**COMPUTATIONALLY CERTIFIED**; graph exclusions remain **CONDITIONAL**
+on the stated upstream inputs. The general residual annulus stays OPEN.
+
+Re-reviewed at actual commits using git show: Sicheng
+`994566d1b464eaa609271013f488902e7e8933c7` (HIGH.md, high.cpp), Junqi
+`fb073b762606464a43855d2b7b28f51df7330990` (ANNULI.md), Youyang
+`8062abac0d911696285a2959bd60bb2aff13e2d5` (BETTI_LOCAL_ENTRY.md).
+Sicheng receives the implementation audit; Junqi's N=44/5 interface is
+unchanged; Youyang still needs the full-free-graph transfer. The precise
+hypotheses, dependencies and remaining gaps are in the new note.
+No supported C++ compiler was found on PATH. The production high-tail
+loss remains independently unverified; next work should replay it in a
+supported environment and address the residual chronological inequality.
+The controller retains ACK, ledger and publication. No node was closed.
+
 Task: **J1-20261213-14-R**. Active node: **LXXVI-J1**, still OPEN.
 Status: **PARTIAL**. Research scope only; the local controller owns ACK,
 ledger, scheduling, commits, push and PR publication. No ledger was edited.
