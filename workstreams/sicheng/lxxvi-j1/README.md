@@ -59,6 +59,10 @@ Indeed for denominator $N$ the guaranteed loss divided by $\rho^2$ is at least $
 
 For a near competitor $q\ge B_*-\varepsilon$ define $T^2=(\varepsilon+C(h)\sigma-245\sigma^2/4)/k$. Necessarily $T^2\ge0$, $D_*\le3\sigma+g(\min(T,1/2))$ and $|\sqrt{1/4-2h+4h^2+V}-\gamma|\le T$. Here $T$ denotes the nonnegative root. For any supplied local radius $d$, if $\varepsilon<d^2/10$ and $\sigma\le d^2/N$ under the corresponding row, entry $D_*<d$ follows. This statement needs no macroscopic hypothesis.
 
+## 4. Unconditional upper tail and remaining interface
+
+The [paired endpoint certificate](HIGH.md) proves that limiting σ≥.040900 implies limsup q≤.04372723430891784, strictly below the restricted benchmark. This covers every split and chronology, without an assumption on edit distance. Combining this with the three rows above leaves only D_*²/N < σ < .040900 for a benchmark-reaching limit at positive distance, with the strongest applicable denominator N. The new test does not settle that entire interval.
+
 **Remaining interface.** For an annulus $d\le D_*\le R_0$ only the region $\sigma>D_*^2/N$ satisfying (1) and (2) can still approach the benchmark. A uniform gap there and on $D_*>R_0$ would imply local entry for all sufficiently near competitors by taking the minimum of those gaps and $d^2/10$. Neither additional gap is asserted. Betti transfer and the value of the local radius belong to separate tasks. No global equality or Lean verification is claimed.
 
 ## Reproduction
