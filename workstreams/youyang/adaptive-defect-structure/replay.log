@@ -1,4 +1,4 @@
-Sat Dec 12 21:40:41 UTC 2026
+Sun Dec 13 03:18:22 UTC 2026
 == Theorem M certificate (exact rationals / integers)
 # Theorem M certificate: N=300, a in [0.42,0.45], r0=1/10000, K=102
   a in [0.420,0.425]  regret c0 >= 4.015e-05
@@ -7,7 +7,7 @@ Sat Dec 12 21:40:41 UTC 2026
   a in [0.435,0.440]  regret c0 >= 7.985e-05
   a in [0.440,0.445]  regret c0 >= 9.508e-05
   a in [0.445,0.450]  regret c0 >= 1.115e-04
-# regret certified: c0 >= 4.0145e-05  (3s)
+# regret certified: c0 >= 4.0145e-05  (5s)
   a in [0.420,0.421]: cs<=0.4332  Cmax<=0.2166  Dwin>=0.2381  deg.residual<=2.57e-05
   a in [0.430,0.431]: cs<=0.4336  Cmax<=0.2166  Dwin>=0.2396  deg.residual<=2.55e-05
   a in [0.440,0.441]: cs<=0.4341  Cmax<=0.2168  Dwin>=0.2408  deg.residual<=2.54e-05
@@ -124,4 +124,8 @@ fam=1 n=52 p=22 s1=21 s2=3 m=63 seed=1: best found 308403  AFC 308424  diff -21
 # Lemma A: phi >= 0 on the box for a=0.4325840424700965; min nonzero corner 0.101022
 # Lemma A: phi >= 0 on the box for a=0.4325840424700966; min nonzero corner 0.101022
 # all LXXV checks pass
+== E5 residual boxes
+focused {'?': 33160, 'R': 16435, 'r': 1561, 's': 6609}
+E5 ledgers replayed identically: {'global': {'?': 36901, 'O': 1372, 'R': 11896, 'S': 184849, 'r': 4096, 's': 4818}, 'focused': {'?': 33160, 'R': 16435, 'r': 1561, 's': 6609}}
+== E5 ALL PASS
 == ALL PASS

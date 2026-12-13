@@ -130,6 +130,17 @@ Not completed. Results:
 
 [UNCONDITIONAL_LOSS_ATTEMPT.md](UNCONDITIONAL_LOSS_ATTEMPT.md)
 
+## E5: the residual parameter boxes of PR #9
+
+- Of the 243,932 global and 57,765 focused unresolved boxes (`junqi/low-degree-attachment-rigidity`, `JOINT_BUDGETS.md` §4):
+  - **excluded (proved):** 199,763 global and 8,170 focused boxes, via the score certificate $h\le H_0=0.19458\Rightarrow q<B_*$, PR #9's rules on shrunk boxes, the coupled Mantel rules and one-level bisection;
+  - **exact optimal-biclique obstructions:** 1,372 global boxes;
+  - **exactly realizable:** 11,896 global and 16,435 focused boxes;
+  - **unresolved:** 36,901 global and 33,160 focused boxes.
+- The block-refined common-time capacity lemma is proved, but it certifies no whole residual box. The static excess $U(h)-B_*$, up to $1.65\cdot10^{-3}$ for $h\ge H_0$, remains open.
+
+[E5_RESIDUAL_BOXES.md](E5_RESIDUAL_BOXES.md)
+
 ## Reproduction
 
 ```sh

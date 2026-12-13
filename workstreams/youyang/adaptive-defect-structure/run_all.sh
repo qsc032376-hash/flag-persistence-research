@@ -28,6 +28,7 @@ echo "== joint charging: necessity witnesses"; python3 -B payer_witness_check.py
 echo "== LXXIII exceptional decomposition"; python3 -B exceptional_decomposition_check.py
 echo "== LXXIV second-order nonbipartite"; python3 -B second_order_nonbipartite.py
 echo "== LXXV clone domination"; python3 -B clone_domination_check.py
+echo "== E5 residual boxes"; (cd e5 && python3 -B verify_e5.py | tail -n 3)
 if [ "$1" = "--full" ]; then
   echo "== LXXV same-split test (slow)"; python3 -B same_split_test.py
   echo "== LXXIII-C exact tests (slow)"; python3 -B exceptional_c_tests.py 40 1

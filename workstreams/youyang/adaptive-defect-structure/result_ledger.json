@@ -416,6 +416,46 @@
    "status": "EXACT-COMPUTATION",
    "statement": "660 core+partial-root configs n<=9 strictly below BIC(n); same-split biclique beaten (127>118)",
    "file": "same_split_test.log"
+  },
+  {
+   "id": "E5-S",
+   "status": "PROVED",
+   "statement": "h <= 9729/50000 implies q < B* (static envelope, exact); 184,849 global boxes",
+   "file": "E5_RESIDUAL_BOXES.md",
+   "checks": [
+    "e5/verify_e5.py"
+   ]
+  },
+  {
+   "id": "E5-static",
+   "status": "PROVED",
+   "statement": "PR9 rules on shrunk boxes + coupled Mantel rules + one-level bisection exclude 8,914 global and 8,170 focused boxes",
+   "file": "E5_RESIDUAL_BOXES.md",
+   "checks": [
+    "e5/verify_e5.py"
+   ]
+  },
+  {
+   "id": "E5-O",
+   "status": "PROVED",
+   "statement": "1,372 global boxes contain K_{a*,1-a*} for every a* in the certified enclosure: no strict exclusion possible",
+   "file": "e5/optimal_biclique_24.json"
+  },
+  {
+   "id": "E5-R",
+   "status": "PROVED",
+   "statement": "11,896 global / 16,435 focused boxes contain exactly verified blow-up witnesses; no witness in any PR9- or E5-rejected box",
+   "file": "e5/e5_witnesses_global.json.gz"
+  },
+  {
+   "id": "E5-B",
+   "status": "PROVED/NEGATIVE",
+   "statement": "block-refined common-time capacity lemma; certifies no whole residual box"
+  },
+  {
+   "id": "E5-open",
+   "status": "OPEN",
+   "statement": "36,901 global / 33,160 focused boxes unresolved; chronological bound removing U(h)-B* (up to 1.65e-3) for h >= H0 needed"
   }
  ]
 }
