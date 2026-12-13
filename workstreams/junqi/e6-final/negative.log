@@ -1,0 +1,5 @@
+REJECT zero gate
+REJECT unproved score promoted
+REJECT input indices changed
+REJECT invalid defining pointer
+REJECT damaged support leaf

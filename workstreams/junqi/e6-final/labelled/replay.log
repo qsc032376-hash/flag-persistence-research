@@ -1,0 +1,22 @@
+PASS CHRONOLOGY 1 exact pseudo-score 87501755957/2000000000000
+REJECT CHRONOLOGY 1 - decreasing side clock, increments 82369/8000000, -82369/8000000
+REJECT CHRONOLOGY 2 - side 1 changed old labels
+PASS CHRONOLOGY 2 maxima 2267/10000 2067/10000 weighted loss 1/2500 integrated loss 1/37500000
+REJECT no B event, swapped B labels - side 1 changed old labels
+REJECT no B event, replaced B edge - lost actions [(2, 3)]
+REJECT cross labels replaced - lost actions [(0, 3)]
+REJECT reused cross fill - duplicate edge
+REJECT no lift even after forgetting all action labels - lost 3 above incident bound 2
+REJECT internal labels replaced - lost actions [(1, 2)]
+REJECT adjacent windows cannot splice - lost actions [(1, 2)]
+REJECT forged cover - endpoint disagrees with fixed prefix
+REJECT forged live set - endpoint disagrees with fixed prefix
+REJECT forbidden activating pairs - label 0 cannot be activated
+REJECT two odd components - side 0 below the edge-cover minimum
+PASS complete chain Window(lower=22, upper=30, witness_score=27, order=((0, 2), (0, 4), (2, 3), (1, 2), (3, 5), (4, 5), (0, 5), (1, 3), (1, 4), (2, 5)))
+PASS all checkpoint windows including empty windows 10
+REJECT wrong order - order does not realize this batch
+REJECT one event twice - duplicate edge
+PASS activating matching ((0, 2), (1, 3))
+PASS activating matching ((0, 2), (1, 4), (3, 5))
+PASS empty suffix

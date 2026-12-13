@@ -1,0 +1,5 @@
+Focused rows copied only, all OPEN.
+Global closed rows excluded above the exact density floor: [6, 9, 12, 20, 45, 46, 47, 51, 68]
+Graph witnesses: 65 finite and 2 limiting.
+Strictly improved h bounds relative to the input h bin: 47
+All structural comparisons passed.

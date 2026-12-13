@@ -1,0 +1,4 @@
+PASS sigma <= 2 * 10^(-3703), loss coefficient >= 49999999999959/100000000000000
+PASS sigma <= 1 * 10^(-3412), loss coefficient >= 39/10000
+PASS uniform gap 49999999999959 / 10^7422 on [10^-3704, 10^-3412]
+PASS thin rectangle lower bound at the strip's lower endpoint scale

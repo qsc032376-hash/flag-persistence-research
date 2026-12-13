@@ -29,6 +29,8 @@ The [separate LXXIII-E investigation](JOINT_BUDGETS.md) uses the published LX te
 
 The [E5 and E6 update](E5_E6.md) proves a strict lifetime gap throughout the released variance domain, the narrow unconditional focus entry strip and several broader classes. The [new joint ledger](e6-joint/README.md) distinguishes arbitrary-order exclusions from stationarity tests. Both the released focus domain and global separation remain open.
 
+The [E6 follow-up](e6-final/README.md) replays the canonical cover and gives [one rational upper per row](e6-final/ledger.csv). Of 76 global rows, nine fail the structural tests above the density gate, rows 44, 71 and 74 have strict all-order score bounds, and 64 remain open. All three focused rows remain open. The [uniform asymptotic upper](e6-final/envelope/README.md) is $0.045349832739459363$. The [labelled regressions](e6-final/labelled/README.md) reject both spurious histories. The independent arithmetic and potential replay does not certify global separation or Lean formalization.
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.
