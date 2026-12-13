@@ -1,0 +1,4 @@
+N=15 scale=200 closed boxes=5000 tested=3025
+  weakest box indices s,p=12,99  lower coefficient (floor / 10^9)=101246901
+N=9 scale=200 closed boxes=5000 tested=3137
+  weakest box indices s,p=13,99  lower coefficient (floor / 10^9)=6144840

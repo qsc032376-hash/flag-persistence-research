@@ -31,6 +31,19 @@ The [E5 and E6 update](E5_E6.md) proves a strict lifetime gap throughout the rel
 
 The [E6 follow-up](e6-final/README.md) replays the canonical cover and gives [one rational upper per row](e6-final/ledger.csv). Of 76 global rows, nine fail the structural tests above the density gate, rows 44, 71 and 74 have strict all-order score bounds, and 64 remain open. All three focused rows remain open. The [uniform asymptotic upper](e6-final/envelope/README.md) is $0.045349832739459363$. The [labelled regressions](e6-final/labelled/README.md) reject both spurious histories. The independent arithmetic and potential replay does not certify global separation or Lean formalization.
 
+## J1 prescribed edit and annuli
+
+[PR 18 §§2–3 follow-up](j1-localization/README.md) gives the exact minimum
+and maximum possible target edit at fixed $(h,\sigma)$ throughout
+$h\ge.24$, and also for $h\ge.1945$ when $\sigma\le.00215$.
+For **all** densities and every chronological suffix, with $s=D_*$,
+the limiting score satisfies $q\le B_*-.101s^2$ if $\sigma\le s^2/15$
+and $q\le B_*-.006s^2$ if $\sigma\le s^2/9$. The [finite version](j1-localization/ANNULI.md)
+adds $1/(8n^2)$ at the fractional target. The free-graph bridge transfers
+the limiting bounds to Betti persistence. Positive-distance competitors
+with $\sigma>s^2/9$ remain outside this test. [Exact arithmetic and finite regressions](j1-localization/README.md#reproduction-and-proof-status)
+are separate from the analytical proofs. No Lean verification is claimed.
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.
