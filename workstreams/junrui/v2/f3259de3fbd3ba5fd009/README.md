@@ -1,6 +1,31 @@
 # Junrui — J1 residual-strip audit
 
-## Latest continuation: snapshot rejection and machine ranges
+## Latest continuation: finite graph snapshot premises
+
+Status **PARTIAL**; task **J1-20261213-14-R**; node **LXXVI-J1**.
+Actual working HEAD: `1b88686ad859594f29a0fd327ac13d7a225141a5`.
+[FINITE_SNAPSHOT.md](FINITE_SNAPSHOT.md) independently proves the finite
+variance identity, diagonal-inclusive omission covers, covariance bounds,
+and paired endpoint inequality for arbitrary supergraphs and uniform
+live-edge thinning. This discharges graph snapshot premises assumed by
+the earlier rounding audit, with no change to the annular cutoff.
+
+Actual replay: `python -BS workstreams/junrui/v2/f3259de3fbd3ba5fd009/finite_snapshot.py`,
+exit 0; see [finite_snapshot.log](finite_snapshot.log). All 43,833 nested
+snapshots of 438 triangle-free labeled originals through five vertices
+passed, including 1,543 zero-variance snapshots and 131,499 thinning checks.
+The note distinguishes its finite-degree paired regression from the
+continuum proof and records the corrected development error.
+
+Sicheng receives the finite snapshot proof; Junqi's N=44/5 annular
+interface is unchanged; Youyang still needs the full-free-graph transfer.
+All three pinned revisions were inspected via git show; exact paths and
+SHAs are in the note. Static comparison and production high-tail loss
+remain dependencies. Full residual annular separation remains OPEN.
+No ledger, scheduling or publication action was taken. Historical
+continuations below are preserved.
+
+## Previous continuation: snapshot rejection and machine ranges
 
 Status **PARTIAL**, task **J1-20261213-14-R**, node **LXXVI-J1**.
 Actual working HEAD: `b49f0326d89326d8d42ee404da23d99c88223a27`.
