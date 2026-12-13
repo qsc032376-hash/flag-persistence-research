@@ -1,0 +1,15 @@
+Focus: root mass fraction c [0.469994366180,0.469994366181]
+P 10 feasible extreme assignments, D* [0.036774375401,0.036774375402] runner-up [0.050431410041,0.050431410042]
+Q 10 feasible extreme assignments, D* [0.035602135304,0.035602135305] runner-up [0.043836171728,0.043836171729]
+D* gap [0.001172240096,0.001172240097]
+Uniform constants PASS
+k 275 loss lower coefficient 454877/4537500
+k 185 loss lower coefficient 5485563/54760000
+n 1 graphs 1 degree laws 1 D* collisions (# laws) 0
+n 2 graphs 2 degree laws 2 D* collisions (# laws) 0
+n 3 graphs 7 degree laws 3 D* collisions (# laws) 0
+n 4 graphs 41 degree laws 7 D* collisions (# laws) 0
+n 5 graphs 388 degree laws 14 D* collisions (# laws) 0
+n 6 graphs 5789 degree laws 32 D* collisions (# laws) 4
+example (1, 1, 1, 2, 2, 3) [((7, -6), [(0, 1), (1, 2), (2, 3), (3, 4), (3, 5)]), ((2, 6), [(0, 1), (1, 2), (2, 3), (2, 5), (3, 4)])]
+6228 labeled triangle-free graphs, sigma <= D_free <= 3*sigma PASS

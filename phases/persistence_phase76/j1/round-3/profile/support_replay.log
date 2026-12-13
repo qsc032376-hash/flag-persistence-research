@@ -1,0 +1,8 @@
+21 integer grids reproduced
+a>= 450000 cap<= 120000 : upper in 1e-12 units 43721332590
+a>= 454100 cap<= 163000 : upper in 1e-12 units 43721332590
+a>= 460000 cap<= 177000 : upper in 1e-12 units 43706184030
+a>= 470000 cap<= 190000 : upper in 1e-12 units 43687519949
+a>= 480000 cap<= 200000 : upper in 1e-12 units 43687519949
+Narrow support upper in 1e-12 units 43486921761
+Both exact Focus collisions: q upper in 1e-12 units 43467675320
