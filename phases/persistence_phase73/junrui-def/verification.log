@@ -1,0 +1,18 @@
+ghost moments Q*n^3, sigma*n^3, V*n^5 (40, 70, 440)
+holes, exceptional originals 10 4
+star layer maxima including zero [10, 10, 10, 10, 10, 9, 8, 6, 4, 2, 0]
+star batch mean, exact, layer upper, mask upper 190/3 69 69 90
+six vertices K mean-lower exact joint-upper mask-upper endpoint-lower focused-lo focused-hi
+1 41 41 41 41 41 41 41
+2 41 41 41 43 40 41 41
+3 41 41 41 46 37 41 41
+4 40 41 41 46 36 41 41
+8 1263/35 41 42 56 28 41 42
+rounded scale, lower, upper in counts 100 28 1348/25
+rounded scale, lower, upper in counts 10000 25519/625 25681/625
+rounded scale, lower, upper in counts 1000000 256243/6250 640648/15625
+mask profiles k<=7 69
+paired rectangle schedules 1029
+n, prefixes, states, DP tests, improved upper, tightened width 3 7 26 21 0 0
+n, prefixes, states, DP tests, improved upper, tightened width 4 41 636 145 8 60
+n, prefixes, states, DP tests, improved upper, tightened width 5 388 43168 1552 736 934
