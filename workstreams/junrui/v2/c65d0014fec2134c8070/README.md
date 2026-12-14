@@ -1,3 +1,51 @@
+## Latest continuation: degree histogram certificate, interrupted work resumed
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `ae80a4d4a208d4c4fe6cf04cfb7fa4ada0dc6e5a`.
+Resumed the existing untracked DEGREE_HISTOGRAM.md and degree_histogram.py,
+reviewed their proof and completed verification. Prior proofs and logs in
+both folders were read. Successful production.log, verify_interface.py
+and interface.log were read and preserved; production was not repeated.
+
+[Theorem K](DEGREE_HISTOGRAM.md) is **PROVED** analytically: for any simple
+nonempty original graph, the nonedge endpoint hinge integral P(r) is at
+most both the degree-product bound Q(r)-D(r)/n-(2hr-V)_+ and the
+nonedge-incidence Jensen bound. It includes diagonal corrections and
+zero variance. Rational outward degree bins yield a certificate without
+requiring a nonedge-pair histogram. K3 substitutes these bounds into
+Theorem J's covariance support and the existing paired-cap score bound.
+This supplies a sufficient score-gap test, not a complete annular cover.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/degree_histogram.py
+
+[degree_histogram.log](degree_histogram.log) records 1,094 nonempty simple
+graphs through five vertices, 11,922 threshold and histogram checks, and
+1,544 constant-edge-sum equality checks, all with Fraction arithmetic.
+These finite regressions are **COMPUTATIONALLY CERTIFIED**. The initial
+run failed on the draft's illustrative K(2,3) value I=24/625; the correct
+value is 12/625, equal to P and U. The correction and a separate exact
+strictness witness (one edge plus an isolated vertex) are documented.
+No graph-conjecture counterexample or Lean verification is claimed.
+
+Reviewed via git show at actual commits: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, Youyang BETTI_LOCAL_ENTRY.md
+at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives K2/K3 for degree-cell integration with paired live caps;
+complete omission-bin and trajectory coverage remain required. Junqi's
+pinned s^2/9 strip and the separate previous-folder 5s^2/44 extension
+are unchanged. Youyang's Betti application requires full-free-graph
+transfer. K itself uses pair counting and convexity; K3 additionally
+requires the established F/G/J score interfaces and valid live caps.
+
+Uniform separation on 5s^2/44<sigma<40899/1000000 under the assigned
+h,V restrictions remains **OPEN**. Next: certify degree-bin masses and
+optimize K3 with paired caps over complete residual cells. No new cutoff
+or node closure. The controller owns ACK, ledger, scheduling, commits,
+push and PR work; this execution makes no publication claim.
+
 ## Latest continuation: exact endpoint-distribution support
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
