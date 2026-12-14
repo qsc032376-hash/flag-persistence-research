@@ -1,5 +1,54 @@
 # J1 continuation: production replay and closed-boundary interface
 
+## Latest continuation: shared chronological variance budget
+
+Status **PARTIAL**, node **LXXVI-J1**, task **J1-20261213-18-R**.
+Actual working HEAD: `ec7e441bf1679c7b1b0e16d1089b2ec3d9a41a7c`.
+Resumed the existing untracked `CHRONOLOGICAL_BUDGET.md` and
+`chronological_budget.py` left by the interrupted execution, audited their
+proof and code, and completed their verification. Prior work is preserved.
+
+[Theorem C and its full-suffix specialization D](CHRONOLOGICAL_BUDGET.md)
+are **PROVED** by weighted Cauchy--Schwarz on a partition of unity.
+For original degree f, nested omission profiles m_i, increment means
+delta_i, and centered costs a_i=E[(f-2h)(m_(i-1)-m_i)], they give
+
+    V^2/(2h) + sum a_i^2/delta_i
+      + (V+sum a_i)^2/(1-2h-sum delta_i) <= V.
+
+Zero masses use the zero-numerator convention specified in the proof.
+The theorem includes repeated snapshots, empty originals, diagonal terms,
+and fixed-partition limits. It needs no static comparison or curvature
+input. A rational **COUNTEREXAMPLE** shows that the separate one-increment
+versions do not imply this joint inequality; it is only a counterexample
+to a scalar relaxation implication, not a graph or conjecture counterexample.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/chronological_budget.py
+
+[chronological_budget.log](chronological_budget.log) records 15,281 nested
+snapshot triples of all 50 triangle-free originals on 2 through 4 vertices,
+665 full-suffix checks and 7,856 zero intervals, using exact rational
+arithmetic. These regressions do not certify annular coverage. The successful
+production.log and interface.log and the interface checker were read;
+the completed production run was not repeated or overwritten.
+
+Re-reviewed using `git show`: Sicheng's HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi's ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, and Youyang's
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng can retain common C_i=E(f m_i) variables across snapshot cells
+and impose this necessary inequality alongside paired endpoint prices.
+Junqi's rank/curvature strip is unchanged. Youyang's Betti application
+still requires the full-free-graph transfer, not verified here.
+
+The residual `5s^2/44<sigma<40899/1000000` remains **OPEN** under the
+assigned density and variance restrictions. No new positive score gap
+is asserted. Next: certify an integrated loss using shared C_i constraints
+and complete trajectory coverage; excluding a single tuple is insufficient.
+The local controller retains ledger, scheduling, Git and PR work.
+
 ## Latest continuation: static and integration interface
 
 Resumed at actual HEAD `92ed8c57face6bc9ae88ae01a711e2ad5d52b744`.

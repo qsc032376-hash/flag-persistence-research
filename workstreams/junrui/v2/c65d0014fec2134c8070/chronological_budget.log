@@ -1,0 +1,7 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/chronological_budget.py
+Working HEAD: ec7e441bf1679c7b1b0e16d1089b2ec3d9a41a7c
+Exit code: 0
+{"full_suffixes": 665, "nested_triples": 15281, "prefixes": 50, "zero_intervals": 7856}
+PASS exact nested-snapshot budgets and full-suffix diagonal identities
+Scalar obstruction: single = 1241/2000000 joint = 309/200000 V = 1/1000
+No residual-annulus coverage or new score gap certified
