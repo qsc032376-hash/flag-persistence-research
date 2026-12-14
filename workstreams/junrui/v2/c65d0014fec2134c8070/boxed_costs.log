@@ -1,0 +1,6 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/boxed_costs.py
+Exit code: 0
+{"dual_checks": 21438, "orders": 1191, "partitions": 2382, "zero_intervals": 1194}
+PASS bounded costs, diagonal energy correction, rational duals and mixed score bounds
+PASS scalar energy-only obstruction: 1/5000 versus boxed optimum 1/25000
+No graph counterexample or complete residual-annulus certificate

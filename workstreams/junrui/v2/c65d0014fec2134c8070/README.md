@@ -1,5 +1,50 @@
 # J1 continuation: production replay and closed-boundary interface
 
+## Latest continuation: bounded chronological insertion costs
+
+Status **PARTIAL**, active node **LXXVI-J1**, task **J1-20261213-18-R**.
+Actual working HEAD: `f9956bacb04663c9324e17279a5f3fe66631871f`.
+Resumed the existing proofs and logs in both continuation folders.
+Successful production.log, interface.log and verify_interface.py were read
+and preserved without repeating the completed production replay.
+
+[BOXED_COSTS.md](BOXED_COSTS.md) proves Theorem H: centered insertion
+costs satisfy `-2h delta_j <= a_j <= (1-1/n-2h) delta_j`, and their
+shared energy is at most `(1-1/n)V-V^2/(2h)`. It gives a rational
+quadratic dual using these bounds, directly substitutable into the
+existing mixed-cap and monotone-weight score certificates. These are
+**PROVED** analytic inequalities; the residual annulus remains **OPEN**.
+
+A **COUNTEREXAMPLE** to a scalar relaxation implication shows that the
+energy constraint alone permits a conditional cost -2 where the degree
+bound requires at least -2/5. For the stated scalar data the boxed support
+optimum is exactly 1/25000, whereas an energy-feasible vector gives
+1/5000. This is not a graph realization or a conjecture counterexample.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/boxed_costs.py
+
+[boxed_costs.log](boxed_costs.log) records 1,191 orders, 2,382 partitions,
+1,194 zero intervals and 21,438 exact dual and mixed-score checks.
+These regressions are **COMPUTATIONALLY CERTIFIED**, not annular coverage.
+
+Reviewed via git show: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, Youyang BETTI_LOCAL_ENTRY.md
+at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives the bounded common-cost score interface, with full
+omission-bin coverage still required. Junqi's rank/curvature strip is
+unchanged. Youyang's application still requires full-free-graph transfer.
+The new proof itself needs only the finite partition and score-mixture
+lemmas, not the static comparison or curvature theorem.
+
+Remaining gap: complete parameter/trajectory coverage with a uniform
+positive margin on `5s^2/44<sigma<40899/1000000`, under assigned h,V
+restrictions. Next: incorporate bounded-cost duals in the paired-cap
+optimization and certify entire cells. No new cutoff, Lean claim or node
+closure. Controller retains ACK, ledger, Git publication and PR work.
+
 ## Latest continuation: monotone score weights
 
 Status **PARTIAL**, active node **LXXVI-J1**, task **J1-20261213-18-R**.
