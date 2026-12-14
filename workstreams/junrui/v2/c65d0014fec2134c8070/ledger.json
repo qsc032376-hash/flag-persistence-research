@@ -6,35 +6,34 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-14T04:41:22-05:00",
+  "latest_heartbeat": "2026-12-14T05:10:35-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Extended LXXVI-J1 task J1-20261213-18-R at HEAD 01b123251c9142f52ddeb3837eb51d493f42ec24.",
-    "Proved a sharp endpoint-pair energy bound improving the previous chronological budget by V/2.",
-    "Saved PAIR_ENERGY.md, pair_energy.py, pair_energy.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070. Preserved production logs and ledger.json. Publication remains controller-owned."
+    "Continued LXXVI-J1 task J1-20261213-18-R at HEAD 005c2342c94454b02023f76037fdb560d0bb1fd5.",
+    "Proved exact covariance support from nonedge endpoint distributions, with a rational histogram interface to the paired-cap score bound.",
+    "Saved ENDPOINT_DISTRIBUTION.md, endpoint_distribution.py, endpoint_distribution.log and updated README.md in workstreams/junrui/v2/c65d0014fec2134c8070. Preserved prior work, production logs and ledger.json. Publication remains controller-owned."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
     "Uniform separation on 5s^2/44 < sigma < 40899/1000000 remains OPEN under the assigned density and variance restrictions.",
-    "No complete parameter and trajectory covering certificate with a positive score margin was obtained."
+    "No complete endpoint-distribution and trajectory cover with a positive score margin was obtained."
   ],
   "verification_results": [
-    "pair_energy.py exited 0: 70 graphs, 1,389 orders, 2,778 partitions, 1,398 zero increments and 24,030 rational score-dual checks passed.",
-    "Verified 189 complete bipartite equality examples through n=20.",
-    "Recorded and corrected an initial arithmetic error in the illustrative dual value.",
-    "Reviewed changes; tracked and new-file whitespace checks passed."
+    "Exact replay exited 0: 70 graphs, 1389 orders, 4788 prefix checks and 1389 support checks passed.",
+    "Verified threshold certificates, outward histogram bounds, simultaneous attainment and the scalar counterexample.",
+    "Reviewed README diff; tracked and new-file whitespace checks passed.",
+    "Read successful pinned production and interface evidence without repeating production."
   ],
   "result_commit_sha": "1e5bb878833b65ecbb252744d89e027bda194d66",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Use the improved energy budget in the paired-cap chronological optimization.",
-    "Retain the additional original-edge variance term where structural information controls it.",
-    "Certify complete residual cells with a uniform positive margin."
+    "Bound nonedge endpoint distributions uniformly within residual structural cells.",
+    "Combine rational lower-tail certificates with paired live caps and certify complete cells."
   ],
   "unresolved_dependencies": [
-    "Integrated score exclusion still requires complete paired-cap omission-bin and trajectory coverage.",
-    "Existing exclusions retain their benchmark, static comparison, rank and curvature dependencies.",
+    "The new score interface requires certified endpoint-distribution bounds and valid live caps throughout each covered cell.",
+    "Existing exclusions retain their analytical dependencies.",
     "Betti applications require full-free-graph transfer."
   ],
   "reopen_revision": null,
@@ -51,8 +50,8 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "01b123251c9142f52ddeb3837eb51d493f42ec24",
-  "execution_started_at": "2026-12-14T04:37:01-05:00",
+  "working_head": "005c2342c94454b02023f76037fdb560d0bb1fd5",
+  "execution_started_at": "2026-12-14T05:07:01-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "994566d1b464eaa609271013f488902e7e8933c7",
@@ -60,19 +59,20 @@
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For a simple graph H with h=|H|/n^2>0, X=deg_H/n-2h, V=E[X^2], and a full nested completion with M=1-1/n-2h>0, let E_j be its inserted edge blocks, delta_j=2|E_j|/n^2 and a_j=sum_{uv in E_j}(X(u)+X(v))/n^2. Then sum a_j^2/delta_j <= (1/2-1/n)V-V^2/(2h)-Q_H, where Q_H=sum_{uv in H}(X(u)+X(v)-V/h)^2/(2n^2). Zero-mass terms vanish. Unequal complete bipartite graphs attain equality.",
-    "Replacing Theorem H's energy budget by R_pair=(1/2-1/n)V-V^2/(2h) preserves its rational score certificate and improves the same dual by lambda V/2."
+    "For a simple graph H with h>0 and nonempty complement, let nu assign mass 2/n^2 to x_uv=(deg_H(u)/n+deg_H(v)/n-4h)/2 on each unordered nonedge. Write L(t) for its lower partial integral. Every completion satisfies sum_{l<=j} a_l >= L(sum_{l<=j} delta_l).",
+    "For b_1>=...>=b_k, the exact support over completions with prescribed integer block sizes is -sum b_j a_j <= b_k V-sum_{j<k}(b_j-b_{j+1})L(S_j), attained by sorting nonedges by x_uv.",
+    "Substituting this support into the established covariance/live-cap mixture gives a valid designated-score upper bound; rational threshold and histogram certificates suffice."
   ],
   "counterexamples": [
-    "Scalar relaxation only: h=1/5, V=1/1000, delta=(3/10,3/10), a=(-11/1000,1/100) satisfies the old box and energy constraints but has energy 221/300000 > R_pair=199/400000. Its support value 11/1000 exceeds the new dual upper 369/40000 by 71/40000. No graph realization is claimed."
+    "For K(2,3), scalar block means (-27/200,-13/200,1/200,3/40), each with mass 2/25, satisfy the total, box and pair-energy constraints but yield support 53/1250, exceeding the exact realizable support 24/625 by 1/250. This refutes sufficiency of that relaxation, not the graph conjecture; the example lies outside the residual annulus."
   ],
   "team_interfaces": {
-    "Sicheng": "Receives the stronger shared chronological energy budget for integration with paired endpoint caps; complete omission-bin coverage remains required.",
-    "Junqi": "Pinned ANNULI.md states the s^2/9 strip. The previous-folder 5s^2/44 certificate is Junrui's separate extension; neither cutoff changes here.",
-    "Youyang": "Any resulting designated-lifetime gap requires full-free-graph transfer for Betti persistence."
+    "Sicheng": "Receives exact covariance support and rational histogram certificates for integration with paired caps; complete omission-bin and structural coverage remain necessary.",
+    "Junqi": "Pinned s^2/9 strip and Junrui's separate 5s^2/44 extension remain unchanged.",
+    "Youyang": "Any eventual designated-lifetime gap still requires full-free-graph transfer for Betti persistence."
   },
-  "proof_status": "Theorem I and dual substitution PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN. No node closure.",
-  "pending": null,
+  "proof_status": "Theorem J and score substitution PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN. No node closure or global equality claim.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/1e5bb878833b65ecbb252744d89e027bda194d66",
-  "verified_report_sha": "01b123251c9142f52ddeb3837eb51d493f42ec24"
+  "verified_report_sha": "005c2342c94454b02023f76037fdb560d0bb1fd5"
 }

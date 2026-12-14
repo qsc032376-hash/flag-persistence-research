@@ -1,3 +1,49 @@
+## Latest continuation: exact endpoint-distribution support
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Observed working HEAD: `005c2342c94454b02023f76037fdb560d0bb1fd5`.
+
+[ENDPOINT_DISTRIBUTION.md](ENDPOINT_DISTRIBUTION.md) proves Theorem J:
+for a fixed original graph, sorting nonedges by their original endpoint
+degree sum simultaneously minimizes every prefix insertion cost. This
+gives the exact support of the covariance term for all nonnegative score
+weights, plus a rational histogram/threshold certificate usable in the
+paired-cap score bound. It retains information lost by Theorem I's energy
+compression. These are **PROVED** analytical statements.
+
+A **COUNTEREXAMPLE** to sufficiency of the pair-energy relaxation uses
+the endpoint distribution of K(2,3). A scalar candidate satisfies its
+box, total-cost and pair-energy constraints but has support 53/1250,
+exceeding the exact realizable support 24/625 by 1/250. The candidate
+is not a completion or a conjecture counterexample; K(2,3) is outside
+the residual annulus. The note states all hypotheses and limitations.
+
+Actual replay, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/endpoint_distribution.py
+
+[endpoint_distribution.log](endpoint_distribution.log): 70 graphs,
+1,389 orders, 4,788 prefix checks and 1,389 support checks passed,
+including exact threshold certificates, outward bins and attainment.
+These finite checks are **COMPUTATIONALLY CERTIFIED**, not annular coverage.
+Prior proofs/logs were read; successful production/interface logs preserved.
+
+Reviewed via git show: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, Youyang BETTI_LOCAL_ENTRY.md
+at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives the exact covariance support and histogram interface;
+paired-cap omission-bin coverage remains required. Junqi's pinned s^2/9
+strip and our separate 5s^2/44 extension are unchanged. Youyang still
+requires full-free-graph transfer for Betti use. Theorem J itself uses
+only finite rearrangement; its score corollary uses F/G and valid caps.
+
+Remaining gaps: uniform endpoint histogram bounds and complete parameter/
+trajectory coverage with a positive score margin on the residual annulus.
+Next: derive histogram bounds in residual structural cells and apply J4.
+No new annular cutoff, global equality, Lean claim or node closure.
+Controller retains ACK, ledger, scheduling, Git publication and PR work.
+
 # J1 continuation: production replay and closed-boundary interface
 
 ## Latest continuation: paired insertion energy
