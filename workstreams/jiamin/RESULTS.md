@@ -96,7 +96,7 @@ To make the finite state space small, states are merged by graph isomorphism. Is
 
 ## Reproduction
 
-Run from the repository root with a C++17 compiler and Python 3.10+.
+Run from the repository root with a C++17 compiler and Python 3.10+ (with assertions enabled; do not pass `-O` to Python).
 
 ```sh
 g++ -O3 -std=c++17 workstreams/jiamin/replay.cpp -o /tmp/replay
