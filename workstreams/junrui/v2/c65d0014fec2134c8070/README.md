@@ -1,5 +1,51 @@
 # J1 continuation: production replay and closed-boundary interface
 
+## Latest continuation: rational weighted score interface
+
+Status **PARTIAL**, node **LXXVI-J1**, task **J1-20261213-18-R**.
+Actual working HEAD: `e607f9448342f1205941739e3443c3afb9ddcfce`.
+Read the previous folder's proofs and replay evidence and this folder's
+chronological budget, successful production.log, verify_interface.py and
+interface.log. Preserved those files; did not repeat completed production.
+
+[WEIGHTED_SCORE.md](WEIGHTED_SCORE.md) proves a support bound for the
+shared chronological covariance variables and an explicit finite score
+certificate combining it with arbitrary valid snapshot caps, including
+paired endpoint caps. Theorem E gives `sum beta_i C_i <= A+sqrt(E B)`;
+Theorem F gives `q <= h^2/2+h/(2n^2)+D+A+(t E+B/t)/2` for any `t>0`.
+The note defines every term, handles zero increments and variance, and
+states how a fully covered cell with a strict rational margin yields a
+score gap. These are **PROVED** analytical consequences of the finite
+snapshot and chronological partition lemmas. No new gap is asserted.
+
+Actual command (exit 0):
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/weighted_score.py
+
+[weighted_score.log](weighted_score.log) records exact Fraction checks
+of 1,191 suffix orders from 46 nonempty triangle-free originals with
+nonempty suffix on 2..4 vertices, 3,573 mixtures, and 78 zero-variance
+orders. Regressions are **COMPUTATIONALLY CERTIFIED**, not annular coverage.
+An exact **FAILED APPROACH** test shows that omitting the paired/static
+caps gives a bound already above .055 at h=1/5, V=1/1000, sigma=39/1000,
+before its nonnegative square-root term. This is a relaxation limitation,
+not a realizable graph counterexample.
+
+Re-read via git show at actual commits: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, and Youyang
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives the rational mixed-cap score certificate; Junqi's existing
+rank/curvature strip is unchanged; Youyang's Betti application still
+requires the full-free-graph transfer, not independently verified here.
+
+The residual `5s^2/44<sigma<40899/1000000` with assigned h,V restrictions
+remains **OPEN**. Next: optimize rational cap mixtures and certify complete
+parameter/trajectory coverage. Upstream rank/curvature, static comparison,
+benchmark and transfer dependencies retain their previously stated scope.
+No ledger, ACK, scheduling, Git publication or PR action was performed.
+No node closure or global conjecture claim.
+
 ## Latest continuation: shared chronological variance budget
 
 Status **PARTIAL**, node **LXXVI-J1**, task **J1-20261213-18-R**.

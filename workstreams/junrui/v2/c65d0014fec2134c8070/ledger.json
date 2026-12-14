@@ -6,35 +6,35 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-14T02:39:05-05:00",
+  "latest_heartbeat": "2026-12-14T03:11:23-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Resumed LXXVI-J1 task J1-20261213-18-R at HEAD ec7e441bf1679c7b1b0e16d1089b2ec3d9a41a7c.",
-    "Completed the interrupted chronological variance-budget audit and saved actual verification evidence. Updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070.",
+    "Continued LXXVI-J1 task J1-20261213-18-R at HEAD e607f9448342f1205941739e3443c3afb9ddcfce.",
+    "Proved a weighted chronological covariance bound and a rational score certificate combining it with paired snapshot caps.",
+    "Saved WEIGHTED_SCORE.md, weighted_score.py, weighted_score.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070.",
     "Preserved successful production logs. Ledger and publication state were untouched."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
     "Uniform separation on 5s^2/44 < sigma < 40899/1000000 remains OPEN.",
-    "The shared chronological constraint has not yielded a new integrated score gap."
+    "The new score interface has not produced a certified positive gap covering the residual annulus."
   ],
   "verification_results": [
-    "chronological_budget.py exited 0: 15,281 nested snapshot triples, 50 triangle-free originals, 665 full-suffix checks and 7,856 zero intervals passed exact rational checks.",
-    "Actual output saved in chronological_budget.log.",
-    "Reviewed the README diff and new files; whitespace checks reported no errors."
+    "weighted_score.py exited 0: exact rational checks passed for 1,191 suffix orders, 46 triangle-free originals, 3,573 cap mixtures and 78 zero-variance orders.",
+    "Reviewed the README diff and new files; whitespace checks found no errors.",
+    "Read existing production evidence without repeating the completed replay."
   ],
   "result_commit_sha": "14c08d3bd57fa848ea7f3b6a2303d1183a846c31",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Retain common C_i=E(f m_i) variables across snapshot cells and combine the chronological budget with paired endpoint inequalities.",
-    "Produce rational certificates bounding integrated loss across all candidate trajectories in the residual annulus.",
-    "Controller should publish the completed research files."
+    "Optimize rational mixtures of paired snapshot caps and the chronological bound.",
+    "Certify complete parameter and trajectory coverage with a uniform positive margin.",
+    "Controller should publish the new research files."
   ],
   "unresolved_dependencies": [
-    "Existing low-sigma exclusion retains upstream rank and curvature inputs.",
-    "Existing high-tail exclusion retains the published static comparison and benchmark bracket.",
-    "Full-free-graph Betti transfer remains independently unaudited here."
+    "Existing exclusions retain their upstream rank, curvature, static comparison and benchmark dependencies.",
+    "Betti applications require the full-free-graph transfer, not independently verified here."
   ],
   "reopen_revision": null,
   "acceptance_criteria": "triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.\nStatus: DISPATCHED, continuation of J1-20261213-14-R; do not interrupt or duplicate an active execution. Active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6. Observed working HEAD before dispatch: bf6f36038f75bba76c2e66fc4339c8fbd7b4be56. Common domain and acceptance criteria remain those of the 14-window dispatch above.\n\nTask: Continue the existing PARTIAL audit without restarting. Prioritize production high-tail integral replay, exact rational boundary certificates for the residual annulus, and explicit interfaces from the endpoint-price and paired-cell bounds to a positive score gap. Preserve all existing results.\n\nDeliver proof or counterexample, exact hypotheses and constants, reproducible scripts and actual logs, remaining gaps and task acknowledgement. Commit normally on the authorized branch and update the existing PR. No force push or main merge; J1 remains OPEN until integrated independent review. If the previous task is running, record this continuation in its ledger and preserve work.",
@@ -50,8 +50,8 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "ec7e441bf1679c7b1b0e16d1089b2ec3d9a41a7c",
-  "execution_started_at": "2026-12-14T02:37:01-05:00",
+  "working_head": "e607f9448342f1205941739e3443c3afb9ddcfce",
+  "execution_started_at": "2026-12-14T03:07:01-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "994566d1b464eaa609271013f488902e7e8933c7",
@@ -59,19 +59,19 @@
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For a simple triangle-free H and nested completion snapshots J_i, set f=deg_H/n, h=|H|/n^2, V=Var(f), m_i=1-deg_J_i/n, delta_i=E(m_(i-1)-m_i), and a_i=E[(f-2h)(m_(i-1)-m_i)]. Then V^2/(2h)+sum_i a_i^2/delta_i+(V+sum_i a_i)^2/(1-2h-sum_i delta_i)<=V. Zero denominators require zero numerators.",
-    "For J_0=H and J_k=K_n, sum_i a_i=-V and sum_i a_i^2/delta_i<=V-V^2/(2h), including finite diagonal corrections."
+    "For a full completion of a nonempty triangle-free original with positive suffix mass, Theorem E proves sum_i beta_i C_i <= A+sqrt(E B) <= A+(t E+B/t)/2 for all nonnegative weights and t>0. Definitions and boundary conventions are in WEIGHTED_SCORE.md.",
+    "With valid snapshot caps and omission lower bounds, Theorem F proves q <= h^2/2+h/(2n^2)+D+A+(t E+B/t)/2, including the finite post-insertion prefix correction."
   ],
   "counterexamples": [
-    "Separate increment tests do not imply the joint budget: h=1/5, V=1/1000, delta_1=delta_2=1/10 and a_1=a_2=7/1000 give individual cost 1241/2000000<V but joint cost 309/200000>V. This is a scalar relaxation obstruction, not a realizable graph counterexample."
+    "No graph counterexample obtained. FAILED APPROACH: at h=1/5, V=1/1000, sigma=39/1000, the uncapped chronological relaxation has prefix+A=1117717/20000000>.055 before its nonnegative square-root term; it cannot certify a benchmark gap."
   ],
   "team_interfaces": {
-    "Sicheng": "Receives a necessary shared chronological variance constraint for combination with HIGH.md snapshot and paired-price bounds.",
+    "Sicheng": "Receives an explicit rational integrated-score interface combining paired caps with one shared chronological variance budget.",
     "Junqi": "Existing rank/curvature strip and constants remain unchanged.",
     "Youyang": "Any eventual designated-score gap requires the full-free-graph transfer for Betti persistence."
   },
-  "proof_status": "Chronological budget PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN. No node closure.",
-  "pending": null,
+  "proof_status": "Theorems E/F PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN. No node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/14c08d3bd57fa848ea7f3b6a2303d1183a846c31",
-  "verified_report_sha": "ec7e441bf1679c7b1b0e16d1089b2ec3d9a41a7c"
+  "verified_report_sha": "e607f9448342f1205941739e3443c3afb9ddcfce"
 }
