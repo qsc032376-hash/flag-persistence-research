@@ -1,5 +1,59 @@
 # J1 continuation: production replay and closed-boundary interface
 
+## Latest continuation: paired insertion energy
+
+Status **PARTIAL**, active node **LXXVI-J1**, task **J1-20261213-18-R**.
+Actual working HEAD: `01b123251c9142f52ddeb3837eb51d493f42ec24`.
+Resumed the preceding proofs and logs in both folders. Read and preserved
+successful production.log, verify_interface.py and interface.log; no
+completed production replay was repeated.
+
+[PAIR_ENERGY.md](PAIR_ENERGY.md) proves Theorem I: pairing the endpoints
+of each inserted edge improves Theorem H's common energy budget by
+exactly V/2. For full completion snapshots of any simple original graph,
+
+    sum a_j^2/delta_j <= (1/2-1/n)V-V^2/(2h)-Q_H,
+
+where Q_H is a nonnegative original-edge pair-sum variance defined in
+the note. The inequality is sharp for unequal complete bipartite
+originals with the two internal classes inserted separately. Replacing
+R_n in the rational score dual by this bound lowers that same dual by
+at least lambda V/2. These are **PROVED** analytical statements.
+
+A rational **COUNTEREXAMPLE** to a scalar-relaxation implication passes
+the old energy and interval constraints but violates the new energy
+bound. Its support value 11/1000 exceeds the new dual upper 369/40000
+by 71/40000. No graph realization, edit distance or conjecture
+counterexample is claimed.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/pair_energy.py
+
+[pair_energy.log](pair_energy.log) records 70 graphs, 1,389 orders,
+2,778 partitions, 1,398 zero increments, 24,030 exact mixed-score dual
+checks and 189 complete bipartite equality examples. The initial
+illustrative-value arithmetic error and its correction are recorded.
+Finite regressions are **COMPUTATIONALLY CERTIFIED**, not annular coverage.
+
+Reviewed via git show: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, and Youyang
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives a stronger common chronological budget for the paired-cap
+dual; full omission-bin and trajectory coverage remain necessary.
+Junqi's pinned note states the s^2/9 strip; 5s^2/44 is the separate
+previous-folder rational extension, not a claim in that pinned note.
+Youyang's Betti application still requires full-free-graph transfer.
+Theorem I itself uses only pair counting and Cauchy--Schwarz; its score
+application uses the finite snapshot and mixture lemmas.
+
+Separation on `5s^2/44<sigma<40899/1000000` under the assigned h,V
+restrictions remains **OPEN**. Next: incorporate the halved budget in
+a complete paired-cap trajectory cover, retaining Q_H where controlled.
+No new cutoff, Lean claim or node closure. Ledger, ACK, scheduling,
+commits, push and PR work remain controller-owned.
+
 ## Latest continuation: bounded chronological insertion costs
 
 Status **PARTIAL**, active node **LXXVI-J1**, task **J1-20261213-18-R**.
