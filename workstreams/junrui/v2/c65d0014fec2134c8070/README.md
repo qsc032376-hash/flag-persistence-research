@@ -1,0 +1,210 @@
+# J1 continuation: production blocker and closed-boundary interface
+
+Status: **PARTIAL**. Researcher Junrui; active node **LXXVI-J1**;
+task **J1-20261213-18-R**, continuing J1-20261213-14-R.
+Observed working HEAD at research start: `ff8ca608b29fefd403538ca0cff5d5d3043fc5e8`.
+Comparison baseline: `7c808e7b14b8a871d38a402dc5da35abd0d16cc6`.
+Authorized research branch: `junrui/j2-local-rigidity-radius` (controller owned).
+Previous work, proofs, and logs in `../f3259de3fbd3ba5fd009` were read and
+preserved. No previous scalar or finite-graph suite was repeated.
+
+## Production replay: precise blocker
+
+The production sources were inspected with `git show` at Sicheng's actual
+commit `994566d1b464eaa609271013f488902e7e8933c7`. The byte-identical
+`high.cpp` and `check_pairs.cpp` copies here have SHA256 hashes recorded in
+[production.log](production.log). They contain numerical calculations,
+not network, credential, or Git mutation operations.
+
+Actual attempted command, from the repository root:
+
+```
+python -BS workstreams/junrui/v2/c65d0014fec2134c8070/replay_production.py
+```
+
+The driver attempted `zig c++ -std=c++17 -O3 -fsanitize=undefined
+-fno-sanitize-recover=all .../high.cpp -o TEMP/.../high.exe`, using the
+explicit supplied Zig path and both Zig cache paths in TEMP outside Git.
+**Compiler launch failed with PermissionError, errno 13, WinError 5
+(Access denied).** The initial PowerShell metadata check of that Zig path
+also reported Access denied; its version could not be read. No compiler
+named c++, g++, clang++, or zig was found on PATH. Do not interpret these
+observations as proving Zig is absent from the host computer.
+
+The sandbox additionally denied Python TemporaryDirectory cleanup of the
+generated TEMP directory. The driver now logs the compiler-launch error
+before that secondary cleanup error, so the latter cannot obscure it.
+The tool's command exit code was 1; neither C++ executable was built or
+run. No sanitizer or 120,060,000-interval success is claimed. No permission
+escalation or workaround of security controls was attempted. The controller
+needs an execution environment permitting the supplied compiler and TEMP
+build/cache access, then can rerun this same driver. It checks the full
+production output and subsequently the complete paired checker.
+
+## New exact boundary certificate
+
+Actual command (exit 0):
+
+```
+python -BS workstreams/junrui/v2/c65d0014fec2134c8070/boundary.py
+```
+
+[boundary.log](boundary.log) records **1,994 consecutive closed density
+cells and 59,820 dual-budget cells**. This is an independent integer/Fraction
+audit of previously unreported density-loop termination and all its budget
+endpoints, not a replay of the time/rejection loop. In particular:
+
+* Set S=10^9 and sigma0=40899/10^6. For every retained cell
+  [lo/S,(lo+2000)/S], V=lo-floor(4lo^2/S)-40899000 is precisely an
+  upward rounding of S(h0-4h0^2-sigma0). The parabola is decreasing
+  throughout the density range.
+* The final retained cell is [99243/500000,24811/125000]
+  = [.198486,.198488]. Its left variance is nonnegative; its right
+  variance is -14759/15625000000<0. Therefore the upper feasible density
+  root lies strictly inside that cell. There is no unexamined terminal
+  strip or feasible zero-variance boundary beyond it.
+* For every one of the 30 production duals and every density cell, the
+  source fee is an upper bound for lambda[V_actual+(2h-c)^2]. The maximum
+  squared deviation occurs at an endpoint; the variance upper bound is
+  at the left endpoint. Both comparisons include equality. The minimum
+  checked slack relative to the true endpoint budgets is 101/500000000.
+  This number is not a uniform slack for all snapshot rejection tests.
+
+These assertions are **COMPUTATIONALLY CERTIFIED** exact arithmetic;
+the monotonicity and convexity arguments extend the endpoint checks to
+the full cells. They do not assert feasibility of any numerical cell.
+
+## Conditional closed-endpoint theorem and proof
+
+**Theorem (CONDITIONAL, new endpoint interface).** Let H_n be simple
+triangle-free designated originals, with arbitrary chronological
+completions, and unordered normalized masses. Let sigma_n count induced
+one-edge triples divided by n^3 and q_n be designated lifetime divided by
+n^4. Assume the static comparison and its limiting integration interface
+specified in the pinned HIGH.md. Also assume that the exact production
+calculation at sigma0=40899/10^6, density step 2000/10^9 and 7000 time cells
+returns a uniform loss at least
+
+    ell = 1649793714680991/10^18.
+
+Then, including equality in the limiting hypothesis,
+
+    liminf sigma_n >= 40899/10^6
+      implies limsup q_n <= 14823532430723144051/339000000000000000000
+                          < B_* - 59/10^9.
+
+No minimum degree, edit-distance condition, variance lower bound, special
+completion, or extremizing assumption is needed. This changes the
+conditional closed threshold by exactly 1/10^6 from the displayed .040900
+statement. It is NOT an independently verified numerical exclusion here.
+
+Proof. Pass to a subsequence attaining the score limsup, then a further
+subsequence with convergent original density h and sigma. The exact finite
+identity V_n=h_n-4h_n^2-sigma_n from FINITE_SNAPSHOT.md shows that the limiting
+variance is nonnegative. If h>.1945 it places h in a retained closed density
+cell of the audit above; the omitted terminal region is impossible. Select
+the cell using the limiting density, so finite h_n need not eventually lie
+inside that cell. Its upper h and variance bounds still bound the limits.
+
+At any fixed time in a production time interval, all normalized snapshot
+parameters are bounded. Extract a further subsequence for those parameters.
+The cover, covariance, and paired inequalities proved in FINITE_SNAPSHOT.md
+persist in this limit. The integer endpoint prices and their full-cell
+coverage were proved in PRICE_ROUNDING.md; SNAPSHOT_ROUNDING.md proves
+soundness of rounded rejection and upper-endpoint bisection. If the limit
+of actual live mass were at least a rejected trial U, uniformly thin to
+U and apply those inequalities, contradicting that rejection. Thus the
+limsup live mass is at most U. Only non-strict upper bounds on limits are
+needed. A passing initial trial uses just the density cap, as before.
+
+For completeness, the paired argument at an omission-bin face does not
+require finite omission minima r_n to lie on the same side of that face:
+if the limiting r>=z, use z_n=min(z,r_n). Then z_n tends to z and the paired
+inequality passes to the limit. The scalar A evaluations in a production
+table have 1-x>=.3, and their explicit cap/interior formulas are continuous
+in z there. The same finite partition and both price orientations therefore
+remain valid. For positive prices the right side uses p(z+Delta), including
+the last bin with upper endpoint 1/2. Zero-price rejection covers the tail.
+No floor function is passed through a limit; its already fixed certified
+table values bound the limiting continuous inequalities.
+
+These arguments hold for each fixed time. The static envelope bounds the
+live profiles by an integrable function, so reverse Fatou bounds the score
+limsup by the integral of the pointwise limsup. The same disjoint time-bin
+loss credits and prefix-cap triangle therefore apply. Finite insertion
+endpoints have vanishing normalized error by the assumed integration
+interface. For h<=.1945 use the previously independently checked 500-cell
+static cap loss, exceeding .0016541>ell, including the boundary by its
+continuous dependence on h. All limits are taken along the selected
+subsequence; no eventual finite inequality sigma_n>=sigma0 is assumed.
+
+Consequently the total limiting loss is at least ell, conditional on the
+production value. The rational baseline 1/48+355/(113*128) and restricted
+benchmark lower .0437272942214410 give exact margin
+
+    20310345354949/339000000000000000000 > 59/10^9.
+
+The exact budget required to cross that benchmark is
+559259758931501/339000000000000000. The new boundary script checks these
+comparisons but does not supply the missing production value. This proves
+the conditional implication without claiming a machine-formalized proof.
+
+## Annular and team interfaces
+
+For a fixed rho>0, use the previous conditional Junrui strip theorem
+sigma<=5s^2/44 => q<=B_*-7s^2/10000, with s=D_*>=rho. Combined with the
+conditional theorem above, the union of those two regions has uniform gap
+at least min(7rho^2/10000,59/10^9). Equality at either interface is covered.
+For the assigned high-density, positive-variance region, the remaining
+conditional residual is
+
+    s>=rho>0, h>.1945, V>4e-11, 5s^2/44<sigma<40899/10^6.
+
+This is not a proof of separation on that residual or the whole annulus.
+Until the production dependency is discharged, retain .040900 as the
+published upstream cutoff and label the refined endpoint conditional.
+No new counterexample was obtained.
+
+Actual team revisions inspected with `git show` in this execution:
+
+* **Sicheng** `994566d1b464eaa609271013f488902e7e8933c7`:
+  `workstreams/sicheng/lxxvi-j1/{HIGH.md,high.cpp,check_pairs.cpp,replay_high.py}`.
+  Receives the 1,994-cell density coverage, all dual-budget endpoint checks,
+  and the closed limiting sigma interface. Must supply/replay the production
+  integral before treating the numerical gap as independently checked here.
+* **Junqi** `0c788e7e369cdb475ad8b028ff87815ef468a3a8`:
+  `workstreams/junqi/j1-localization/ANNULI.md` and
+  `workstreams/junqi/global-structural-theory/GLOBAL_CERTIFICATE_AUDIT.md`.
+  The former supplies the fixed-cut deletion/rank framework used by the
+  previous N=44/5 result; no new rank or curvature assertion is supplied.
+  The latter's static envelope/integration remains an upstream analytical
+  dependency, including its cited extremal theorem, not re-proved here.
+* **Youyang** `8062abac0d911696285a2959bd60bb2aff13e2d5`:
+  `workstreams/youyang/adaptive-defect-structure/BETTI_LOCAL_ENTRY.md`.
+  Any Betti application must use the full free graph and the cited transfer.
+  Conditional on that transfer, a benchmark deficit less than the union
+  gap excludes free graphs in that union. It does not establish entry for
+  all near-optimal orders, and cannot be applied to an arbitrary initial
+  triangle-free segment. No new transfer verification is claimed.
+
+## Outstanding work and publication
+
+1. Run the pinned production integral and complete paired checker in a
+   permitted Zig/TEMP environment; retain actual outputs and sanitizer result.
+2. Independently audit the static comparison input and its transfer scope.
+3. Develop a joint chronological inequality in the residual, rather than
+   repeat completed endpoint, covariance, and small finite-graph checks.
+
+Proof status: new arithmetic boundary certificate COMPUTATIONALLY CERTIFIED;
+closed limiting interface PROVED conditional on the explicit numerical and
+static inputs; full residual separation OPEN. No Lean verification or node
+closure. All new artifacts are confined to this output folder; ledger.json,
+prior proofs, assignment README, scheduler, Git refs and PR were not edited.
+Result commit SHA and remote verification: not produced by this research
+worker. Publication remains with the controller on the authorized branch
+and existing PR https://github.com/qsc032376-hash/flag-persistence-research/pull/19.
+
+Final review: tracked `git diff --check` and no-index whitespace checks of
+the new text/source artifacts passed (only LF/CRLF conversion notices).
+Both Python scripts passed AST parsing. `git status --short` showed only
+the seven new artifacts listed here; working HEAD remained unchanged.

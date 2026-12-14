@@ -1,0 +1,5 @@
+{"source": "high.cpp", "commit": "994566d1b464eaa609271013f488902e7e8933c7", "sha256": "3d43157b81e9dd806b83aa83695e68ba0abce98def857fac0dc81941417d2b1f"}
+{"source": "check_pairs.cpp", "commit": "994566d1b464eaa609271013f488902e7e8933c7", "sha256": "2dbe9e59530317fc213f0372773215be79d49cf152a2bdffb0fcdc411593b4d7"}
+{"command": ["C:/Users/18658/Desktop/flag-persistence-research-main/zigdeps/ziglang/zig.exe", "c++", "-std=c++17", "-O3", "-fsanitize=undefined", "-fno-sanitize-recover=all", "C:\\Users\\18658\\AppData\\Local\\FlagPersistence-Junrui\\repo\\workstreams\\junrui\\v2\\c65d0014fec2134c8070\\high.cpp", "-o", "C:\\Users\\18658\\AppData\\Local\\Temp\\junrui-j1-production-npb05kaf\\high.exe"]}
+{"stage": "compiler_launch", "status": "BLOCKED", "exception": "PermissionError", "errno": 13, "winerror": 5, "message": "[WinError 5] \u62d2\u7edd\u8bbf\u95ee\u3002"}
+{"status": "BLOCKED", "exception": "PermissionError", "errno": 13, "winerror": 5, "message": "[WinError 5] \u62d2\u7edd\u8bbf\u95ee\u3002: 'C:\\\\Users\\\\18658\\\\AppData\\\\Local\\\\Temp\\\\junrui-j1-production-npb05kaf'"}
