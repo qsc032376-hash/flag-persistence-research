@@ -4,6 +4,10 @@ Research archive for degree-one total persistence in flag-complex filtrations, m
 
 **Status: ongoing research, not a completed proof.** The archived results are research drafts, not independently audited theorems. Lean proof sources have not been kernel-verified in the recorded environment. The latest reported numerical bounds rely on earlier reductions, which remain subject to audit. No claim is made that the conjecture is solved.
 
+## Research Atlas
+
+[**Open the Flag Persistence Research Atlas**](https://flag-persistence-atlas.qian-917.chatgpt.site/) — explore the research tree, proof dependencies, collaborative research progress, and contribution leaderboard.
+
 ## Contents
 
 - `phases/`: 54 available original numerical/research phase directories (some directories span multiple phases).
