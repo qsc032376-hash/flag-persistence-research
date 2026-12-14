@@ -1,0 +1,6 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/static_interface.py
+Exit code: 0
+PASS exact polynomial identities: T derivative, E derivative, antiderivative, stationary masses
+T(1)=1/4; R(1)=1/96; total static integral=1/48+pi/128
+Signs: T prime >0 and E prime <0 for u>1; algebraic proof in STATIC_INTERFACE.md
+No graph enumeration, production rerun, or proof-assistant certification performed

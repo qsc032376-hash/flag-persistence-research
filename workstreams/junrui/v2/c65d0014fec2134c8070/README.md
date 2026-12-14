@@ -1,5 +1,48 @@
 # J1 continuation: production replay and closed-boundary interface
 
+## Latest continuation: static and integration interface
+
+Resumed at actual HEAD `92ed8c57face6bc9ae88ae01a711e2ad5d52b744`.
+Status remains **PARTIAL**, node **LXXVI-J1**, task **J1-20261213-18-R**.
+The new [analytical audit](STATIC_INTERFACE.md) derives the static envelope
+from the published Gruslys--Letzter theorem, handles degenerate comparison
+graphs and the clique diagonal, and proves the passage from finite lifetime
+sums to the limiting integral using reverse Fatou. A common convergent
+chronology is not needed. The external graph theorem is an explicit input,
+not re-proved here.
+
+This discharges the static-envelope/integration audit gap listed below,
+relative to that external theorem. Combined with the preserved production
+and boundary certificates it supports the existing designated-lifetime
+consequence at `liminf sigma>=40899/1000000`, with gap `59/10^9` below
+`B_*`. It adds no new cutoff. Historical conditional labels below record
+the earlier stage; the published static theorem, benchmark bracket and
+computer-assisted certificates remain dependencies.
+
+Actual new verification (exit 0):
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/static_interface.py
+
+[static_interface.log](static_interface.log) records exact polynomial
+identities for the stationary masses, both derivatives and antiderivative.
+These are algebraic checks, not a formal verification of the external
+theorem. The successful production.log and interface.log were read and
+preserved; no expensive completed replay was repeated.
+
+The team interface and exact inspected commits are recorded in the audit:
+Sicheng `994566d1b464eaa609271013f488902e7e8933c7` receives the integration
+argument; Junqi `0c788e7e369cdb475ad8b028ff87815ef468a3a8` supplies the
+unchanged rank/curvature interface; Youyang
+`8062abac0d911696285a2959bd60bb2aff13e2d5` still needs the full-free-graph
+transfer for a Betti application. All were read using git show.
+
+Remaining gap: uniform separation on `5s^2/44<sigma<40899/1000000`,
+with the assigned density/variance restrictions. No counterexample or
+new residual exclusion was obtained. Next work should establish joint
+chronological constraints in this strip; repeat production runs are not
+needed at the unchanged pin. Controller retains all ledger and publication
+work; no node closure is asserted.
+
 Status: **PARTIAL**. Researcher Junrui; active node **LXXVI-J1**;
 task **J1-20261213-18-R**, continuing J1-20261213-14-R.
 Observed working HEAD at research start: `ff8ca608b29fefd403538ca0cff5d5d3043fc5e8`.
