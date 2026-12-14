@@ -146,3 +146,28 @@ Status: DISPATCHED, continuation of J1-20261213-14-Q; do not interrupt or duplic
 Task: Continue the existing structural task; prioritize the explicit biclique-with-isolates witness in J1.3 and derive an additional moment/edit or chronological constraint that excludes a nonempty part of sigma>s^2/9. If already working, retain the existing task and treat this as a priority refinement, not a restart.
 
 Deliver proof or counterexample, exact hypotheses and constants, reproducible scripts and actual logs, remaining gaps and task acknowledgement. Commit normally on the authorized branch and update the existing PR. No force push or main merge; J1 remains OPEN until integrated independent review. If the previous task is running, record this continuation in its ledger and preserve work.
+
+
+## Central research dispatch — J1-20261214-Q-concentrated-defects
+
+Status: DISPATCHED (acknowledgement pending). Priority refinement of J1-20261213-18-Q, not a new research node. Researcher: Junqi Sheng. Shared active node: LXXVI-J1 residual annular exclusion. Observed branch HEAD before dispatch: 0c788e7e369cdb475ad8b028ff87815ef468a3a8. Retain shared comparison input 7c808e7b14b8a871d38a402dc5da35abd0d16cc6 and pin actual revisions of all additional inputs. Preserve any running task and its ledger; incorporate this refinement at the next safe checkpoint rather than restart or duplicate work.
+
+### Common mathematical target
+
+Triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V=h-4h^2-sigma>4e-11, s^2/9<sigma<0.040900, subject to verification of existing exclusions. Prove a positive score gap below B_* on a nonempty explicitly specified part of this residual region, ultimately aiming for uniform separation on each fixed positive-distance annulus. Do not assume C_*=B_*.
+
+### Q1 — Biclique-with-isolates and concentrated-defect benchmark
+
+Start with the J1.3 witness K_{x,y} plus isolates, x=.48, y=.50, e=.02. Generalize to x+y+e=1, h=xy, sigma=he, and derive a valid upper bound for the optimized designated-original lifetime with arbitrary chronological completion, including events incident to isolates. Determine a rigorous parameter neighborhood with q<B_* if possible; distinguish exact family bounds from stability for nearby graphs. Compare with sharp prescribed-edit extrema in J1.2. A witness to failure of the current moment test is not a score counterexample.
+
+### Q2 — Heavy missing-degree decomposition and joint structural budget
+
+For a minimum-edit cut, introduce a tunable heavy-defect threshold and decompose into an ordinary bipartite core and exceptional vertices. Derive joint constraints on exceptional mass, internal originals, cross holes, degree variance and sigma, retaining cross terms and avoiding double counting. Test against both concentrated binary holes and biclique-with-isolates equality families. Consult the pinned J1 round-3 SHARP_CUBIC_PROFILE.md, MIXED_SUPPORT.md, and ROOT_TAIL.md at f00e226a9fe01e01b4256a42c233b18c58a2a73a; use only their stated domains (in particular near-C_* conditions must not be substituted for q>=B_*). Seek a chronological debit that pays for the exceptional contribution, or isolate a precise obstruction with a realizable counterexample to the proposed inequality.
+
+### Q3 — Certified residual shrinkage and integration
+
+Combine Q1/Q2 with the existing rank and annulus estimates. Produce a new explicit sufficient exclusion criterion in (h,sigma,s) or a rigorously defined additional structural parameter, strictly extending existing coverage on a nonempty realizable region with sigma>s^2/9. State the loss margin and dependence on fixed annulus radius rho; check all endpoints and finite-to-limit assumptions. If using numerical bounds, provide outward-rounded rational certificates and reproducible scripts, and independently audit the analytic reduction. If no extension is proved, submit the strongest valid partial inequality and an explicit unresolved feasible family, not a claimed closure.
+
+### Acceptance and handoff
+
+Acknowledge this dispatch ID and actual working HEAD. Deliver theorem statements, complete proofs or counterexamples, dependencies pinned by SHA, exact constants, reproducible commands and actual logs; label PROVED / CONDITIONAL / COMPUTATIONALLY CERTIFIED / OPEN separately. Provide the exact interface for Sicheng's integration and Junrui/Youyang's independent review. Keep the current shared node; no unrelated research. Store substantive artifacts under the existing j1-localization workstream, preserve central dispatch history, update result ledger, commit and push normally to this authorized branch, and update the existing PR if available. Verify remote SHA. No force push, no automatic merge to main, no fabricated replay or acknowledgement. J1 remains OPEN until integrated independent review.
