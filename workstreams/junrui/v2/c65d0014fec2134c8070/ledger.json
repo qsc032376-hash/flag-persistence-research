@@ -6,7 +6,7 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-14T04:41:14-05:00",
+  "latest_heartbeat": "2026-12-14T04:41:22-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
     "Extended LXXVI-J1 task J1-20261213-18-R at HEAD 01b123251c9142f52ddeb3837eb51d493f42ec24.",
@@ -24,7 +24,7 @@
     "Recorded and corrected an initial arithmetic error in the illustrative dual value.",
     "Reviewed changes; tracked and new-file whitespace checks passed."
   ],
-  "result_commit_sha": "5192b2a8065b656341d63f3dc004b8c06b609a7f",
+  "result_commit_sha": "1e5bb878833b65ecbb252744d89e027bda194d66",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
@@ -72,7 +72,7 @@
     "Youyang": "Any resulting designated-lifetime gap requires full-free-graph transfer for Betti persistence."
   },
   "proof_status": "Theorem I and dual substitution PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN. No node closure.",
-  "pending": "PARTIAL",
-  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/5192b2a8065b656341d63f3dc004b8c06b609a7f",
+  "pending": null,
+  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/1e5bb878833b65ecbb252744d89e027bda194d66",
   "verified_report_sha": "01b123251c9142f52ddeb3837eb51d493f42ec24"
 }
