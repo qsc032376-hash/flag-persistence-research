@@ -1,5 +1,49 @@
 # J1 continuation: production replay and closed-boundary interface
 
+## Latest continuation: monotone score weights
+
+Status **PARTIAL**, active node **LXXVI-J1**, task **J1-20261213-18-R**.
+Actual working HEAD: `ef2d984776cb5925bbbcdc25c8d909797a4584b2`.
+Resumed the preceding proofs and logs; preserved successful production
+and interface evidence without repeating the completed integral replay.
+
+[MONOTONE_SCORE.md](MONOTONE_SCORE.md) proves Theorem G: Theorem F remains
+valid when its score weights d are replaced by nonnegative w with the same
+total and every prefix sum at least that of d. The chronological increments
+in the covariance budget stay unchanged. Summation by parts proves the
+transport inequality using decreasing actual live mass. For fixed cap
+mixtures and rational t, the certificate is a convex quadratic in w; the
+note supplies an exact gradient and sufficient rational optimality conditions.
+These are **PROVED** analytical statements, not a new annular exclusion.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/monotone_score.py
+
+[monotone_score.log](monotone_score.log) records 144 complete orders of C5
+and K(2,3), 288 partitions including repeated snapshots, 864 transport
+identities, 2,592 finite score checks and 3,384 exact gradient checks.
+The rational abstract cap example improves 3/100 to 1/50 with a checked
+optimality certificate. It is not a realizable graph assertion or a
+counterexample. Regressions are **COMPUTATIONALLY CERTIFIED**.
+
+Read with git show: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8`, Youyang BETTI_LOCAL_ENTRY.md
+at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives a monotonicity-aware rational score interface; paired caps
+still require full omission-bin coverage. Junqi's rank/curvature strip is
+unchanged. Youyang's Betti application still requires the full-free-graph
+transfer. The new proof uses the finite snapshot and covariance lemmas,
+and does not assume the separate strip or static theorem.
+
+Uniform separation on `5s^2/44<sigma<40899/1000000` remains **OPEN** under
+the assigned h,V restrictions. Next: optimize these weights together with
+paired-cap choices and certify full parameter/trajectory coverage with a
+uniform positive margin. No new graph counterexample, Lean claim, node
+closure, ledger modification or Git publication. The controller owns
+ACK, scheduling, ledger, commits, push and PR work.
+
 ## Latest continuation: rational weighted score interface
 
 Status **PARTIAL**, node **LXXVI-J1**, task **J1-20261213-18-R**.

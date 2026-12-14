@@ -1,0 +1,6 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/monotone_score.py
+Exit code: 0
+{"gradient_checks": 3384, "orders": 144, "partitions": 288, "score_checks": 2592, "transport_checks": 864}
+PASS monotone transport identities, finite mixed score bounds and exact quadratic gradients
+PASS rational optimality certificate: abstract cap cost 3/100 -> 1/50
+No new annular gap or graph counterexample certified
