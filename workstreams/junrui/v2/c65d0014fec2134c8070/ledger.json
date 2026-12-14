@@ -6,7 +6,7 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-14T00:08:09-05:00",
+  "latest_heartbeat": "2026-12-14T00:08:18-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
     "Resumed LXXVI-J1 task J1-20261213-18-R at HEAD d793ec94b831f57a3ce9ceb0f5c579b378bed264.",
@@ -23,7 +23,7 @@
     "Historical exact certificates were reviewed, not rerun.",
     "git diff --check passed; git status --short was empty."
   ],
-  "result_commit_sha": "9071d3134fb1161f0c170e212714116390a20fc6",
+  "result_commit_sha": "d1becd24c383ab18500e706d2be0f7f648f1aeb1",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
@@ -70,7 +70,7 @@
     "Youyang": "BETTI_LOCAL_ENTRY.md requires full-free-graph transfer; designated-lifetime bounds do not justify using an arbitrary triangle-free initial segment."
   },
   "proof_status": "Prior certificates preserved; score consequences remain CONDITIONAL. Production replay is blocked by compiler access. Residual separation remains OPEN. No node closure or publication performed.",
-  "pending": "PARTIAL",
-  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/9071d3134fb1161f0c170e212714116390a20fc6",
+  "pending": null,
+  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/d1becd24c383ab18500e706d2be0f7f648f1aeb1",
   "verified_report_sha": "d793ec94b831f57a3ce9ceb0f5c579b378bed264"
 }
