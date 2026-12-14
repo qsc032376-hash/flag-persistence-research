@@ -6,7 +6,7 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-14T03:40:32-05:00",
+  "latest_heartbeat": "2026-12-14T03:40:39-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
     "Extended LXXVI-J1 task J1-20261213-18-R at HEAD ef2d984776cb5925bbbcdc25c8d909797a4584b2.",
@@ -23,7 +23,7 @@
     "Checked an abstract cap optimization certificate improving 3/100 to 1/50; this is not an annular exclusion.",
     "Reviewed the README diff and new files; git diff --check passed."
   ],
-  "result_commit_sha": "2039c0eadf1a83f536398ca826acc49f07761070",
+  "result_commit_sha": "7d5e55ec3edb4806f30c8b1c168255d01e2c9e61",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
@@ -69,7 +69,7 @@
     "Youyang": "Any eventual designated-score gap still requires full-free-graph transfer for Betti persistence."
   },
   "proof_status": "Theorem G and optimization conditions PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN. No node closure.",
-  "pending": "PARTIAL",
-  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/2039c0eadf1a83f536398ca826acc49f07761070",
+  "pending": null,
+  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/7d5e55ec3edb4806f30c8b1c168255d01e2c9e61",
   "verified_report_sha": "ef2d984776cb5925bbbcdc25c8d909797a4584b2"
 }
