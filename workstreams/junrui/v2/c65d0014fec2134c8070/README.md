@@ -1,4 +1,4 @@
-# J1 continuation: production blocker and closed-boundary interface
+# J1 continuation: production replay and closed-boundary interface
 
 Status: **PARTIAL**. Researcher Junrui; active node **LXXVI-J1**;
 task **J1-20261213-18-R**, continuing J1-20261213-14-R.
@@ -8,38 +8,38 @@ Authorized research branch: `junrui/j2-local-rigidity-radius` (controller owned)
 Previous work, proofs, and logs in `../f3259de3fbd3ba5fd009` were read and
 preserved. No previous scalar or finite-graph suite was repeated.
 
-## Production replay: precise blocker
+## Production replay completed on 2026-12-14
 
-The production sources were inspected with `git show` at Sicheng's actual
-commit `994566d1b464eaa609271013f488902e7e8933c7`. The byte-identical
-`high.cpp` and `check_pairs.cpp` copies here have SHA256 hashes recorded in
-[production.log](production.log). They contain numerical calculations,
-not network, credential, or Git mutation operations.
+**INDEPENDENTLY VERIFIED replay of the pinned implementation.** At
+Junrui HEAD dc2a9192d7f625ab0cdc46761563850a54575784, the host ran both
+C++17 programs from Sicheng commit 994566d1b464eaa609271013f488902e7e8933c7
+under Zig 0.13.0, -O3, -fsanitize=undefined and -fno-sanitize-recover=all.
+Both executables returned 0 with empty stderr. The compiler emitted
+libunwind attribute warnings. See [actual output](production.log).
+The earlier [scheduler failure](scheduled_attempt.log) was a compiler
+access failure in that environment. No sandbox setting was changed.
 
-Actual attempted command, from the repository root:
+From this folder, with the pinned Git objects available, run:
 
-```
-python -BS workstreams/junrui/v2/c65d0014fec2134c8070/replay_production.py
-```
+    python -B replay_production.py
+    python -BS verify_interface.py
 
-The driver attempted `zig c++ -std=c++17 -O3 -fsanitize=undefined
--fno-sanitize-recover=all .../high.cpp -o TEMP/.../high.exe`, using the
-explicit supplied Zig path and both Zig cache paths in TEMP outside Git.
-**Compiler launch failed with PermissionError, errno 13, WinError 5
-(Access denied).** The initial PowerShell metadata check of that Zig path
-also reported Access denied; its version could not be read. No compiler
-named c++, g++, clang++, or zig was found on PATH. Do not interpret these
-observations as proving Zig is absent from the host computer.
+The driver uses a host-specific Zig path. Adjust ZIG for a different host.
+The second command works directly on the committed log and sources.
+It checks the two digests, the outputs below, the boundary replay and
+the 500-cell low-density bound. The initial byte comparison of the
+historical boundary log failed because it is UTF-16. Explicit decoding
+gave identical lines. See [interface.log](interface.log).
 
-The sandbox additionally denied Python TemporaryDirectory cleanup of the
-generated TEMP directory. The driver now logs the compiler-launch error
-before that secondary cleanup error, so the latter cannot obscure it.
-The tool's command exit code was 1; neither C++ executable was built or
-run. No sanitizer or 120,060,000-interval success is claimed. No permission
-escalation or workaround of security controls was attempted. The controller
-needs an execution environment permitting the supplied compiler and TEMP
-build/cache access, then can rerun this same driver. It checks the full
-production output and subsequently the complete paired checker.
+    40899000 2000 7000 197022000 1649793714680991 1629282253322874
+    120060000 oriented intervals checked
+
+The minimizing cell starts at h=.197022. The uniform loss is
+1649793714680991/10^18, while the unpaired loss 1629282253322874/10^18
+does not suffice for the same benchmark comparison. This reproduces the
+original code and checks the rational interface. It does not constitute
+a separate implementation of the entire integral. The analytical
+hypotheses below still apply.
 
 ## New exact boundary certificate
 
@@ -81,7 +81,7 @@ triangle-free designated originals, with arbitrary chronological
 completions, and unordered normalized masses. Let sigma_n count induced
 one-edge triples divided by n^3 and q_n be designated lifetime divided by
 n^4. Assume the static comparison and its limiting integration interface
-specified in the pinned HIGH.md. Also assume that the exact production
+specified in the pinned HIGH.md. The independently replayed production
 calculation at sigma0=40899/10^6, density step 2000/10^9 and 7000 time cells
 returns a uniform loss at least
 
@@ -96,7 +96,7 @@ Then, including equality in the limiting hypothesis,
 No minimum degree, edit-distance condition, variance lower bound, special
 completion, or extremizing assumption is needed. This changes the
 conditional closed threshold by exactly 1/10^6 from the displayed .040900
-statement. It is NOT an independently verified numerical exclusion here.
+statement. The graph consequence remains conditional on the analytical inputs.
 
 Proof. Pass to a subsequence attaining the score limsup, then a further
 subsequence with convergent original density h and sigma. The exact finite
@@ -138,15 +138,15 @@ static cap loss, exceeding .0016541>ell, including the boundary by its
 continuous dependence on h. All limits are taken along the selected
 subsequence; no eventual finite inequality sigma_n>=sigma0 is assumed.
 
-Consequently the total limiting loss is at least ell, conditional on the
-production value. The rational baseline 1/48+355/(113*128) and restricted
+Consequently the total limiting loss is at least ell, using the
+verified production value. The rational baseline 1/48+355/(113*128) and restricted
 benchmark lower .0437272942214410 give exact margin
 
     20310345354949/339000000000000000000 > 59/10^9.
 
 The exact budget required to cross that benchmark is
 559259758931501/339000000000000000. The new boundary script checks these
-comparisons but does not supply the missing production value. This proves
+comparisons. The production value is supplied separately in production.log. This proves
 the conditional implication without claiming a machine-formalized proof.
 
 ## Annular and team interfaces
@@ -161,8 +161,7 @@ conditional residual is
     s>=rho>0, h>.1945, V>4e-11, 5s^2/44<sigma<40899/10^6.
 
 This is not a proof of separation on that residual or the whole annulus.
-Until the production dependency is discharged, retain .040900 as the
-published upstream cutoff and label the refined endpoint conditional.
+The refined endpoint remains conditional on the static and integration inputs.
 No new counterexample was obtained.
 
 Actual team revisions inspected with `git show` in this execution:
@@ -170,8 +169,7 @@ Actual team revisions inspected with `git show` in this execution:
 * **Sicheng** `994566d1b464eaa609271013f488902e7e8933c7`:
   `workstreams/sicheng/lxxvi-j1/{HIGH.md,high.cpp,check_pairs.cpp,replay_high.py}`.
   Receives the 1,994-cell density coverage, all dual-budget endpoint checks,
-  and the closed limiting sigma interface. Must supply/replay the production
-  integral before treating the numerical gap as independently checked here.
+  and the closed limiting sigma interface. The numerical production result was reproduced here.
 * **Junqi** `0c788e7e369cdb475ad8b028ff87815ef468a3a8`:
   `workstreams/junqi/j1-localization/ANNULI.md` and
   `workstreams/junqi/global-structural-theory/GLOBAL_CERTIFICATE_AUDIT.md`.
@@ -187,24 +185,8 @@ Actual team revisions inspected with `git show` in this execution:
   all near-optimal orders, and cannot be applied to an arbitrary initial
   triangle-free segment. No new transfer verification is claimed.
 
-## Outstanding work and publication
+## Outstanding work
 
-1. Run the pinned production integral and complete paired checker in a
-   permitted Zig/TEMP environment; retain actual outputs and sanitizer result.
-2. Independently audit the static comparison input and its transfer scope.
-3. Develop a joint chronological inequality in the residual, rather than
-   repeat completed endpoint, covariance, and small finite-graph checks.
-
-Proof status: new arithmetic boundary certificate COMPUTATIONALLY CERTIFIED;
-closed limiting interface PROVED conditional on the explicit numerical and
-static inputs; full residual separation OPEN. No Lean verification or node
-closure. All new artifacts are confined to this output folder; ledger.json,
-prior proofs, assignment README, scheduler, Git refs and PR were not edited.
-Result commit SHA and remote verification: not produced by this research
-worker. Publication remains with the controller on the authorized branch
-and existing PR https://github.com/qsc032376-hash/flag-persistence-research/pull/19.
-
-Final review: tracked `git diff --check` and no-index whitespace checks of
-the new text/source artifacts passed (only LF/CRLF conversion notices).
-Both Python scripts passed AST parsing. `git status --short` showed only
-the seven new artifacts listed here; working HEAD remained unchanged.
+Independently audit the static comparison and its transfer scope. The
+remaining open strip needs a joint chronological bound. J1 remains open.
+Results are on the authorized branch of [PR #19](https://github.com/qsc032376-hash/flag-persistence-research/pull/19).
