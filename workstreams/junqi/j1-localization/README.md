@@ -273,3 +273,38 @@ Summarize H3–H8 and L3–L15 status (actual results only), dependency DAG with
 
 ### Queue discipline and delivery
 Additional queue 220 minutes (4 x 30 + 10 x 10). Existing 2H4L queue adds 100 minutes if entirely unstarted, so total outstanding planning budget at most 320 minutes for these two queues, excluding older tasks. Run sequentially, not 14 simultaneous agents; first finish or checkpoint active work, then existing H3/H4/L3–L6, then L7–L10, H5, L11–L12, H6, L13, H7, L14–L15, H8, L16, adapting to dependencies. At each time cap save PARTIAL and move on or explicitly queue continuation; skip duplicate work if already proven and record evidence. Time estimates are research budgets, not guarantees or deadlines. Commit substantive checkpoints normally under existing Junqi workstream, update PR #9, verify remote SHA, record task IDs, timestamps, exact dependencies, commands, exit statuses and logs. Label PROVED / CONDITIONAL / CERTIFIED / PARTIAL / OPEN separately. Do not fabricate execution, merge main, force push, or mark J1 closed without integrated independent review. Central scheduler must deduplicate both queues and refrain from assigning more work automatically while these tasks remain active unless owner explicitly requests it.
+
+
+## Central research dispatch — J1-20261215-Q-queue-3H6L
+
+Status: QUEUED / DISPATCHED; acknowledgement pending. Owner explicitly authorizes three additional heavy and six additional light tasks, strictly AFTER the existing 2H4L and 4H10L queues (H3–H8 and L3–L16). Do not start these while those queues have unfinished active items, except at documented safe checkpoints where a blocked predecessor is explicitly deferred. Active node remains LXXVI-J1; J2–J4 are interfaces, not separate concurrent nodes. Historical comparison 7c808e7b14b8a871d38a402dc5da35abd0d16cc6; substantive starting evidence 18cd3c609a9630acfd7d282755ed3023301cf5f2. Pin newer results at execution. Read preceding outputs first and skip any task already resolved with evidence.
+
+### H9 — 30 min: multi-pivot consistency and joint moment constraints
+Develop a two-pivot coupling using actual adjacency and neighborhood overlap to strengthen the one-pivot moment relaxation in residual/moments. Preserve the joint law of internal mass, missing cross mass and degree rather than optimize independent marginals. Derive a universal necessary inequality for triangle-free originals (or identify a realizable counterexample), test the explicit three-class residual kernel, and check compatibility with H3/H5. Seek strict score exclusion on a realizable region; do not count the same penalty twice. Deliver proof, exact normalization and any certified margin.
+
+### H10 — 30 min: finite weighted block chronology certificate
+Using the latest H3/H5/H6 outputs, construct a small rigorous relaxation of chronological completion for a specified weighted bipartite block family, preserving precedence, shared edge capacities and live-neighborhood constraints. An exhaustive tiny graph oracle may falsify constraints but cannot certify a graphon theorem. Provide exact rational dual/interval certificate if a rigorous relaxation is justified; otherwise give a precise analytic obstruction and strongest valid partial bound. Explicitly distinguish binary blow-ups from fractional kernels and do not assume all orders are blockwise.
+
+### H11 — 30 min: residual cover audit and final separation interface
+After H4/H7/H8/H9/H10, combine only independently justified score upper bounds by minimum. Construct a coverage ledger for each fixed positive-distance annulus, including local-entry thresholds and all open boundary faces. Attempt a rigorous compactness/uniform-gap argument where the necessary continuity or upper semicontinuity is proved; do not infer uniform separation from pointwise tests alone. Produce either a fully justified cover on an explicitly stated subdomain or a minimal unresolved region with realizable examples and the exact missing lemma. Keep J1 OPEN absent full integrated independent review.
+
+### L17 — 10 min: two-pivot consistency regression
+On K_{2,3} and K_{2,2} plus one isolate, enumerate ordered pivot pairs and calculate exact degree and common-neighbor moments. Compare with H9 necessary identities; record counterexample if any. No exhaustive large search.
+
+### L18 — 10 min: weighted block normalization audit
+Check the three-class witness's unordered edge mass versus ordered adjacency integral, block diagonal zero, and degree-square normalization. Verify that refining a class into two identical subclasses leaves these static moments unchanged; no inference about chronological score.
+
+### L19 — 10 min: tiny chronology precedence regression
+For K_{2,2} plus one isolate, enumerate the 6! suffix orders with fixed original prefix, count live originals after each insertion, and compare max/min to H10 constraints where applicable. Record actual code and output; this is finite regression only.
+
+### L20 — 10 min: dual certificate sign and feasibility check
+Inspect one H10 certificate or candidate inequality: verify sign conventions, feasible primal domain, rational residuals and direction of the upper bound. If H10 has no certificate, mark NOT APPLICABLE and identify the needed input; do not fabricate a PASS.
+
+### L21 — 10 min: annular cover endpoints
+Check h=.1945, V=5e-9, sigma=.040875 and sigma=s^2/5 against the latest theorem statements; record strict versus closed endpoints and whether limiting or finite corrections apply. Update if newer certified rows supersede them. Identify uncovered faces for H11.
+
+### L22 — 10 min: final queue checkpoint and review packet
+Record actual statuses of H9–H11 and L17–L21, strongest verified bounds, unresolved hypotheses and exact proof/certificate paths and SHAs. Explicitly link to H3–H8/L3–L16 results without redoing their manifest. List independent review requests for the other members; no automatic closure or scoring.
+
+### Queue discipline and delivery
+Additional budget 150 minutes (3 x 30 + 6 x 10). Together with preceding 2H4L and 4H10L queues, nominal total 470 minutes (9 heavy, 20 light; 29 tasks) if all unstarted, excluding older tasks. Suggested order L17,L18,H9,L19,H10,L20,L21,H11,L22, respecting dependencies. One task at a time, no simultaneous launch. At each time cap preserve partial proof, actual logs and blockers, then move to the next eligible task. Commit substantive checkpoints normally under existing Junqi j1-localization workstream, update PR #9, verify remote SHA. Record exact dependencies and distinguish PROVED / CONDITIONAL / CERTIFIED / PARTIAL / OPEN. No main merge, force push, impersonation or writes to other researchers' branches. Central scheduler must deduplicate all three queues, avoid automatic additional assignments while active, and respect explicit future owner instructions. Actual local acknowledgement/execution not asserted by dispatch.
