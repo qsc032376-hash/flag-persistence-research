@@ -223,3 +223,53 @@ Check exact margins of new .005 s^2 at sigma<=s^2/5, variance cutoff 5e-9, and h
 
 ### Queue and acceptance
 Budget 100 minutes (30+30+10+10+10+10). Suggested sequential order L3, L5, H3, L4, H4, L6; adapt to dependencies but never restart completed work. Record task ID, actual HEAD, exact dependencies, actual elapsed time/commands/logs, PROVED/CONDITIONAL/CERTIFIED/PARTIAL/OPEN separately. Commit own results under existing j1-localization workstream, update PR #9 normally and verify remote SHA. No force push, main merge, edits to other researchers' branches, or claim of independent external review. Next central dispatch must deduplicate this queue. J1 remains OPEN until integrated independently reviewed separation.
+
+
+## Central research dispatch — J1-20261215-Q-queue-4H10L
+
+Status: QUEUED / DISPATCHED; acknowledgement pending. Owner explicitly requests FOUR additional heavy tasks and TEN additional light tasks, sequential queue. This supplements (does not replace or duplicate) J1-20261215-Q-queue-2H4L (H3–H4,L3–L6). Active node remains LXXVI-J1. J2–J4 are dependency/handoff interfaces only, no independent node switch. Baseline comparison 7c808e7b14b8a871d38a402dc5da35abd0d16cc6; pin substantive result 18cd3c609a9630acfd7d282755ed3023301cf5f2 and actual HEAD at execution. Use latest residual/README.md and linked proofs, preserve every prior result. Sicheng and Junrui reported quota exhaustion; Junqi may carry selected integration and verification work without impersonation. No automatic main merge or edits to others' branches.
+
+### H5 — 30 min: degree-class chronology via transport
+After H3, develop a genuinely distinct route for the explicit (.21,.21,.58) two-cross-density witness: condition on activation of original endpoints, bound survival by the intersection of *actual* live neighborhoods, and couple cross fills to internal advances by a transport/charging inequality. Do not replace .82/.86 densities by complete support, infer codegree from degree alone, or assume block exchangeability. Optimize over worst admissible codegree profiles. Deliver rigorous inequality with domains, or realizable counterexample to the proposed relaxation. Compare with H3 before spending time; reuse any completed lemma.
+
+### H6 — 30 min: nonbipartite residual structure and exceptional vertices
+Extend residual/heavy mixed deletion and clock estimates by a degree-stratified exceptional mass budget, retaining signed discrepancy and the actual opposite-side residual mass. Explore triangle-free nonbipartite originals near the residual moment region; use C5 blow-ups as obstruction tests, not a universal representation. Seek a quantitative exclusion that applies outside the existing sigma<=s^2/5 row and does not assume minimum degree, near-C_* hypotheses, or bipartiteness. Give explicit hypotheses, independently check overlapping charges, and produce an exact boundary or falsified candidate.
+
+### H7 — 30 min: strengthen local-entry bridge (J1 -> J2)
+Use J1.2 sharp edit extrema and the latest residual conditions to construct a rigorous *conditional* bridge from near-benchmark scores to local entry. Compare Junrui PR19's proposed radii and Junqi's effective-local-radius proof, checking uniformity, order of limits and constants; do not extrapolate any theorem beyond its certified radius. Identify precise annular bands where existing local losses and new global exclusions overlap, or show a certified uncovered band. Seek an intermediate radius bound via a parameterized inequality, not a duplicate of H4's general cell search. Deliver explicit hypotheses and handoff thresholds, distinguishing proof from conditional interface.
+
+### H8 — 30 min: J3/J4 chronology bridge and global separation bottleneck
+Read PR10's joint-charging / AFC scope and the pinned round-3 support lemmas. Construct a compatibility theorem that converts a verified chronological inversion/contact penalty into an additional J1 residual exclusion, with full-free-graph Betti transfer checked separately. Use only verified domains; AFC is not universal for nonbipartite prefixes. Test double counting of internal and cross events and isolate the minimal missing lemma if the bridge fails. Compare with H5/H6 and use their results only if available. Deliver an independently auditable proof or counterexample, not a claim that J3/J4 or J1 is closed.
+
+### L7 — 10 min: exact high-tail gap
+With Fraction, subtract 7411741102959366727/169500000000000000000 from the certified lower bound .0437272942214410 and verify margin >2e-7; check that the reported cutoff .040875 is closed. Distinguish arithmetic from certificate replay.
+
+### L8 — 10 min: fixed-annulus finite error
+For new .005s^2 and .007s^2 rows derive explicit n>=c/rho sufficient for half-gap after 1/(8n^2); include nearest-integer vs floor target adjustment. Use exact arithmetic and no unsupported finite Betti claim.
+
+### L9 — 10 min: residual domain geometry
+For h=12789/62500 compute h-4h^2 and the exact interval of sigma allowed by V>5e-9 and sigma<.040875. Check h and sigma feasibility; do not infer a competitive score or exact edit.
+
+### L10 — 10 min: codegree bounds on the witness
+For two normalized neighborhoods of masses u,v inside common side .58, derive sharp Frechet bounds max(0,u+v-.58)<=intersection<=min(u,v). Evaluate u=.82*.58 and v=.86*.58 exactly; note what is not fixed by the graphon degree data. H5 input.
+
+### L11 — 10 min: bipartite boundary sanity
+Use a balanced complete biclique and a complete biclique plus isolates to check the limit of the new isolate contact bound at e=0 and x=0 (or y=0). Check normalization and s=0 equality only at prescribed optimum; cite exact source equations.
+
+### L12 — 10 min: C5 obstruction to a structural shortcut
+Compute h,Q,sigma,V for equal five-cycle blow-up (triangle-free). Check residual density condition and whether it is actually inside current kernel. Use it solely to test proposed general claims about triangle-free structure; no competitive-score conclusion. H6 input.
+
+### L13 — 10 min: radius/log-scale comparison
+Read exact stated Junqi and Junrui radii and loss coefficients, compare orders and list which are proved vs conditional/scalar-only, and record pinned paths. No new proof or claim of improved radius. H7 input.
+
+### L14 — 10 min: chronology counterexample scope
+Locate one documented AFC failure outside bipartite prefixes and record which hypothesis is violated, exact source SHA and what may still be used for bipartite kernels. Do not reproduce expensive search. H8 input.
+
+### L15 — 10 min: finite-to-limit interface audit
+Check fractional-cut edit, target rounding, cut convergence, graphon marked envelope and full-free-graph Betti bridge for one new residual theorem. Give a checklist of required assumptions and one missing assumption if any. No fixed-prefix Betti inference.
+
+### L16 — 10 min: final cross-review manifest
+Summarize H3–H8 and L3–L15 status (actual results only), dependency DAG with exact SHA, strongest verified exclusion, remaining realizable kernel, and precise independent-review targets for Sicheng/Junrui/Youyang/Gott1stT0T. Preserve earlier manifests; no inflated contribution or closure.
+
+### Queue discipline and delivery
+Additional queue 220 minutes (4 x 30 + 10 x 10). Existing 2H4L queue adds 100 minutes if entirely unstarted, so total outstanding planning budget at most 320 minutes for these two queues, excluding older tasks. Run sequentially, not 14 simultaneous agents; first finish or checkpoint active work, then existing H3/H4/L3–L6, then L7–L10, H5, L11–L12, H6, L13, H7, L14–L15, H8, L16, adapting to dependencies. At each time cap save PARTIAL and move on or explicitly queue continuation; skip duplicate work if already proven and record evidence. Time estimates are research budgets, not guarantees or deadlines. Commit substantive checkpoints normally under existing Junqi workstream, update PR #9, verify remote SHA, record task IDs, timestamps, exact dependencies, commands, exit statuses and logs. Label PROVED / CONDITIONAL / CERTIFIED / PARTIAL / OPEN separately. Do not fabricate execution, merge main, force push, or mark J1 closed without integrated independent review. Central scheduler must deduplicate both queues and refrain from assigning more work automatically while these tasks remain active unless owner explicitly requests it.
