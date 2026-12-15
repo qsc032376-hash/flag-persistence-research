@@ -171,3 +171,23 @@ Combine Q1/Q2 with the existing rank and annulus estimates. Produce a new explic
 ### Acceptance and handoff
 
 Acknowledge this dispatch ID and actual working HEAD. Deliver theorem statements, complete proofs or counterexamples, dependencies pinned by SHA, exact constants, reproducible commands and actual logs; label PROVED / CONDITIONAL / COMPUTATIONALLY CERTIFIED / OPEN separately. Provide the exact interface for Sicheng's integration and Junrui/Youyang's independent review. Keep the current shared node; no unrelated research. Store substantive artifacts under the existing j1-localization workstream, preserve central dispatch history, update result ledger, commit and push normally to this authorized branch, and update the existing PR if available. Verify remote SHA. No force push, no automatic merge to main, no fabricated replay or acknowledgement. J1 remains OPEN until integrated independent review.
+
+
+## Central research dispatch — J1-20261214-2137-Q-relief
+
+Status: DISPATCHED; acknowledgement pending. Explicit owner-authorized supplemental dispatch, 2026-12-14 21:37 EST. Active node LXXVI-J1 only. Sicheng and Junrui report exhausted research quota; Junqi temporarily takes over selected unfinished integration and audit work, not their identities or entire workstreams. Preserve prior results and ongoing Q1–Q3 work; adopt at next safe checkpoint. Shared comparison baseline 7c808e7b14b8a871d38a402dc5da35abd0d16cc6; pin actual source revisions before work. This supplemental dispatch is not a new regular window; next scheduler must deduplicate against it.
+
+### H1 (30 minutes) — Sicheng joint loss integration
+Audit PR #18 MIDDLE.md pointwise rank comparison. With C=16/3+pi/2, pivot internal mass i and missing cross mass D, E i=sigma, E D=2sigma, R1=E[i(h-i)], R2=Var(D-i/2), R3=Var(D), derive or correct the proposed retained penalty P=C R1/2+2C R2+R3/2. Check all coefficients independently, especially P>=C/(8C+2)*sigma*(h-sigma). Set Z=(f-1/2)^2, E Z=1/4-h-sigma; use covariance and bounded variance to derive a scalar lower bound without extra search dimensions. Integrate with Junqi's sharper cut comparison only if its pointwise hypotheses and coefficients actually allow it. Deliver rigorous lemma or explicit obstruction, exact constants and a nonempty certified exclusion region if feasible. Do not claim a global gap.
+
+### H2 (30 minutes) — Junrui production high-tail audit and certificate
+Read PR #19 current J1 ledger/results and PR #18 HIGH.md, replay_high.py. Reuse existing endpoint-price and paired-cell bounds rather than restart. Audit analytic interfaces, directed rounding and endpoints of sigma>=.040900; execute documented high-tail replay if resources permit, time-cap it and record exact command, exit status, output and uncovered intervals. Attempt a certified extension below .040900 using H1 only where compatible. Deliver reproducible rational certificate or precise remaining gap; do not infer analytic validity from replay alone.
+
+### L1 (10 minutes) — Exact dependency and boundary audit
+Check PR #9 J1.3 sigma<=s^2/9 implies loss .006s^2, finite correction 1/(8n^2), rounding allowance, and full-free-graph-only Betti bridge. Verify exact reported margins .101246901-.101 and .006144840-.006; check whether H1 uses the same normalization. List pinned references and PASS/FAIL/NOT RUN; no claim of independent full replay unless actually done.
+
+### L2 (10 minutes) — Integration regression and handoff
+Use exact fractions to test H1 moment identities on K_{.48,.50} plus .02 isolates and one balanced complete biclique. Check nonnegative variances, sigma+V=h-4h^2, and retained penalty versus proposed bound; report any mismatch. Write concise interface table: accepted inputs, proven/conditional statements, unresolved domain, files/commands for Sicheng and Junrui upon return. No exhaustive search.
+
+### Delivery
+Total target 80 minutes (30+30+10+10); time-box each, save PARTIAL if needed. Record acknowledgement, actual starting HEAD, dependencies, proofs, scripts and actual logs under existing Junqi j1-localization workstream, update PR #9 normally and verify remote SHA. Do not write to Sicheng/Junrui branches, force push, merge main, or mark J1 closed. Preserve original authorship and distinguish independent review from new proof. The owner reports quota exhaustion for Sicheng and Junrui; do not claim their execution or independent acceptance. Youyang remains eligible for independent review. No duplicate dispatch of these four tasks in next regular window.
