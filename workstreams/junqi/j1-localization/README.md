@@ -15,6 +15,12 @@ to a spanning complete biclique of masses $a,b$, with fractional cuts.
 In a graphon this is the infimum of $h+ab-2\int_{A\times A^c}W$
 over sets of mass $a$ on an atomless extension.
 
+**Follow-up to the four dispatches below.** See the
+[residual ledger and replay](residual/README.md) for stronger annular,
+variance and high-mass exclusions, and a full-family theorem covering
+the isolate example in the original J1.3 discussion. The global J1
+problem remains open.
+
 ## J1.2 · How far can the graph be at fixed moments?
 
 [Uniform localization](LOCALIZATION.md) applies at every density, including
@@ -86,7 +92,7 @@ Indeed every designated order at that limit satisfies the bounds,
 so their optimized envelope does too. This implication does not give
 a Betti upper bound for arbitrary continuations of a specified prefix.
 A limit attaining at least $B_*$ with $s>0$ must have $\sigma>s^2/9$.
-That range is not resolved by this work. For example $h=.24$,
+The original two tests leave that range open. For example $h=.24$,
 $S=.98$ is realized by the $.48,.50$ biclique with $.02$ isolates.
 Its $\sigma=.0048$ exceeds $s^2/9$ even at the sharp upper
 $s_{\max}=.24+ab-a<.054$. This demonstrates the limitation of the

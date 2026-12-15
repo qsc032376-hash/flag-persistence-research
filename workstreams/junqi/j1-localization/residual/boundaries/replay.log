@@ -1,0 +1,15 @@
+Witness y=519/1000 ratio strictly in (5/44,4/29)
+Witness y=1297/2500 ratio strictly in (4/29,2/13)
+Scalar checks PASS
+old all h N=15 active=3025 skipped=1975 cell=(12,99)
+  floor=101246901/10^9 target=101/1000 margin>=246901/10^9
+old all h N=9 active=3137 skipped=1863 cell=(13,99)
+  floor=6144840/10^9 target=3/500 margin>=144840/10^9
+new all h N=11 active=2956 skipped=2044 cell=(3,89)
+  floor=106014939/10^9 target=53/500 margin>=14939/10^9
+new all h N=8 active=2999 skipped=2001 cell=(13,99)
+  floor=52770916/10^9 target=13/250 margin>=770916/10^9
+new all h N=29/4 active=3017 skipped=1983 cell=(49,19)
+  floor=7877110/10^9 target=7/1000 margin>=877110/10^9
+new h>=.1945 N=13/2 active=2508 skipped=2492 cell=(34,47)
+  floor=7194958/10^9 target=7/1000 margin>=194958/10^9

@@ -44,6 +44,23 @@ the limiting bounds to Betti persistence. Positive-distance competitors
 with $\sigma>s^2/9$ remain outside this test. [Exact arithmetic and finite regressions](j1-localization/README.md#reproduction-and-proof-status)
 are separate from the analytical proofs. No Lean verification is claimed.
 
+### J1 residual annuli and production audit
+
+The [continuation and exact replay](j1-localization/residual/README.md)
+extend the all-density exclusion to $\sigma\le4s^2/29$ with loss
+$.007s^2$. For $h\ge.1945$ the [joint deletion estimate](j1-localization/residual/heavy/README.md)
+reaches $\sigma\le s^2/5$ with loss $.005s^2$.
+Every [complete biclique plus isolates](j1-localization/residual/isolates/README.md)
+has loss at least $s^2/50$. The $.48,.50,.02$ benchmark has limiting
+score below $.043294$, with a [separate perturbation theorem](j1-localization/residual/isolates/STABILITY.md).
+The [moment comparison](j1-localization/residual/moments/README.md)
+retains the pivot variances and excludes a further strip.
+The limiting [small-variance](j1-localization/residual/variance/README.md)
+and [high triple mass](j1-localization/residual/high/README.md)
+thresholds are $5\cdot10^{-9}$ and $.040875$ respectively.
+The positive-distance problem for the remaining intermediate parameters
+is open. All Betti applications above require the full free graph.
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.
