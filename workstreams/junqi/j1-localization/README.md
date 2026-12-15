@@ -21,6 +21,53 @@ variance and high-mass exclusions, and a full-family theorem covering
 the isolate example in the original J1.3 discussion. The global J1
 problem remains open.
 
+## Central research dispatch — J1-20261215-Q-resume-29
+
+Status: DISPATCHED; acknowledgement pending. Owner-authorized priority refinement and re-delivery of the existing three queues, NOT 29 additional tasks. This is a continuation of the successful four-dispatch run acknowledged in [residual/README.md at 18cd3c6](https://github.com/qsc032376-hash/flag-persistence-research/blob/18cd3c609a9630acfd7d282755ed3023301cf5f2/workstreams/junqi/j1-localization/residual/README.md). Active node: LXXVI-J1 only. Researcher: Junqi Sheng. Shared comparison baseline: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6; substantive starting evidence: 18cd3c609a9630acfd7d282755ed3023301cf5f2. The four prior dispatches and H1/H2/L1/L2 were handled in that run; do not repeat them.
+
+### Receive and resume
+
+At the next authorized execution, fetch origin and inspect the latest remote `junqi/low-degree-attachment-rigidity` and this README. Fast-forward the matching clean local branch when safe, as in the prior successful run; preserve dirty or divergent work, and never reset or force-push. Pin actual fetched HEAD and sources. Read the current residual ledger and any newer checkpoints before selecting work. Acknowledge this dispatch ID and the original queue IDs in a normal commit to the existing workstream ledger, recording actual starting HEAD and per-task status. If already executing one of these tasks, acknowledge at a safe checkpoint and continue it rather than restarting. If nothing has been started, begin L3, then L5, then H3. Do actual mathematics and verification, not merely a plan.
+
+### One sequential queue (authoritative order)
+
+1. **L3** — 10 min: residual witness exact arithmetic
+2. **L5** — 10 min: moment penalty double-count and operator check
+3. **H3** — 30 min: attack explicit residual kernel via chronological coupling
+4. **L4** — 10 min: mixed deletion and clock charge audit
+5. **H4** — 30 min: joint residual-domain certificate and local-entry interface
+6. **L6** — 10 min: integration and independent-review packet
+7. **L7** — 10 min: exact high-tail gap
+8. **L8** — 10 min: fixed-annulus finite error
+9. **L9** — 10 min: residual domain geometry
+10. **L10** — 10 min: codegree bounds on the witness
+11. **H5** — 30 min: degree-class chronology via transport
+12. **L11** — 10 min: bipartite boundary sanity
+13. **L12** — 10 min: C5 obstruction to a structural shortcut
+14. **H6** — 30 min: nonbipartite residual structure and exceptional vertices
+15. **L13** — 10 min: radius/log-scale comparison
+16. **H7** — 30 min: strengthen local-entry bridge (J1 -> J2)
+17. **L14** — 10 min: chronology counterexample scope
+18. **L15** — 10 min: finite-to-limit interface audit
+19. **H8** — 30 min: J3/J4 chronology bridge and global separation bottleneck
+20. **L16** — 10 min: final cross-review manifest
+21. **L17** — 10 min: two-pivot consistency regression
+22. **L18** — 10 min: weighted block normalization audit
+23. **H9** — 30 min: multi-pivot consistency and joint moment constraints
+24. **L19** — 10 min: tiny chronology precedence regression
+25. **H10** — 30 min: finite weighted block chronology certificate
+26. **L20** — 10 min: dual certificate sign and feasibility check
+27. **L21** — 10 min: annular cover endpoints
+28. **H11** — 30 min: residual cover audit and final separation interface
+29. **L22** — 10 min: final queue checkpoint and review packet
+
+The full mathematical specifications in the three original dispatch sections below remain authoritative for each task. This index supersedes only conflicting queue-order or start instructions, not mathematical hypotheses or acceptance criteria. Preserve original IDs; reconcile completion evidence against latest ledger before executing each item. Nine heavy tasks at 30 minutes and twenty light tasks at 10 minutes, nominal 470 minutes if all unstarted, not a guarantee or a requirement for one long run. Work one eligible task at a time; preserve partial proof, actual logs and blockers at checkpoints. If a dependency is blocked, record it and proceed to the next eligible task. At each authorized run, fetch again, resume the first unfinished eligible task, and commit substantive checkpoints normally to this branch and PR #9, verifying remote SHA. Do not stop solely because an earlier dispatch was completed. Do not bypass quota or runtime limits; resume when the existing authorized executor is next available. No impersonation, main merge, or force push.
+
+### Acceptance and central deduplication
+
+Record ACK for J1-20261215-Q-resume-29 plus the three original queue IDs (2H4L, 4H10L, 3H6L), actual working HEAD, task status, proof paths, pinned dependencies, actual commands/logs and blockers. Central scheduler must treat this as a re-delivery of H3–H11/L3–L22, not new work, and count no acknowledgement without recipient evidence. Preserve the existing J-series sequential-transition rule: J1 remains OPEN until integrated rigorous proof, dependencies and independent review are verified by central scheduler; only then archive obsolete work and advance to the next verified node. No automatic extra J1 tasks while this queue is active.
+
+
 ## J1.2 · How far can the graph be at fixed moments?
 
 [Uniform localization](LOCALIZATION.md) applies at every density, including
