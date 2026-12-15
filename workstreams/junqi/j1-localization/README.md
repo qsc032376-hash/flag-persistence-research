@@ -197,3 +197,29 @@ Use exact fractions to test H1 moment identities on K_{.48,.50} plus .02 isolate
 
 ### Delivery
 Total target 80 minutes (30+30+10+10); time-box each, save PARTIAL if needed. Record acknowledgement, actual starting HEAD, dependencies, proofs, scripts and actual logs under existing Junqi j1-localization workstream, update PR #9 normally and verify remote SHA. Do not write to Sicheng/Junrui branches, force push, merge main, or mark J1 closed. Preserve original authorship and distinguish independent review from new proof. The owner reports quota exhaustion for Sicheng and Junrui; do not claim their execution or independent acceptance. Youyang remains eligible for independent review. No duplicate dispatch of these four tasks in next regular window.
+
+
+## Central research dispatch — J1-20261215-Q-queue-2H4L
+
+Status: QUEUED / DISPATCHED; acknowledgement pending. Explicit owner authorization after Junqi's substantive commit 18cd3c609a9630acfd7d282755ed3023301cf5f2. Active node LXXVI-J1 only; J2–J4 remain dependent interfaces, not parallel new nodes. Shared historical comparison 7c808e7b14b8a871d38a402dc5da35abd0d16cc6; new pinned working evidence 18cd3c609a9630acfd7d282755ed3023301cf5f2, residual/README.md and its linked proofs. Sicheng and Junrui report quota exhaustion. Preserve all existing work and any running task. Execute sequentially at safe checkpoints, not six simultaneous agents; save partial results at each time cap. Do not repeat the completed relief tasks. Independent external acceptance of the latest commit remains pending.
+
+### H3 — 30 min: attack explicit residual kernel via chronological coupling
+Start with residual/README.md's realizable three-class kernel (.21,.21,.58), cross densities .82,.86, h=12789/62500, sigma=10213539/312500000, V=34818357/7812500000. Derive a valid score upper for this kernel and a quantified neighborhood if feasible, retaining cross-fill clocks, internal activation and row-specific live mass. Fractional density is not binary full support; account for all admissible marked realizations and completions, or explicitly restrict the theorem. Use existing heavy/CLOCKS and rank discount as compatible inputs only. Seek strict gap below B_*; failing that identify an explicit relaxation obstruction and strongest certified partial bound. No assumption C_*=B_*.
+
+### H4 — 30 min: joint residual-domain certificate and local-entry interface
+Use the new necessary region h>.1945, V>5e-9, s^2/5<sigma<.040875, V=h-4h^2-sigma; intersect exact J1.2 edit extrema, H1 strip, moments equations (6),(9)–(11), and valid template tests. Construct a reproducible rational/outward-rounded cell exclusion or analytic reduction that strictly extends the existing coverage on a realizable region, or report explicit unresolved boxes. Take the minimum of alternative score uppers, never add overlapping losses (R3/2 already spent in PR9 variant). Specify fixed-annulus rho and finite corrections; identify interface to J2 local entry and J3/J4 chronology without assuming those nodes closed. Do not claim total cover from samples.
+
+### L3 — 10 min: residual witness exact arithmetic
+Independently recompute h,sigma,V of the three-class kernel with Fraction and neighborhood operator, check the stated necessary inequalities and what follows without knowing exact s. Compare remaining.py log; distinguish realizability from competitive score.
+
+### L4 — 10 min: mixed deletion and clock charge audit
+Inspect residual/heavy/README.md and CLOCKS.md for one concrete boundary (heavy threshold or zero remaining side). Check orientation, normalization, and whether two clock charges pay distinct events; document one verified inequality or a precise suspect step. Do not claim full proof review.
+
+### L5 — 10 min: moment penalty double-count and operator check
+Independently check residual/moments equations (9)–(11), focusing on the spent R3/2 term, Kf<=h, and weighted Cauchy denominator. Supply exact algebra and edge cases h=0 or sigma=0. Flag any missing hypothesis.
+
+### L6 — 10 min: integration and independent-review packet
+Check exact margins of new .005 s^2 at sigma<=s^2/5, variance cutoff 5e-9, and high cutoff .040875 against the recorded logs and B_* enclosure; report actual arithmetic vs replay status. Produce a concise dependency/acceptance table for Sicheng, Junrui, Youyang and Gott1stT0T, including unresolved J1 kernel and J2–J4 interfaces. No repeat of expensive full production replay unless already running.
+
+### Queue and acceptance
+Budget 100 minutes (30+30+10+10+10+10). Suggested sequential order L3, L5, H3, L4, H4, L6; adapt to dependencies but never restart completed work. Record task ID, actual HEAD, exact dependencies, actual elapsed time/commands/logs, PROVED/CONDITIONAL/CERTIFIED/PARTIAL/OPEN separately. Commit own results under existing j1-localization workstream, update PR #9 normally and verify remote SHA. No force push, main merge, edits to other researchers' branches, or claim of independent external review. Next central dispatch must deduplicate this queue. J1 remains OPEN until integrated independently reviewed separation.
