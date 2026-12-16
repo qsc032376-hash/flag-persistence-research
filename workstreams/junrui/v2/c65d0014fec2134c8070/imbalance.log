@@ -1,0 +1,7 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/imbalance.py
+Exit code: 0
+{"cells": 438, "graphs": 438, "strict": 302, "zero_mass_bins": 760}
+biclique_27_72_1 I, coarse, high_degree_excess: 2187/1250000 243/6250000 2673/6250000
+additional_score_credit: 339471/156250000
+PASS exact identities, rational bins, outward cells, empty bins and equality boundaries
+Score implication conditional on comparison (9); full annular separation OPEN

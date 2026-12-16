@@ -1,4 +1,45 @@
-## Latest continuation: independent pivot-penalty audit
+## Latest continuation: retaining the imbalance credit
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `0845f11102ab7c93c43728dcc60d5de41cb7ca54`.
+
+[Theorem O](IMBALANCE.md) proves the exact decomposition
+I=2sigma^2/h+2Q+4R, where Q is the edge-deficit variance integral
+and R is the deficit-weighted excess of the larger endpoint degree
+above one half. It adds rational edge-bin and outward-cell certificates
+for the imbalance term left unused by the preceding pivot-penalty audit.
+O1--O3 are **PROVED**; the explicit score-margin interface O4 is
+**CONDITIONAL** on Junqi's chronological comparison (9). It combines
+with Theorem N in that same comparison, not with a separate endpoint
+loss. No new annular cutoff or full residual coverage is claimed.
+
+Actual replay, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/imbalance.py
+
+[imbalance.log](imbalance.log) records 438 graphs, 438 outward-cell
+checks, 760 empty bins and 302 strict improvements over the coarse
+imbalance bound. The weighted .27/.72/.01 biclique-isolate example
+has exact additional score credit 339471/156250000. This shows strictness
+of the refinement; that family was already excluded upstream.
+Finite regressions are **COMPUTATIONALLY CERTIFIED**; no Lean run.
+
+Reviewed with git show: Junqi's residual index and moments proof at
+`306a1405df5cddce43242954eb6a9088c5011d6f`, Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, and Youyang
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Junqi receives the strengthened same-comparison imbalance certificate.
+Sicheng receives an alternative score upper, to combine by minima.
+Youyang still requires full-free-graph transfer for Betti use.
+
+Prior finite snapshot and pivot proofs/logs were resumed. Successful
+production records, verify_interface.py and interface.log were read
+and preserved without repeating production. Remaining gaps: feasible
+edge-bin coverage and a uniform positive margin on the full residual.
+Next: apply O4 and N jointly to residual cells. General separation is
+**OPEN**. Controller retains ledger, ACK, scheduler, Git and PR work.
+
+## Previous continuation: independent pivot-penalty audit
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `340eb501884bd968615dabc649e1484bb710a311`.

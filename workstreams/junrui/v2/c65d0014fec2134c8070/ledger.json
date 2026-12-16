@@ -6,21 +6,21 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T14:10:44-05:00",
+  "latest_heartbeat": "2026-12-16T14:40:36-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Continued LXXVI-J1, task J1-20261213-18-R, at HEAD 340eb501884bd968615dabc649e1484bb710a311.",
-    "Independently audited Junqi’s moment-penalty formulas (10) and (11), deriving rational certificates for closed parameter cells.",
-    "Saved PIVOT_PENALTY.md, pivot_penalty.py, pivot_penalty.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070. Ledger unchanged; publication remains controller-owned."
+    "Continued LXXVI-J1 task J1-20261213-18-R at HEAD 0845f11102ab7c93c43728dcc60d5de41cb7ca54.",
+    "Proved an exact decomposition strengthening the imbalance credit in Junqi’s pivot comparison.",
+    "Saved IMBALANCE.md, imbalance.py, imbalance.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070. Ledger and prior evidence unchanged; publication remains controller-owned."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
-    "Complete residual-cell coverage and a uniform positive annular score gap remain OPEN.",
+    "Complete feasible residual-cell coverage and uniform positive annular separation remain OPEN.",
     "No new annular cutoff established."
   ],
   "verification_results": [
-    "Exact replay exited 0: 438 triangle-free graphs, 438 operator checks, 3488 rational penalty checks and 3488 outward-cell checks.",
-    "Reproduced the weighted isolate penalty 2254719/664062500 and the balanced zero-penalty case.",
+    "Exact Fraction replay exited 0: 438 triangle-free graphs, 438 outward-cell checks, 760 empty bins and 302 strict improvements over the coarse imbalance bound.",
+    "Weighted .27/.72/.01 biclique-isolate example gives additional comparison credit 339471/156250000.",
     "Preserved successful production and interface evidence without rerunning production.",
     "Reviewed README diff; git diff --check passed."
   ],
@@ -28,12 +28,12 @@
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Apply the rational penalty certificates within comparison (9), retaining its imbalance term.",
-    "Combine alternative score uppers by taking their minimum; do not add their losses."
+    "Apply the imbalance certificate and Theorem N jointly within comparison (9) on residual cells.",
+    "Combine separate endpoint-price and pivot score uppers by taking their minimum."
   ],
   "unresolved_dependencies": [
-    "Score application requires Junqi’s full chronological comparison (9).",
-    "Other updated residual certificates were not independently replayed.",
+    "Score application requires Junqi’s full chronological comparison (9) and its rank/curvature inputs.",
+    "Updated upstream residual certificates were not independently replayed.",
     "Betti application requires full-free-graph transfer."
   ],
   "reopen_revision": null,
@@ -50,8 +50,8 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "340eb501884bd968615dabc649e1484bb710a311",
-  "execution_started_at": "2026-12-16T14:07:02-05:00",
+  "working_head": "0845f11102ab7c93c43728dcc60d5de41cb7ca54",
+  "execution_started_at": "2026-12-16T14:37:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "306a1405df5cddce43242954eb6a9088c5011d6f",
@@ -59,18 +59,20 @@
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "Theorem N defines the retained pivot penalty P and proves P=A W-3T/2+2C U-(2C-1)E(Xz), for every finite triangle-free original graph.",
-    "For C>1/2, b>0, T<=Tbar and U<=Ubar: P>=A W-(3/2+b)Tbar+min(0,2C-(2C-1)^2/(4b))Ubar.",
-    "For h>0 and r>0: P>=(lambda W+2sigma^2)^2/([h+lambda^2 W+lambda(r h+W/r)]/A+W/(2C)), where lambda=(2C+1)/(4C), A=1/2+2C lambda^2 and W=sigma(h-sigma)."
+    "For triangle-free originals with unordered edge mass h>0, edge deficit d=1-f(u)-f(v), sigma=integral_edges d and I=E[D|1-2f|], exactly I=2sigma^2/h+2Q+4R, where Q=integral_edges(d-sigma/h)^2 and R=integral_edges d(max(f(u),f(v))-1/2)_+.",
+    "For edge bins with masses H_j, deficit integrals S_j and certified excess-degree lower bounds a_j>=0, I>=sum_j[2S_j^2/H_j+4a_jS_j], with zero contribution from empty bins.",
+    "For rational t_j>=0, S_j>=Slo_j>=0 and H_j<=Hhi_j, I>=max(0,sum_j[4(t_j+a_j)Slo_j-2t_j^2Hhi_j])."
   ],
-  "counterexamples": [],
+  "counterexamples": [
+    "The .27/.72/.01 biclique-isolate template disproves sharpness of I>=2sigma^2/h at that fixed template. It is already excluded upstream and is not a counterexample to the extremal conjecture."
+  ],
   "team_interfaces": {
-    "Junqi": "Independent confirmation of penalty formulas (10)/(11), with rational outward-cell certificates.",
-    "Sicheng": "Receives an alternative sufficient score test; its penalties cannot be added to endpoint-price losses.",
-    "Youyang": "Any Betti consequence still requires the full-free-graph transfer."
+    "Junqi": "Receives exact imbalance decomposition and rational cell certificates for comparison (9), compatible with Theorem N’s pivot penalty.",
+    "Sicheng": "Receives an alternative score test; no additional debit against the separate paired endpoint upper is justified.",
+    "Youyang": "Any Betti consequence still requires full-free-graph transfer."
   },
-  "proof_status": "Theorem N PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL on the upstream comparison. Residual separation OPEN. No Lean verification or node closure.",
-  "pending": null,
+  "proof_status": "Theorem O decomposition and bin certificates PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. Residual separation OPEN. No Lean verification or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/da8caa2c33f20657e8d1871c9a5506a9e3857022",
-  "verified_report_sha": "340eb501884bd968615dabc649e1484bb710a311"
+  "verified_report_sha": "0845f11102ab7c93c43728dcc60d5de41cb7ca54"
 }
