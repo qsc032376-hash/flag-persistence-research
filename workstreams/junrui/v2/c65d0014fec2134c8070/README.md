@@ -1,4 +1,38 @@
-## Latest continuation: exact coupled corner certificate
+## Latest continuation: variance-constrained corner certificate
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `06b88d19b6e43df0d9cb87819436f8d2d4877ee7`.
+
+[Theorem Q](FEASIBLE_CORNER.md) completes the interrupted
+`feasible_corner.py` work. It proves the exact minimum of Theorem P's
+coupled term on a closed box constrained by `V=h-4h^2-sigma`, with
+an exact emptiness criterion and rational enclosures for irrational
+boundary roots. All equality faces are retained. The scalar theorem is
+**PROVED** and its score interface is **CONDITIONAL** on comparison (9).
+
+Actual replay (exit 0):
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/feasible_corner.py
+
+[feasible_corner.log](feasible_corner.log) records 1,000 boxes, 829 empty
+boxes, 516 feasible-point checks, 45 root cells, 113 strict improvements,
+and equality/singleton tests. These are exact rational regressions,
+**COMPUTATIONALLY CERTIFIED**, not a graph-realizable residual cover.
+
+Junqi receives the constrained corner in the same comparison as the
+pivot penalty and imbalance excess. Sicheng receives a separate score
+test to combine with the endpoint upper by minimum. Youyang's Betti
+application still requires full-free-graph transfer. Actual pinned
+commits and paths reviewed via git show are listed in the proof.
+Prior proofs and successful production/interface evidence were read
+and preserved; no production replay was repeated.
+
+Remaining gap: cover the residual annulus with simultaneous certified
+edit, pivot and excess bounds giving a uniformly positive margin.
+No new cutoff, conjecture counterexample, Lean verification or node
+closure is claimed. Ledger and all publication remain controller-owned.
+
+## Previous continuation: exact coupled corner certificate
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `fbde77ea5e0fb63ecc2f68437de6d8f7222dd75c`.
