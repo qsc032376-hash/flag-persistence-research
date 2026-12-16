@@ -1,4 +1,46 @@
-## Latest continuation: retaining the imbalance credit
+## Latest continuation: exact coupled corner certificate
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `fbde77ea5e0fb63ecc2f68437de6d8f7222dd75c`.
+
+[Theorem P](CORNER.md) proves that the coupled density/triple-mass
+portion of comparison (9), including the coarse imbalance credit,
+attains its exact minimum at (hl,sigma_upper) on every closed cell
+inside [.1945,.25] x [0,.040900]. Two exact global derivative bounds
+prove the continuum statement, including all boundary faces. This
+improves separate signed-term interval bounds and requires no added
+subdivision. The scalar theorem is **PROVED**; its score application
+is **CONDITIONAL** on Junqi's complete comparison (9).
+
+Actual replay (exit 0):
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/corner.py
+
+[corner.log](corner.log) records 800 closed cells, 7,200 exact rational
+point/identity checks and 800 strict improvements over separate
+endpoint bounds. These are **COMPUTATIONALLY CERTIFIED** regressions,
+not feasible residual coverage. No new cutoff or counterexample.
+
+The score interface retains N's pivot penalty and O's imbalance excess
+in the same comparison. An I lower bound cannot be added as an excess
+without subtracting the coarse credit; the note gives a safe conversion.
+Sicheng's endpoint upper remains a separate test combined by minimum.
+Youyang's Betti use still requires full-free-graph transfer.
+
+Reviewed via git show: Junqi moments proof at
+`306a1405df5cddce43242954eb6a9088c5011d6f`, Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Youyang
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Prior finite snapshot, pivot and imbalance proofs/logs were resumed;
+successful production and interface evidence was read and preserved.
+
+Remaining gap: simultaneous feasible residual-cell coverage with a
+uniform positive score margin. Next: use certified m, pivot-penalty
+and imbalance-excess bounds in P, retaining nonpositive cells as open.
+No new production run or Lean verification. Controller retains ACK,
+ledger, scheduling, Git and PR publication. J1 remains **OPEN**.
+
+## Previous continuation: retaining the imbalance credit
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `0845f11102ab7c93c43728dcc60d5de41cb7ca54`.
