@@ -1,4 +1,52 @@
-## Latest continuation: incidence dual, interrupted draft completed
+## Latest continuation: induced-subset constraints
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `1cd8c50315b23b632c9daae166fc60e8b353e970`.
+Resumed prior finite snapshot and incidence-dual proofs and logs. Read
+successful production.log, verify_interface.py and interface.log and
+preserved them without repeating production.
+
+[Theorem M](SUBSET_CAPS.md) adds induced-subset triangle-free capacities
+to Theorem L's degree-bin dual. A self-contained edge-count proof gives
+the exact finite capacity 2 floor(m_S^2/4)/n^2, an extended hinge dual,
+and the structural rejection test 2d_S-2h<=p_S^2/2. These statements
+are **PROVED** analytically. They apply to arbitrary subsets of bins,
+including overlapping subsets and equality faces.
+
+An explicit 100-vertex histogram passes L's incidence constraints but
+cannot be triangle-free. Its ordered induced-edge excess is 27/1000;
+an enclosing cell is excluded with margin 44199/2000000. This is a
+**COUNTEREXAMPLE** to sufficiency of those relaxed constraints, not a
+graph-conjecture counterexample or an annular score exclusion. Its
+sigma proxy must not be confused with actual one-edge triple mass.
+
+Actual replay, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/subset_caps.py
+
+[subset_caps.log](subset_caps.log) records 438 triangle-free graphs,
+13,136 subset capacities and 13,136 exact rational dual checks, plus
+the explicit histogram and outward cell margin. These are
+**COMPUTATIONALLY CERTIFIED** regressions, not a complete cover.
+
+Reviewed using git show: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`; Junqi residual README at
+`306a1405df5cddce43242954eb6a9088c5011d6f`; Youyang BETTI_LOCAL_ENTRY.md
+at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Sicheng receives subset cuts and hinge duals for pairing with valid
+live caps. Junqi's updated residual exclusions remain conditional here
+on his inputs and unreplayed certificates. Youyang's Betti application
+still needs full-free-graph transfer. M itself needs only elementary
+graph counting; score use needs the existing L/K/J and live-cap interfaces.
+
+Complete structural and chronological coverage with a uniform positive
+score margin remains **OPEN**. Next: select subset cuts on residual
+degree cells and certify rational duals with the paired caps. No new
+annular cutoff, Lean verification, global equality or node closure.
+All writes are within this output folder. Controller retains ACK,
+ledger, scheduling, Git commits, push and PR publication.
+
+## Previous continuation: incidence dual, interrupted draft completed
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `7127342f9c3b235a076ce00216e5168080e939b3`.

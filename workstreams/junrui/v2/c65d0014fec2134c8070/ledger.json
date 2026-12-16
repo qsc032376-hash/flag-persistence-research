@@ -6,34 +6,34 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T13:09:53-05:00",
+  "latest_heartbeat": "2026-12-16T13:40:25-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Resumed and completed the interrupted degree-bin incidence dual proof for LXXVI-J1, task J1-20261213-18-R.",
-    "Saved proof, exact verifier, replay log and updated README under workstreams/junrui/v2/c65d0014fec2134c8070.",
-    "Working HEAD: 7127342f9c3b235a076ce00216e5168080e939b3. Ledger and successful production logs preserved. Publication remains controller-owned."
+    "Extended the degree-bin incidence dual with induced-subset triangle-free capacities.",
+    "Saved SUBSET_CAPS.md, subset_caps.py, subset_caps.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070.",
+    "Working HEAD: 1cd8c50315b23b632c9daae166fc60e8b353e970. Publication remains controller-owned; ledger unchanged."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
-    "No complete structural and chronological cell cover yielding a uniform positive score gap.",
-    "Residual annular separation remains OPEN."
+    "Complete structural and chronological coverage with a uniform positive score margin remains open.",
+    "No new annular cutoff or residual-annulus separation was established."
   ],
   "verification_results": [
-    "edge_bin_dual.py exited 0: 75 graphs, 580 thresholds, 1740 dual checks, 580 uncertain cells and eight blow-ups, using exact rational arithmetic.",
-    "Corrected uncertain-cell forbidden-pair tests to use lower degree endpoints throughout the cell.",
+    "Exact replay passed: 438 triangle-free graphs, 13,136 subset capacities and 13,136 dual checks.",
+    "Verified explicit histogram obstruction and outward cell exclusion margin 44199/2000000.",
     "Reviewed README diff; git diff --check passed.",
-    "Read existing successful production and interface evidence without repeating production."
+    "Read and preserved successful production and interface evidence without repeating production."
   ],
   "result_commit_sha": "9ae8bcbf2bbd302fe69af22868dbb7cc5010d1f3",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Combine rational degree-bin incidence duals with paired live caps over complete residual cells.",
-    "Subject to accepting Junqi's updated inputs, target h>0.1945, V>5e-9 and s^2/5<sigma<0.040875 outside additional exclusions."
+    "Apply induced-subset rejection tests to residual degree cells.",
+    "Combine feasible rational subset duals with paired live caps and certify complete coverage."
   ],
   "unresolved_dependencies": [
-    "Score application requires valid live caps and established F/G/J interfaces.",
-    "Junqi's updated residual exclusions were inspected but their new certificates were not independently replayed here.",
+    "Score application requires established L/K/J interfaces and valid paired live caps.",
+    "Junqi's updated residual certificates were inspected but not independently replayed.",
     "Betti applications require full-free-graph transfer."
   ],
   "reopen_revision": null,
@@ -50,29 +50,29 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "7127342f9c3b235a076ce00216e5168080e939b3",
-  "execution_started_at": "2026-12-16T13:07:02-05:00",
+  "working_head": "1cd8c50315b23b632c9daae166fc60e8b353e970",
+  "execution_started_at": "2026-12-16T13:37:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "994566d1b464eaa609271013f488902e7e8933c7",
     "306a1405df5cddce43242954eb6a9088c5011d6f",
-    "0c788e7e369cdb475ad8b028ff87815ef468a3a8",
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For a simple graph, let d_a be degree mass in vertex bin a, C_ab its ordered-pair capacity including diagonal subtraction, and c_ab=(r+2h-(u_a+u_b)/2)_+. Any symmetric z_ab>=0 and y_a satisfying y_a+y_b-z_ab<=c_ab on positive-capacity pairs give Eminus=max(0,(2hr-V)_+,2 sum y_a d_a-sum z_ab C_ab). The nonedge hinge satisfies P(r)<=Q(r)-D(r)/n-Eminus.",
-    "For nonincreasing score weights b_j, hinge-upper improvements Delta_j reduce the J/K score upper by sum (b_j-b_(j+1))*Delta_j."
+    "For a simple triangle-free graph on n vertices, every union S of degree bins containing m_S vertices satisfies sum_{a,b in S} t_ab <= 2 floor(m_S^2/4)/n^2.",
+    "If gamma_S,z_ab>=0 and y_a+y_b-z_ab-sum_{S containing a,b} gamma_S<=c_ab, then the original-edge hinge is at least 2 sum_a y_a d_a-sum_ab z_ab C_ab-sum_S gamma_S M_S.",
+    "Every such subset satisfies 2d_S-2h<=p_S^2/2. Therefore a cell is impossible if 2dlo_S-2hhi>pplus_S^2/2."
   ],
   "counterexamples": [
-    "K2 disjoint union K(1,3), and every uniform blow-up, has edge-hinge correction 1/324 at threshold zero while Jensen gives zero. Thus Jensen subtraction is not always sharp at fixed degree histogram. This example lies outside the assigned residual density domain."
+    "The histogram with 90 degree-48 vertices and 10 isolates passes the previous incidence capacities and endpoint degree-sum test, but violates the induced-subset capacity by 27/1000. Its cyclic graph realization contains triangles. This disproves sufficiency of those relaxed constraints, not the persistence conjecture."
   ],
   "team_interfaces": {
-    "Sicheng": "Receives incidence dual certificates for integration with paired live caps; complete cell coverage remains necessary.",
-    "Junqi": "The new dual needs no rank or curvature input. Updated residual cutoffs are recorded conditionally, without duplicating earlier strip work.",
-    "Youyang": "Any resulting designated-score gap requires full-free-graph transfer for Betti conclusions."
+    "Sicheng": "Receives subset-capacity duals and structural rejection tests for integration with paired live caps.",
+    "Junqi": "Updated residual exclusions guide integration conditionally; separate score losses must not be added.",
+    "Youyang": "Any resulting designated-score gap needs full-free-graph transfer for Betti conclusions."
   },
-  "proof_status": "Theorem L PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. No new annular exclusion, Lean verification, global equality or node closure.",
-  "pending": null,
+  "proof_status": "Theorem M PROVED analytically; exact finite regressions COMPUTATIONALLY CERTIFIED. Residual annular separation OPEN. No Lean verification or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/9ae8bcbf2bbd302fe69af22868dbb7cc5010d1f3",
-  "verified_report_sha": "7127342f9c3b235a076ce00216e5168080e939b3"
+  "verified_report_sha": "1cd8c50315b23b632c9daae166fc60e8b353e970"
 }
