@@ -1,4 +1,65 @@
-## Latest continuation: degree histogram certificate, interrupted work resumed
+## Latest continuation: incidence dual, interrupted draft completed
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `7127342f9c3b235a076ce00216e5168080e939b3`.
+Resumed the existing untracked EDGE_BIN_DUAL.md and edge_bin_dual.py.
+Read previous-folder finite snapshot proofs/logs, current J/K proofs,
+successful production.log, verify_interface.py and interface.log.
+Preserved completed production evidence without rerunning it.
+
+[Theorem L](EDGE_BIN_DUAL.md) is **PROVED** by weak duality: original-edge
+degree-bin incidence capacities give a lower bound on the edge hinge,
+which strengthens the nonedge hinge upper used in J/K. The exact
+capacity includes the diagonal correction. Forbidden bin pairs use a
+strict degree-sum test only for triangle-free graphs. The uncertain-cell
+checker now applies that test to lower endpoints throughout the cell,
+rather than inheriting the exact central graph's zero capacity.
+
+The K2 disjoint union K(1,3) example and all its uniform blow-ups improve
+the Jensen edge-hinge subtraction by exactly 1/324 at threshold zero.
+This disproves sharpness of that subtraction at fixed degree histogram;
+it is outside the residual density domain and gives no new annular gap.
+For nonincreasing score weights b_j, hinge improvements Delta_j improve
+the J/K upper by sum (b_j-b_(j+1))*Delta_j. Complete structural and
+chronological coverage with a uniform positive margin is still required.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/edge_bin_dual.py
+
+[edge_bin_dual.log](edge_bin_dual.log) records 75 graphs, 580 thresholds,
+1,740 dual checks, 580 uncertain cells and eight blow-up checks, all
+with exact Fraction arithmetic. These are **COMPUTATIONALLY CERTIFIED**
+regressions, not a residual cover or a Lean proof.
+
+Team commits actually inspected with git show: Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`; Youyang BETTI_LOCAL_ENTRY.md at
+`8062abac0d911696285a2959bd60bb2aff13e2d5`; Junqi ANNULI.md at
+`0c788e7e369cdb475ad8b028ff87815ef468a3a8` and residual README, heavy and
+high proof text at `306a1405df5cddce43242954eb6a9088c5011d6f`.
+
+**Updated integration context.** Junqi's current residual index reports
+sigma<=s^2/5 at h>=.1945 with loss .005s^2, the high cutoff .040875
+with loss >2e-7, and variance exclusion through 5e-9. These supersede
+the older residual description below when their dependencies are accepted.
+Their new production and full heavy-deletion certificates were NOT
+independently replayed here. Conditional on those inputs, the remaining
+candidate region is h>.1945, V>5e-9, s^2/5<sigma<.040875, outside the
+additional exclusions in Junqi's index. Losses from separate tests must
+not be added. No claim of independent verification of all these inputs.
+
+Sicheng receives L's rational incidence dual for pairing with valid live
+caps and the J/K score interface. Junqi receives an additional degree-bin
+constraint that needs no rank or curvature theorem; its integration
+should target the updated residual rather than repeat the older strip.
+Youyang still needs the full-free-graph transfer for any Betti use.
+Theorem L uses only elementary graph incidence and K's pair partition;
+score use additionally requires F/G/J and valid live caps. Global
+separation remains **OPEN**. Next: certify degree-mass cells and duals
+jointly with paired caps on the updated residual. No node closure.
+Controller retains ledger, ACK, scheduler, Git and PR publication.
+
+## Previous continuation: degree histogram certificate, interrupted work resumed
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `ae80a4d4a208d4c4fe6cf04cfb7fa4ada0dc6e5a`.

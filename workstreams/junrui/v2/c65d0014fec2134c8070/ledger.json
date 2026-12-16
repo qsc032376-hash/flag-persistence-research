@@ -6,34 +6,34 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-14T08:09:32-05:00",
+  "latest_heartbeat": "2026-12-16T13:09:45-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Continued LXXVI-J1 task J1-20261213-18-R at HEAD ae80a4d4a208d4c4fe6cf04cfb7fa4ada0dc6e5a.",
-    "Completed the interrupted degree-histogram proof and verification. Saved results and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070.",
-    "Preserved successful production logs and ledger.json. Publication remains controller-owned."
+    "Resumed and completed the interrupted degree-bin incidence dual proof for LXXVI-J1, task J1-20261213-18-R.",
+    "Saved proof, exact verifier, replay log and updated README under workstreams/junrui/v2/c65d0014fec2134c8070.",
+    "Working HEAD: 7127342f9c3b235a076ce00216e5168080e939b3. Ledger and successful production logs preserved. Publication remains controller-owned."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
-    "Uniform separation on 5s^2/44<sigma<40899/1000000 under the assigned h,V restrictions remains OPEN.",
-    "No complete degree-histogram and chronological-cell cover with a positive score margin."
+    "No complete structural and chronological cell cover yielding a uniform positive score gap.",
+    "Residual annular separation remains OPEN."
   ],
   "verification_results": [
-    "degree_histogram.py exited 0: 1094 graphs, 11922 threshold/histogram checks, 1544 equality checks using exact rational arithmetic.",
-    "Corrected the draft's K(2,3) example after an assertion failure: I=12/625, not 24/625. Documented the failure and correction.",
-    "Reviewed README diff; tracked and new-file whitespace checks reported no whitespace errors.",
-    "Read successful pinned production and interface evidence without repeating production."
+    "edge_bin_dual.py exited 0: 75 graphs, 580 thresholds, 1740 dual checks, 580 uncertain cells and eight blow-ups, using exact rational arithmetic.",
+    "Corrected uncertain-cell forbidden-pair tests to use lower degree endpoints throughout the cell.",
+    "Reviewed README diff; git diff --check passed.",
+    "Read existing successful production and interface evidence without repeating production."
   ],
   "result_commit_sha": "f3e8eba5f2b4fa1c7b3e91855ad627e609e4a393",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Certify degree-bin masses throughout residual structural cells.",
-    "Combine Theorem K's threshold bounds with paired live caps and certify complete trajectory coverage."
+    "Combine rational degree-bin incidence duals with paired live caps over complete residual cells.",
+    "Subject to accepting Junqi's updated inputs, target h>0.1945, V>5e-9 and s^2/5<sigma<0.040875 outside additional exclusions."
   ],
   "unresolved_dependencies": [
-    "Score application requires valid live caps and the established F/G/J interfaces.",
-    "Existing annular exclusions retain their upstream analytical dependencies.",
+    "Score application requires valid live caps and established F/G/J interfaces.",
+    "Junqi's updated residual exclusions were inspected but their new certificates were not independently replayed here.",
     "Betti applications require full-free-graph transfer."
   ],
   "reopen_revision": null,
@@ -45,31 +45,34 @@
   "previous_folder": "workstreams/junrui/v2/f3259de3fbd3ba5fd009",
   "comparison_only": true,
   "upstream_revisions": {
-    "junqi/low-degree-attachment-rigidity": "0c788e7e369cdb475ad8b028ff87815ef468a3a8",
+    "junqi/low-degree-attachment-rigidity": "306a1405df5cddce43242954eb6a9088c5011d6f",
     "sicheng/lxxvi-j1": "994566d1b464eaa609271013f488902e7e8933c7",
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "ae80a4d4a208d4c4fe6cf04cfb7fa4ada0dc6e5a",
-  "execution_started_at": "2026-12-14T08:07:01-05:00",
+  "working_head": "7127342f9c3b235a076ce00216e5168080e939b3",
+  "execution_started_at": "2026-12-16T13:07:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "994566d1b464eaa609271013f488902e7e8933c7",
+    "306a1405df5cddce43242954eb6a9088c5011d6f",
     "0c788e7e369cdb475ad8b028ff87815ef468a3a8",
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For any simple graph on n>=2 vertices with h>0, set X=deg/n-2h and V=E[X^2]. Let nu assign mass 2/n^2 to (X(u)+X(v))/2 on each unordered nonedge. For every real r, writing phi_r(x)=(r-x)_+, P=integral phi_r dnu, Q=E_uv phi_r((X(u)+X(v))/2), D=E_v phi_r(X(v)), and I=E_v[(1-1/n-deg(v)/n)phi_r(X(v))], one has 0<=P<=min(Q-D/n-(2hr-V)_+,I).",
-    "Exact degree-bin masses with outward centered-degree endpoints give rational upper bounds on P. Substituting these into Theorem J yields a sufficient score-gap certificate when valid live caps and complete cell coverage are supplied."
+    "For a simple graph, let d_a be degree mass in vertex bin a, C_ab its ordered-pair capacity including diagonal subtraction, and c_ab=(r+2h-(u_a+u_b)/2)_+. Any symmetric z_ab>=0 and y_a satisfying y_a+y_b-z_ab<=c_ab on positive-capacity pairs give Eminus=max(0,(2hr-V)_+,2 sum y_a d_a-sum z_ab C_ab). The nonedge hinge satisfies P(r)<=Q(r)-D(r)/n-Eminus.",
+    "For nonincreasing score weights b_j, hinge-upper improvements Delta_j reduce the J/K score upper by sum (b_j-b_(j+1))*Delta_j."
   ],
-  "counterexamples": [],
+  "counterexamples": [
+    "K2 disjoint union K(1,3), and every uniform blow-up, has edge-hinge correction 1/324 at threshold zero while Jensen gives zero. Thus Jensen subtraction is not always sharp at fixed degree histogram. This example lies outside the assigned residual density domain."
+  ],
   "team_interfaces": {
-    "Sicheng": "Receives degree-only threshold certificates K2/K3 for integration with paired endpoint caps; complete omission-bin and trajectory coverage remain necessary.",
-    "Junqi": "Pinned s^2/9 exclusion and the separate prior 5s^2/44 extension remain unchanged.",
-    "Youyang": "Any resulting designated-lifetime gap requires full-free-graph transfer for Betti applications."
+    "Sicheng": "Receives incidence dual certificates for integration with paired live caps; complete cell coverage remains necessary.",
+    "Junqi": "The new dual needs no rank or curvature input. Updated residual cutoffs are recorded conditionally, without duplicating earlier strip work.",
+    "Youyang": "Any resulting designated-score gap requires full-free-graph transfer for Betti conclusions."
   },
-  "proof_status": "Theorem K PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. Residual annulus OPEN; no global equality or node closure claimed.",
-  "pending": null,
+  "proof_status": "Theorem L PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED. No new annular exclusion, Lean verification, global equality or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/f3e8eba5f2b4fa1c7b3e91855ad627e609e4a393",
-  "verified_report_sha": "ae80a4d4a208d4c4fe6cf04cfb7fa4ada0dc6e5a"
+  "verified_report_sha": "7127342f9c3b235a076ce00216e5168080e939b3"
 }
