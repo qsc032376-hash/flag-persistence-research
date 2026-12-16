@@ -1,0 +1,10 @@
+PASS shared-mark obstruction at u=2 and u=3
+PASS reversed endpoint order violates the signed comparison
+marked graphs 1 1
+marked graphs 2 3
+marked graphs 3 20
+marked graphs 4 284
+marked graphs 5 8071
+focus 14 17 0 0 0 0 0 w 112/26875 u 147841281/2029244750 R 980029/8685000 p 133/250 D 2219/250000
+focus 15 16 0 0 0 0 0 w 113/21300 u 1669878125/37874587354 R 91331279/456875000 p 51/100 D 49/5000
+focus 15 16 0 0 1 0 0 w 7/10525 u 595577385/11341018687 R 27038947/151350000 p 1001/2000 D 49743827/3153125000

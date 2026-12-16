@@ -1,0 +1,16 @@
+REPLAY e6-next
+REPLAY levels
+REPLAY tail
+REPLAY regression
+focused upper 44946420793777187/1000000000000000000 rows [1, 2, 3]
+focused improved 3
+focused STRICT 0 []
+focused STRUCTURAL 0 []
+focused OPEN 3 [1, 2, 3]
+global upper 11244256319404501/250000000000000000 rows [66]
+global improved 68
+global STRICT 15 [1, 2, 3, 15, 30, 33, 34, 35, 36, 44, 63, 64, 65, 71, 74]
+minimum STRICT margin 144710089126321/6250000000000000000
+global STRUCTURAL 9 [6, 9, 12, 20, 45, 46, 47, 51, 68]
+global OPEN 52 [4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 37, 38, 39, 40, 41, 42, 43, 48, 49, 50, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 66, 67, 69, 70, 72, 73, 75, 76]
+PASS partial certificates. Macro separation OPEN. Global closure OPEN.

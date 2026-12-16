@@ -33,6 +33,8 @@ The [E6 follow-up](e6-final/README.md) replays the canonical cover and gives [on
 
 The [next E6 certificate](e6-next/README.md) supersedes those counts and bounds. It adds all-order exclusions for global rows 1–3 and 15. The resulting [ledger](e6-next/ledger.csv) has seven strict score rows, nine structural exclusions on the residual domain and 60 open global rows. The unrestricted limiting upper is $.045267823866514259$. The common upper on the three focused rows is $.045237348793137020$. All three remain open. The [residual file](e6-next/open.csv) separates actual prefixes from the bounds that are still too high. Macroscopic separation remains unproved.
 
+The [degree history certificate](e6-chain/README.md) improves the unrestricted limiting upper to $.044977025277618004$ and the focused upper to $.044946420793777187$. It follows each original across time and adds eight strict global rows (30, 33–36 and 63–65). The [current ledger](e6-chain/ledger.csv) has 15 strict score rows, nine structural exclusions on the residual domain and [52 open rows](e6-chain/open.csv). Row 66 alone gives the largest upper. All three focused rows and macroscopic separation remain open.
+
 ## J1 prescribed edit and annuli
 
 [PR 18 §§2–3 follow-up](j1-localization/README.md) gives the exact minimum
