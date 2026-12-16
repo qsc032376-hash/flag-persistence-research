@@ -31,6 +31,8 @@ The [E5 and E6 update](E5_E6.md) proves a strict lifetime gap throughout the rel
 
 The [E6 follow-up](e6-final/README.md) replays the canonical cover and gives [one rational upper per row](e6-final/ledger.csv). Of 76 global rows, nine fail the structural tests above the density gate, rows 44, 71 and 74 have strict all-order score bounds, and 64 remain open. All three focused rows remain open. The [uniform asymptotic upper](e6-final/envelope/README.md) is $0.045349832739459363$. The [labelled regressions](e6-final/labelled/README.md) reject both spurious histories. The independent arithmetic and potential replay does not certify global separation or Lean formalization.
 
+The [next E6 certificate](e6-next/README.md) supersedes those counts and bounds. It adds all-order exclusions for global rows 1–3 and 15. The resulting [ledger](e6-next/ledger.csv) has seven strict score rows, nine structural exclusions on the residual domain and 60 open global rows. The unrestricted limiting upper is $.045267823866514259$. The common upper on the three focused rows is $.045237348793137020$. All three remain open. The [residual file](e6-next/open.csv) separates actual prefixes from the bounds that are still too high. Macroscopic separation remains unproved.
+
 ## J1 prescribed edit and annuli
 
 [PR 18 §§2–3 follow-up](j1-localization/README.md) gives the exact minimum

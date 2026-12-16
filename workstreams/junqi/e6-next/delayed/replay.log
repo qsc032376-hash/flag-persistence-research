@@ -1,0 +1,14 @@
+h 2401/10000 sigma 237699/31250000 M 3/25 deletion allowance 1/1000
+14 17 0 0 0 0 0 w 16/1875 u 3853369/55389150 R 3574613/29445000
+  p 133/250 canonical D 2219/250000 unfilled 2219/250000
+  cap lower bounds after deletions 886292/3916185 119/468
+  forced missing rectangle area at least 13447/15000000
+15 16 0 0 0 0 0 w 113/10300 u 95440805/2242273261 R 22967937/109225000
+  p 51/100 canonical D 49/5000 unfilled 49/5000
+  cap lower bounds after deletions 11429356/27852375 17/70
+  forced missing rectangle area at least 122213/103000000
+15 16 0 0 1 0 0 w 7/5025 u 195500045/3737871799 R 168673991/937950000
+  p 1001/2000 canonical D 47357499/3006250000 unfilled 19/2000
+  cap lower bounds after deletions 167736041/450216000 119/520
+  forced missing rectangle area at least 9401/201000000
+PASS input cells and cap obstructions only. No score conclusion.
