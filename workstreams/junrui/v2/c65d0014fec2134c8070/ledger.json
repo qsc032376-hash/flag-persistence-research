@@ -6,7 +6,7 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T18:09:49-05:00",
+  "latest_heartbeat": "2026-12-16T18:09:58-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
     "Continued LXXVI-J1 / J1-20261213-18-R at HEAD 06b88d19b6e43df0d9cb87819436f8d2d4877ee7.",
@@ -24,7 +24,7 @@
     "Read and preserved successful production.log, verify_interface.py and interface.log; no production replay repeated.",
     "Reviewed README diff; git diff --check passed."
   ],
-  "result_commit_sha": "b34b655f22cc6f55169de46c2d16f357d68afa3f",
+  "result_commit_sha": "25c2833fc2871f8a89935ff5fa3de7257f971d9a",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
@@ -69,7 +69,7 @@
     "Youyang": "Betti consequences remain conditional on full-free-graph transfer; no general local-entry conclusion."
   },
   "proof_status": "Scalar theorem PROVED; rational regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. Residual separation OPEN. No Lean verification, publication action or node closure.",
-  "pending": "PARTIAL",
-  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/b34b655f22cc6f55169de46c2d16f357d68afa3f",
+  "pending": null,
+  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/25c2833fc2871f8a89935ff5fa3de7257f971d9a",
   "verified_report_sha": "06b88d19b6e43df0d9cb87819436f8d2d4877ee7"
 }
