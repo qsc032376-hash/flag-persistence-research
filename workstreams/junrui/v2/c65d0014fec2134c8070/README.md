@@ -1,4 +1,47 @@
-## Latest continuation: induced-subset constraints
+## Latest continuation: independent pivot-penalty audit
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `340eb501884bd968615dabc649e1484bb710a311`.
+Resumed the previous proofs/logs and existing subset-capacity work.
+Read successful production.log, verify_interface.py and interface.log;
+preserved them without repeating completed production.
+
+[Theorem N](PIVOT_PENALTY.md) independently verifies the algebra,
+covariance minimization and neighborhood-operator argument behind
+Junqi's moment-penalty formulas (10) and (11). It provides rational
+Young-inequality certificates and conservative parameter-cell versions,
+including zero-variance boundaries. These are **PROVED** analytically;
+their score application is **CONDITIONAL** on Junqi's complete
+chronological comparison (9). No new annular cutoff is claimed.
+
+Actual replay, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/pivot_penalty.py
+
+[pivot_penalty.log](pivot_penalty.log) records 438 triangle-free graphs,
+438 operator checks, 3,488 rational penalty checks and 3,488 outward
+cell checks, plus exact weighted isolate and zero-penalty examples.
+These are **COMPUTATIONALLY CERTIFIED** regressions. No counterexample,
+full residual cover or Lean verification was obtained.
+
+Reviewed using git show: Junqi's residual index and moments proof at
+`306a1405df5cddce43242954eb6a9088c5011d6f`; Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`; Youyang BETTI_LOCAL_ENTRY.md
+at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Junqi receives independent confirmation and rational cell certificates;
+Sicheng receives an alternative score-gap test, whose penalties must
+not be added to the separate endpoint-price upper. Youyang still
+requires full-free-graph transfer. The newer team residual cutoffs
+remain conditional here on the other upstream proofs and certificates.
+
+Remaining work: apply the certified penalty bounds inside the complete
+comparison on residual cells and prove uniform positive loss. Full
+structural/chronological coverage and annular separation remain **OPEN**.
+Next: retain the same comparison's imbalance term while checking
+closed cells; take minima of alternative score uppers. Controller
+retains ACK, ledger, scheduling, Git commits, push and PR publication.
+
+## Previous continuation: induced-subset constraints
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `1cd8c50315b23b632c9daae166fc60e8b353e970`.

@@ -6,35 +6,35 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T13:40:32-05:00",
+  "latest_heartbeat": "2026-12-16T14:10:36-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Extended the degree-bin incidence dual with induced-subset triangle-free capacities.",
-    "Saved SUBSET_CAPS.md, subset_caps.py, subset_caps.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070.",
-    "Working HEAD: 1cd8c50315b23b632c9daae166fc60e8b353e970. Publication remains controller-owned; ledger unchanged."
+    "Continued LXXVI-J1, task J1-20261213-18-R, at HEAD 340eb501884bd968615dabc649e1484bb710a311.",
+    "Independently audited Junqi’s moment-penalty formulas (10) and (11), deriving rational certificates for closed parameter cells.",
+    "Saved PIVOT_PENALTY.md, pivot_penalty.py, pivot_penalty.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070. Ledger unchanged; publication remains controller-owned."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
-    "Complete structural and chronological coverage with a uniform positive score margin remains open.",
-    "No new annular cutoff or residual-annulus separation was established."
+    "Complete residual-cell coverage and a uniform positive annular score gap remain OPEN.",
+    "No new annular cutoff established."
   ],
   "verification_results": [
-    "Exact replay passed: 438 triangle-free graphs, 13,136 subset capacities and 13,136 dual checks.",
-    "Verified explicit histogram obstruction and outward cell exclusion margin 44199/2000000.",
-    "Reviewed README diff; git diff --check passed.",
-    "Read and preserved successful production and interface evidence without repeating production."
+    "Exact replay exited 0: 438 triangle-free graphs, 438 operator checks, 3488 rational penalty checks and 3488 outward-cell checks.",
+    "Reproduced the weighted isolate penalty 2254719/664062500 and the balanced zero-penalty case.",
+    "Preserved successful production and interface evidence without rerunning production.",
+    "Reviewed README diff; git diff --check passed."
   ],
   "result_commit_sha": "348d52c9b94495f295feb6e1dee70cdda7c28762",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Apply induced-subset rejection tests to residual degree cells.",
-    "Combine feasible rational subset duals with paired live caps and certify complete coverage."
+    "Apply the rational penalty certificates within comparison (9), retaining its imbalance term.",
+    "Combine alternative score uppers by taking their minimum; do not add their losses."
   ],
   "unresolved_dependencies": [
-    "Score application requires established L/K/J interfaces and valid paired live caps.",
-    "Junqi's updated residual certificates were inspected but not independently replayed.",
-    "Betti applications require full-free-graph transfer."
+    "Score application requires Junqi’s full chronological comparison (9).",
+    "Other updated residual certificates were not independently replayed.",
+    "Betti application requires full-free-graph transfer."
   ],
   "reopen_revision": null,
   "acceptance_criteria": "triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.\nStatus: DISPATCHED, continuation of J1-20261213-14-R; do not interrupt or duplicate an active execution. Active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6. Observed working HEAD before dispatch: bf6f36038f75bba76c2e66fc4339c8fbd7b4be56. Common domain and acceptance criteria remain those of the 14-window dispatch above.\n\nTask: Continue the existing PARTIAL audit without restarting. Prioritize production high-tail integral replay, exact rational boundary certificates for the residual annulus, and explicit interfaces from the endpoint-price and paired-cell bounds to a positive score gap. Preserve all existing results.\n\nDeliver proof or counterexample, exact hypotheses and constants, reproducible scripts and actual logs, remaining gaps and task acknowledgement. Commit normally on the authorized branch and update the existing PR. No force push or main merge; J1 remains OPEN until integrated independent review. If the previous task is running, record this continuation in its ledger and preserve work.",
@@ -50,29 +50,27 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "1cd8c50315b23b632c9daae166fc60e8b353e970",
-  "execution_started_at": "2026-12-16T13:37:02-05:00",
+  "working_head": "340eb501884bd968615dabc649e1484bb710a311",
+  "execution_started_at": "2026-12-16T14:07:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
-    "994566d1b464eaa609271013f488902e7e8933c7",
     "306a1405df5cddce43242954eb6a9088c5011d6f",
+    "994566d1b464eaa609271013f488902e7e8933c7",
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For a simple triangle-free graph on n vertices, every union S of degree bins containing m_S vertices satisfies sum_{a,b in S} t_ab <= 2 floor(m_S^2/4)/n^2.",
-    "If gamma_S,z_ab>=0 and y_a+y_b-z_ab-sum_{S containing a,b} gamma_S<=c_ab, then the original-edge hinge is at least 2 sum_a y_a d_a-sum_ab z_ab C_ab-sum_S gamma_S M_S.",
-    "Every such subset satisfies 2d_S-2h<=p_S^2/2. Therefore a cell is impossible if 2dlo_S-2hhi>pplus_S^2/2."
+    "Theorem N defines the retained pivot penalty P and proves P=A W-3T/2+2C U-(2C-1)E(Xz), for every finite triangle-free original graph.",
+    "For C>1/2, b>0, T<=Tbar and U<=Ubar: P>=A W-(3/2+b)Tbar+min(0,2C-(2C-1)^2/(4b))Ubar.",
+    "For h>0 and r>0: P>=(lambda W+2sigma^2)^2/([h+lambda^2 W+lambda(r h+W/r)]/A+W/(2C)), where lambda=(2C+1)/(4C), A=1/2+2C lambda^2 and W=sigma(h-sigma)."
   ],
-  "counterexamples": [
-    "The histogram with 90 degree-48 vertices and 10 isolates passes the previous incidence capacities and endpoint degree-sum test, but violates the induced-subset capacity by 27/1000. Its cyclic graph realization contains triangles. This disproves sufficiency of those relaxed constraints, not the persistence conjecture."
-  ],
+  "counterexamples": [],
   "team_interfaces": {
-    "Sicheng": "Receives subset-capacity duals and structural rejection tests for integration with paired live caps.",
-    "Junqi": "Updated residual exclusions guide integration conditionally; separate score losses must not be added.",
-    "Youyang": "Any resulting designated-score gap needs full-free-graph transfer for Betti conclusions."
+    "Junqi": "Independent confirmation of penalty formulas (10)/(11), with rational outward-cell certificates.",
+    "Sicheng": "Receives an alternative sufficient score test; its penalties cannot be added to endpoint-price losses.",
+    "Youyang": "Any Betti consequence still requires the full-free-graph transfer."
   },
-  "proof_status": "Theorem M PROVED analytically; exact finite regressions COMPUTATIONALLY CERTIFIED. Residual annular separation OPEN. No Lean verification or node closure.",
-  "pending": null,
+  "proof_status": "Theorem N PROVED analytically; finite regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL on the upstream comparison. Residual separation OPEN. No Lean verification or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/348d52c9b94495f295feb6e1dee70cdda7c28762",
-  "verified_report_sha": "1cd8c50315b23b632c9daae166fc60e8b353e970"
+  "verified_report_sha": "340eb501884bd968615dabc649e1484bb710a311"
 }

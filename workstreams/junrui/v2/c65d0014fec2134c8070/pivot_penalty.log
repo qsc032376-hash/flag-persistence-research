@@ -1,0 +1,6 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/pivot_penalty.py
+Exit code: 0
+{"cell_bounds": 3488, "graphs": 438, "identities": 438, "operator_checks": 438, "rational_bounds": 3488, "zero_variance": 23}
+isolate_example_penalty 2254719/664062500
+PASS finite identities, neighborhood operator chain, rational penalties and outward cells
+Full chronological comparison is upstream; residual annular separation remains OPEN
