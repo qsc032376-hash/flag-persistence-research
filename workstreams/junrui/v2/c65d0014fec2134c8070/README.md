@@ -1,4 +1,33 @@
-## Latest continuation: variance-constrained corner certificate
+## Latest continuation: coupled operator penalty
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `19faaf9dd9cbe47267adc9d0937c0822a81619fe`.
+
+[Theorem R](COUPLED_PENALTY.md) retains the shared constraint R1+T=W
+in the operator penalty and proves rational dual lower bounds, including
+signed outward-cell formulas. On the .48/.50/.02 template a certified
+choice improves the exact upstream (11) by more than 13/40000000.
+This improves a penalty bound; no new annular cutoff is claimed.
+
+Actual command (exit 0):
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/coupled_penalty.py
+
+[Actual log](coupled_penalty.log): 267 weighted templates, 4,272 dual
+checks and 4,272 outward-cell checks, including 61 zero-penalty cases.
+The inequality is **PROVED**, regressions **COMPUTATIONALLY CERTIFIED**,
+and score application **CONDITIONAL** on Junqi's full comparison (9).
+The proof gives precise constants, domains and source commits.
+
+Junqi receives a strengthened penalty in the existing comparison;
+Sicheng receives a separate score upper to combine by minimum;
+Youyang still requires full-free-graph transfer for Betti use.
+Full residual coverage with positive margins remains **OPEN**.
+Prior work and successful production/interface evidence were read
+and preserved. No repeated production run, ledger edit, publication
+action, Lean verification or node closure occurred.
+
+## Previous continuation: variance-constrained corner certificate
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `06b88d19b6e43df0d9cb87819436f8d2d4877ee7`.

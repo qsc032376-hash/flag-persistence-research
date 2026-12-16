@@ -1,0 +1,8 @@
+Command: python -BS workstreams\junrui\v2\c65d0014fec2134c8070\coupled_penalty.py
+Exit code: 0
+{"cell_checks": 4272, "dual_checks": 4272, "templates": 267, "zero_penalty": 61}
+example_new_lower 41140404880413/7032439839218750000
+old_exact_bound_upper 66248742503706791842723178420895744/11990777378246373154908404434017373046875
+strict_improvement_above 13/40000000
+PASS coupled operator dual, signed outward cells, weighted families and equality faces
+No new annular cutoff; score use requires comparison (9)

@@ -6,30 +6,31 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T18:09:58-05:00",
+  "latest_heartbeat": "2026-12-16T18:40:54-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Continued LXXVI-J1 / J1-20261213-18-R at HEAD 06b88d19b6e43df0d9cb87819436f8d2d4877ee7.",
-    "Completed the interrupted variance-constrained corner certificate, proving an exact scalar minimum and rational boundary enclosures.",
-    "Saved FEASIBLE_CORNER.md, feasible_corner.py, feasible_corner.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070. Preserved prior evidence and left ledger.json unchanged."
+    "Continued LXXVI-J1 / J1-20261213-18-R at HEAD 19faaf9dd9cbe47267adc9d0937c0822a81619fe.",
+    "Proved a rational pivot-penalty certificate retaining the shared variance constraint. On the .48/.50/.02 template it improves exact upstream formula (11) by more than 13/40000000.",
+    "Saved COUPLED_PENALTY.md, coupled_penalty.py, coupled_penalty.log and updated README.md in workstreams/junrui/v2/c65d0014fec2134c8070.",
+    "Publication remains controller-owned; no new commit or PR update performed. Existing PR: https://github.com/qsc032376-hash/flag-persistence-research/pull/19."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
     "Uniform positive separation on the remaining residual annulus remains OPEN.",
-    "No complete feasible residual cover with positive score margins was established."
+    "No complete feasible residual cover with positive score margins established."
   ],
   "verification_results": [
-    "python -BS workstreams/junrui/v2/c65d0014fec2134c8070/feasible_corner.py exited 0.",
-    "Exact rational checks covered 1000 boxes, 829 empty boxes, 516 feasible-point checks, 45 root cells and 113 strict improvements, including equality faces and an irrational singleton.",
-    "Read and preserved successful production.log, verify_interface.py and interface.log; no production replay repeated.",
-    "Reviewed README diff; git diff --check passed."
+    "coupled_penalty.py exited 0: 267 weighted templates, 4272 rational dual checks, 4272 outward-cell checks, 61 zero-penalty cases.",
+    "Exact rational enclosure certified strict improvement over the old square-root formula.",
+    "Successful production and interface evidence preserved without repeating production replay.",
+    "README diff reviewed; git diff --check passed. ledger.json unchanged."
   ],
   "result_commit_sha": "25c2833fc2871f8a89935ff5fa3de7257f971d9a",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Combine the constrained corner certificate with simultaneous certified edit, pivot-penalty and imbalance-excess bounds; retain cells with nonpositive margins as open.",
-    "Controller to publish the research files on the authorized branch and update PR #19."
+    "Combine the new rational penalty with Theorem Q and simultaneous edit and imbalance bounds; retain nonpositive cells as OPEN.",
+    "Controller to commit and publish the research files on the authorized branch."
   ],
   "unresolved_dependencies": [
     "Score application requires Junqi's complete chronological comparison (9), including rank and curvature inputs.",
@@ -49,8 +50,8 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "06b88d19b6e43df0d9cb87819436f8d2d4877ee7",
-  "execution_started_at": "2026-12-16T18:07:02-05:00",
+  "working_head": "19faaf9dd9cbe47267adc9d0937c0822a81619fe",
+  "execution_started_at": "2026-12-16T18:37:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "306a1405df5cddce43242954eb6a9088c5011d6f",
@@ -58,18 +59,17 @@
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "Let g(h)=h-4h^2. For a closed box within h in [389/2000,1/4], sigma in [0,409/10000], and V in [vl,vu] with vl>=0, the subset satisfying V=g(h)-sigma is empty exactly when g(hu)>su+vu or g(hl)<sl+vl.",
-    "For a nonempty subset, let h* be its smallest feasible density and sigma*=min(su,g(h*)-vl). The coupled function Phi defined in FEASIBLE_CORNER.md attains its exact minimum at (h*,sigma*). Rational bisection encloses this minimum without discarding equality faces.",
-    "Conditional on comparison (9), certified bounds m>=ml>=0, P_J>=Plo and I-2sigma^2/h>=Elo>=0 yield B_*-q+h/(2n^2)>=(529/2500)ml^2+Plo+(127/100)Elo+L, where L is the certified constrained minimum lower bound."
+    "For triangle-free graphs or weighted templates, use Theorem N's quantities with C=833/200, lambda=(2C+1)/(4C), A=1/2+2C lambda^2 and P=A R+2C L. For every u,v>0, let M=max((lambda+u-1/(4v))/A,v/(2C)). Then P>=max(0,[(lambda-1/(4v))W+2sigma^2-h/(4u)]/M), including zero-density faces.",
+    "Under comparison (9), substituting this penalty into Theorem Q gives the conditional score margin (529/2500)ml^2+Plo+(127/100)Elo+LQ, with finite correction h/(2n^2)."
   ],
   "counterexamples": [],
   "team_interfaces": {
-    "Junqi": "Receives the constrained corner certificate within the same comparison as the pivot penalty and imbalance excess.",
-    "Sicheng": "Receives exact moment-cell rejection and a separate score upper; combine with the paired endpoint upper by minimum, not by adding losses.",
-    "Youyang": "Betti consequences remain conditional on full-free-graph transfer; no general local-entry conclusion."
+    "Junqi": "Refines the same pivot penalty; combine alternative penalty bounds by maximum.",
+    "Sicheng": "Provides a separate score upper; combine with paired endpoint bounds by minimum, without adding losses.",
+    "Youyang": "Betti consequences require full-free-graph transfer; general local entry remains unproved."
   },
-  "proof_status": "Scalar theorem PROVED; rational regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. Residual separation OPEN. No Lean verification, publication action or node closure.",
-  "pending": null,
+  "proof_status": "Penalty theorem PROVED; rational regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. Residual separation OPEN. No Lean verification or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/25c2833fc2871f8a89935ff5fa3de7257f971d9a",
-  "verified_report_sha": "06b88d19b6e43df0d9cb87819436f8d2d4877ee7"
+  "verified_report_sha": "19faaf9dd9cbe47267adc9d0937c0822a81619fe"
 }
