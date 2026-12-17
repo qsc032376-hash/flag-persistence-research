@@ -189,3 +189,35 @@ f00e226a9fe01e01b4256a42c233b18c58a2a73a for scope.
 The displayed pricing test is proved independently.
 A universal contact bound remains OPEN. No new Betti transfer
 for a prescribed initial segment is asserted.
+
+## L16 · 09:29 manifest through H8
+
+| Substantive checkpoint | Disposition and dependencies |
+|---|---|
+| 83235a8d52cc669fc1e14ff966dd0d9aaca318da | L3 exact arithmetic from the starting tree |
+| 3f6f0415b2ef444f090d3b84efe80b1f2f5ab8ee | L5 and L4 local audits. H3 cut ball using rank pooling. H4 upper density using heavy (6)–(7) and clocks. L6 log arithmetic. |
+| 536148e40be7a251439a5f3a32f3fe231fdb54a5 | L7–L12 scalar checks. H5 transport using H3's clipping. H6 second threshold table based on heavy and degree histories. |
+| 220a0474fd5c01dc9ba5d9a8f2ca0d369e09ec7f | L13–15 scope checks. H7 uses strip and D. H8 contact criterion uses pooling, sufficient condition only. |
+
+The old fractional example is excluded. An example for the
+remaining **scalar** domain is the third [delayed mask](../../e6-chain/README.md)
+at $h=.2401,\sigma=.007606368$. Its planted cut costs at most
+$.52\cdot.48-h+g(.48-\alpha_*)<.056$, so it misses the new ratio
+test. This says nothing about the best chronology. Seek independent
+checks of the high-density comparison and annulus intersection
+(Sicheng), cap changes and strip projection (Junrui), transported
+pair multiplicities and inversion prices (Youyang), and small-graph
+arithmetic (Gott1stT0T). No assignment to, or review by, these
+researchers is represented here. J1 and the other nodes remain open.
+
+**09:29 L17–18 · CERTIFIED regressions.**
+`python3 -BS pivots.py >pivots.log` exited 0. All 25 ordered
+pivots including repeats are counted in each graph. Common-neighbor
+means equal $Q$ and vanish on adjacent pairs as required by H9.
+Splitting the second row of the witness into masses .07 and .14
+preserves $2h,h,Q$, with no claim on orders.
+
+**09:29–09:32 H9 · PROVED, arithmetic CERTIFIED.**
+[Weighted adjacent pivots](REPAIR.md) build on Junrui at
+3301f535765d305e2ed157dbdd818275e0af1195 without using PR 19's
+conditional radius. `python3 -BS repair.py >repair.log` exited 0.
