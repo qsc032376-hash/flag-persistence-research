@@ -1,5 +1,7 @@
 # LXI–LXX continuation: exact isolate cloning and a cubic early-phase bound
 
+[LXXIII-D follow-up: uniform local estimate and finite transfer](lxxiii-d/)
+
 Research draft. The unrestricted C5 negative second-order term is still open. All statements below concern the old-core-edge lifetime objective, counting an edge after each insertion if it belongs to no triangle. The first theorem is independent of previous conjectural reductions. The last application to a symmetric C5 near-extremizer uses the earlier Phase 71–72 rigidity theorem as a dependency.
 
 ## 1. Exact reduction from r arbitrary isolates to one replicated isolate
