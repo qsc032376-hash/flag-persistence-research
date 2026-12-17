@@ -6,7 +6,7 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T19:40:39-05:00",
+  "latest_heartbeat": "2026-12-16T19:40:47-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
     "Continued LXXVI-J1 / J1-20261213-18-R at HEAD cb9b5c04a915960e5651c2cbc4d858720f60bedc.",
@@ -24,7 +24,7 @@
     "Reviewed README diff; git diff --check passed.",
     "Preserved successful production/interface logs. Ledger and publication remain controller-owned."
   ],
-  "result_commit_sha": "fb91a9168ccce87e613cfa38f89136f5ac9ac3a1",
+  "result_commit_sha": "20b053eb7cad7add91b835fe9440f43d1e0b1981",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
@@ -69,7 +69,7 @@
     "Youyang": "No general local-entry theorem follows; retain the full-free-graph transfer requirement."
   },
   "proof_status": "Structural theorem PROVED; finite regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. General annular separation OPEN. No Lean verification or node closure.",
-  "pending": "PARTIAL",
-  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/fb91a9168ccce87e613cfa38f89136f5ac9ac3a1",
+  "pending": null,
+  "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/20b053eb7cad7add91b835fe9440f43d1e0b1981",
   "verified_report_sha": "cb9b5c04a915960e5651c2cbc4d858720f60bedc"
 }
