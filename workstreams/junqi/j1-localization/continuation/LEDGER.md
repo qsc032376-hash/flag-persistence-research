@@ -163,3 +163,29 @@ not a claim about competitive orders.
 The first example test at $e=.0015$ failed. At $e=.00143$,
 `python3 -BS strata.py >strata.log` exited 0, including the
 unchanged rational coverage checks and corrected example.
+
+**09:24 L13 · comparison, scalar replay only.** PR 19 at
+3a1bf194164d707774097ea82ca56331880c07ac, file
+phases/persistence_phase76/junrui-j2/verify.py
+(SHA-256 163a2bc932f9d1cf35e6d8f238c5d31c0b285a2dc6b61545ad9095e0f88ab197).
+Extracted via git show, ran python3 -BS on the extracted file and
+compared [j2.log](j2.log) to verification.log, exit 0, no diff.
+See [radii and scopes](ENTRY.md).
+
+**09:24–09:27 H7 · analytic implication, scalar checks CERTIFIED.**
+[Entry theorem](ENTRY.md) uses strip receipts at PR 9 starting HEAD
+and D aec5e01bccff6ddbf3b1702692e983e3e957d0de.
+`python3 -BS entry.py >entry.log` exited 0.
+No J2 closure or new external acceptance is inferred.
+
+**09:27 L14 · scope corrected and finite example CERTIFIED.**
+[Six-label unpaid-cut example](CONTACT.md). The command
+`python3 -BS adapt.py >adapt.log` and a repeat comparison exited 0.
+
+**09:27–09:29 L15 and H8 · analytic checklist and conditional criterion.**
+[Contact transport and bridge](CONTACT.md) use PR 10
+8062abac0d911696285a2959bd60bb2aff13e2d5 and PR 17
+f00e226a9fe01e01b4256a42c233b18c58a2a73a for scope.
+The displayed pricing test is proved independently.
+A universal contact bound remains OPEN. No new Betti transfer
+for a prescribed initial segment is asserted.
