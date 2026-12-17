@@ -1,0 +1,3 @@
+﻿{"anchors": 33279, "empty_cases": 131, "graphs": 6227, "weighted_cases": 7103}
+PASS exact repair decomposition, weighted anchor average, constructive distance and R bounds
+No prescribed-edit lower bound or positive chronological score margin is inferred.

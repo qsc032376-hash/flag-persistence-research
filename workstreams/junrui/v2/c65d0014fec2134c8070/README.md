@@ -1,4 +1,44 @@
-## Latest continuation: structural meaning of the zero-pivot boundary
+## Latest continuation: quantitative edge-anchored repair
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `1f21c6fd73d29c4eae237c66bad3b79a2d2db9ad`.
+
+[Theorem U](EDGE_REPAIR.md) strengthens T's finite boundary classification
+to a constructive quantitative theorem. For a triangle-free finite graph
+or weighted template with h>0, edit distance delta to the unrestricted
+complete-biclique-plus-isolates family obeys
+`delta <= (3/2)sqrt(R/h)`. The exact weighted anchor identity is
+`sum_(ordered uv) w_u w_v e(u,v) = 3t4+t22/2`.
+Thus `P_J >= 4A0*h*delta^2/9`, with A0 as in Theorem N.
+This is **PROVED**; its score application is **CONDITIONAL** on the full
+comparison (9). Delta is not the prescribed spanning edit s=D_*.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/edge_repair.py
+
+[Actual log](edge_repair.log): 6,227 labeled triangle-free graphs through
+six vertices, 7,103 weighted cases, 33,279 positive-weight anchors and
+131 zero-mass cases. Independent motif counting, symmetric-difference
+repair costs, the anchor identity and the R bound all passed exact
+integer checks. These are **COMPUTATIONALLY CERTIFIED** regressions;
+no Lean verification was run.
+
+Junqi receives a closed-cell penalty floor when distance from the entire
+biclique-isolate family has a certified lower bound; take the maximum
+with other bounds on the same penalty. Sicheng's endpoint score test is
+combined by minimum. Youyang still needs full-free-graph transfer and
+cannot substitute delta for prescribed-size local entry. Exact inspected
+commits and paths are in EDGE_REPAIR.md.
+
+Remaining: simultaneous structural-distance constraints, chronological
+control near the family, and uniformly positive final score margins on
+the residual annulus. No new annular cutoff or conjecture counterexample.
+Prior proofs/logs and successful production/interface evidence were read
+and preserved. Controller retains ACK, ledger, scheduling and publication.
+J1 remains **OPEN**; this report does not close the node.
+
+## Previous continuation: structural meaning of the zero-pivot boundary
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `cb9b5c04a915960e5651c2cbc4d858720f60bedc`.
