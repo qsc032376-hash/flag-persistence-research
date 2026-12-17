@@ -65,6 +65,22 @@ thresholds are $5\cdot10^{-9}$ and $.040875$ respectively.
 The positive-distance problem for the remaining intermediate parameters
 is open. All Betti applications above require the full free graph.
 
+### J1 continuation and the remaining separation lemma
+
+The [new cover ledger](j1-localization/continuation/COVER.md)
+excludes $s\ge.152176$, $h\ge.24925$ and, separately, $\sigma\le.22s^2$
+at positive distance. The last test has quadratic coefficient .0027
+at $h\ge.1997$ and .000035 at arbitrary density. The [small-defect
+implication](j1-localization/continuation/ENTRY.md) also covers
+$\sigma\le10^{-3412}$ using D's intermediate estimates. The
+[weighted merge](j1-localization/continuation/POOL.md) encloses
+the optimized three-class value between .04069973433710 and
+.04069973433851. [Degree and fill estimates](j1-localization/continuation/CAPS.md)
+cover all suffixes of the three .23 delayed examples on closed
+subdomains, leaving all three whole focused rows open. A five-cycle
+in global row 61 survives the tabulated sufficient tests. J1 and
+macroscopic separation remain open. [Proofs and offline replay](j1-localization/continuation/README.md).
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.

@@ -15,6 +15,12 @@ to a spanning complete biclique of masses $a,b$, with fractional cuts.
 In a graphon this is the infimum of $h+ab-2\int_{A\times A^c}W$
 over sets of mass $a$ on an atomless extension.
 
+**17 December 2026 · J1 remains OPEN.** The [continuation ledger](continuation/LEDGER.md)
+acknowledges the historical dispatches below and records all 29 items.
+[New cover](continuation/COVER.md) · [two-sided degree tests](continuation/CAPS.md)
+· [proof index and exact replay](continuation/README.md). The earlier
+dispatch status lines below describe the state at issue time.
+
 **Follow-up to the four dispatches below.** See the
 [residual ledger and replay](residual/README.md) for stronger annular,
 variance and high-mass exclusions, and a full-family theorem covering

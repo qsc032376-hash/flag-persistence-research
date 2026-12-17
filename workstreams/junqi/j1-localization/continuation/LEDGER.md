@@ -265,3 +265,39 @@ row 61, both a newly excluded binary mask and a weighted pentagon
 outside the tabulated union are realizable. Neither is shown to
 approach the benchmark. Compactness identifies a remaining
 pointwise separation lemma. This does not establish it.
+
+## L22 · 09:51–09:53 review packet
+
+The [L16 manifest](#l16--0929-manifest-through-h8) pins H3–H8 and
+L3–L16. [Proofs and checks](README.md) index all results. The queue
+has 20 light and nine heavy dispositions, counted once.
+
+| Checkpoint | Outcome and receipts |
+|---|---|
+| ccb36be111b808b46841bf4d73e4eb71695c4c99 | L17–19 exact small inputs [pivots](pivots.log), [tiny](tiny.log). H9 [linear repair](REPAIR.md) and H10 [positive-support merge](POOL.md), with the L20 [dual receipt](pool.log). |
+| 5f8c50d5b05b078adc82e654d8bd34b7e0f1386a | L19–21 audit notes above. H11 [outer bound, fixed-annulus ledger and compactness](COVER.md) and [uniform degree domains](CAPS.md). Partial, with [surviving parameters](pentagon.log). |
+
+PR 9 and the remote branch were checked at the latter SHA. In
+this directory, python3 -BS replay.py >replay.log exited 0, including
+20 byte comparisons. Also replayed the two external PR 19 diffs
+from [the instructions](README.md). No J2 radius assumption was
+imported. The four-choice potential uses the original E6-chain
+source and the previous delayed example input from the starting
+commit. All rows retain their own assumptions and finite corrections.
+
+**Requested independent checks, pending.** Sicheng could check the
+supporting pivot inequality, missing annulus lemma and closed faces.
+Junrui could check the ordered-anchor factors, atomless extensions
+and H7's use of D. Youyang could check the cap reclassifications
+on one history, contact charges and weighted order attainability.
+Gott1stT0T could compare the dual, directed rounding and mesh
+recurrences with independent arithmetic. No messages were sent
+to these reviewers. No external acceptance or Lean verification
+is recorded. No automatic J-series transition is justified.
+
+**Unfinished mathematics.** H8 supplies a compatibility inequality
+but no all-order payment bound. H11 excludes a full outer annulus
+and several internal sets, leaving the pointwise strict inequality
+in [§4](COVER.md#4-what-remains-necessary-and-sufficient) open.
+The generalized global conjecture and full E6 certificate remain
+open. Partial tests and small examples do not establish either.
