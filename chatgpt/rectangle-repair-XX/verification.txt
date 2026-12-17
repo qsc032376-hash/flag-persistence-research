@@ -1,0 +1,9 @@
+Executed locally: python -u verify.py (Python 3, inherited NetworkX comparator)
+random, single, subset, derandomization checks [210, 426, 1050, 210]
+P4 count, independent exact full DP, compressed states: 35 35 60934
+dense>=.19: count, positive single, positive full replay, positive derandom: 13 13 13 13
+all P4: positive single, full replay, derandom: 35 35 35
+dense failures: []
+all assertions passed
+
+No Lean compilation, global bound improvement, or original conjecture resolution claimed.

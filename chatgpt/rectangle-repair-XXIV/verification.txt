@@ -1,0 +1,9 @@
+e 0.000025367256993
+C 34.155350744380954
+tail 0.137733395000000
+Ugood 0.043648098764554
+Ubad 0.043674777526185
+B 0.043685913085938
+gap 0.000011135559752
+degree-layer finite checks 19327
+PASS: rational certificate and finite degree-layer checks; not a Lean proof

@@ -1,0 +1,15 @@
+Executed locally: python -u release.py (Python 3 and NetworkX)
+{'random': 300, 'release_bound_better': 211, 'release_actual_better': 71, 'greedy_actual_better': 17, 'release_rescues_bound': 1, 'release_rescues_actual': 1}
+P4 count 35 release bound better 10 release actual better 0 positive release bounds 35 greedy better 0
+examples []
+all assertions passed
+
+Executed locally: python obstruction.py
+1 4414788925 4314918374 99870551 24646209796
+2 70660260806 69139635448 1520625358 394285261600
+10 44174505674950 43262849247800 911656427150 246401690672800
+100 441771731753245000 432742421228780000 9029310524465000 2463957612549280000
+limiting gap: 270588401/3000000000000 9.019613366666667e-05
+all arithmetic assertions passed
+
+No Lean compilation or global conjecture proof claimed.
