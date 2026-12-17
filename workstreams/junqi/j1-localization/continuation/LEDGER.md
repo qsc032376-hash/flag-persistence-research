@@ -221,3 +221,47 @@ preserves $2h,h,Q$, with no claim on orders.
 [Weighted adjacent pivots](REPAIR.md) build on Junrui at
 3301f535765d305e2ed157dbdd818275e0af1195 without using PR 19's
 conditional radius. `python3 -BS repair.py >repair.log` exited 0.
+
+**09:31–09:34 L19 and H10 · finite regression CERTIFIED and
+continuum theorem PROVED.** [Rank merge and error](POOL.md).
+`python3 -BS tiny.py >tiny.log` and `python3 -BS pool.py >pool.log`
+exited 0. The 720-order isolate regression has different support
+from the two-density merger theorem.
+
+**09:34 L20 · sign audit.** At every pool prefix the dual costs
+$sW_0\le S_0w$ are checked upward, with equality at block ends.
+Only discretized primitives are linear between these tests.
+The feasible ordered merge and dual sum agree exactly, leaving
+a nonnegative $1.4007\cdot10^{-12}$ upper error at the fine mesh.
+The compatible finite clock in L19 never replaces an earlier contact.
+See [the certificate explanation](POOL.md).
+
+**09:35 L21 · closed faces.** $h=.1945$ lies in the stronger
+$h\le.1997$ region (finite $h/(2n^2)$ correction).
+$V=5\cdot10^{-9}$ uses the closed limiting variance theorem.
+$\sigma=.040875$ is covered by both H2 and the newer closed
+$\sigma\ge31/800$ bound (the latter has finite $h/(2n^2)$ error).
+$\sigma=s^2/5$ has the original .005 coefficient for $h\ge.1945$,
+and is inside H6 for every $h$ (finite $1/(8n^2)$ error).
+The new faces $h=.24925$ and $\sigma=.22s^2$ are included.
+At $s=0$ a positive annular gap is not required. Strictly interior
+residual parameters and unverified chronology cases remain.
+
+**09:35–09:51 H11 · PROVED on stated subdomains, global cover PARTIAL.**
+[Continuous ledger](COVER.md) and [two-clock and four-choice estimates](CAPS.md).
+Ran python3 -BS on outer.py, mask.py, pentagon.py, caps.py, four.py
+and compared the recorded outputs, exit 0. The last script compiles
+a temporary specialization of the hash-pinned potential from
+306a1405df5cddce43242954eb6a9088c5011d6f. The earlier scratch
+tests using column cap .029 or .034 for the first two delayed
+examples did not cover their actual ordinary missing degrees.
+Discarded those choices. The receipts use $m/a$ with outward
+rounding and additional slack.
+
+The whole annulus $s\ge.152176$ is excluded. The three delayed
+examples from E6-chain are excluded on closed subdomains of the
+focus region. The full focused rows remain open. Within global
+row 61, both a newly excluded binary mask and a weighted pentagon
+outside the tabulated union are realizable. Neither is shown to
+approach the benchmark. Compactness identifies a remaining
+pointwise separation lemma. This does not establish it.
