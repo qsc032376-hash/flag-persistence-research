@@ -35,3 +35,78 @@ $s\le h+ab-4hab\le1/4$ since $h,ab\le1/4$. Thus
 $s^2/5\le1/80<\sigma$. Even the newer thresholds $h>.1997$ and
 $\sigma<31/800$ leave this example in the scalar window. This alone
 neither computes its exact edit nor implies any lower score.
+
+**09:11–09:12 L5 · analytic check.** In [moments (9)–(11)](../residual/moments/README.md)
+take $C=4.165$, $4C\lambda=2C+1$, $A=1/2+2C\lambda^2$.
+Using $g=h+D-i$, the error terms of [ranks (1)](../ranks/README.md)
+after weakening the positive part expand as
+$$
+ (1/2-h)i+i^2/2-D^2/2-D(g-3D/2)+C(1-2g)D
+ =(1/2-h)i+[C(1-2h)-h]D+Ai^2-2C(D-\lambda i)^2 .
+$$
+In particular the non-$C$ coefficient on $D^2$ is $-1/2-1+3/2=0$.
+No $R_3/2$ remains. Using $\mathbb E i^2=h\sigma-R_1$ and
+$\mathbb E D=2\sigma$ gives the displayed coefficient in (9).
+For centered $X,Y$ and $z=X-Y$, put $W=\sigma(h-\sigma)$,
+$T=\mathbb E X^2$, $U=\mathbb E z^2$. Expanding $P_J$ gives
+$AW-3T/2+2CU-(2C-1)\mathbb E Xz$. Cauchy and monotonicity in
+$\sqrt T$ at fixed $\sqrt U$ give (10) by clipping the minimizing
+$\sqrt U=(1-\lambda)\sqrt{T_+}$ to $[0,\sqrt{U_+}]$.
+
+For a symmetric $[0,1]$ kernel, triangle-freeness implies that almost
+every pivot has independent positive support. Hence $Kf$ at that
+pivot is bounded by the sum of degrees on its support, at most $h$
+in unordered units. In particular $0\le i\le h$, $0\le Ki\le hf$,
+$D\le f$ and $\int fKi=R_1$. Thus
+$\mathbb E iD\le\int Ki\le\sqrt{hR_1}$. On writing
+$R_\lambda=\mathbb E(Y-\lambda X)^2$, the reverse estimate is
+$2\sigma^2+\lambda T-\sqrt{TR_\lambda}$. Add $\lambda R_1$
+and use both $T,R_1\le W$. Cauchy against
+$(\sqrt{AR_1},\sqrt{2CR_\lambda})$ gives exactly the squared dual norm
+$(\sqrt h+\lambda\sqrt W)^2/A+W/(2C)$ in (11). This is positive
+for $h>0$. For $h=0$ all error moments vanish and (11) is omitted.
+If $\sigma=0$, nonnegative $i,D$ vanish almost everywhere and both
+penalties give zero. These checks verify the algebra conditional on
+the rank bound and split loss. Take the stronger lower estimate of
+one penalty, never their sum.
+
+**09:12–09:14 H3 · PROVED, arithmetic CERTIFIED.** [Void rectangles](VOID.md)
+and [replay](void.log), command `python3 -BS void.py >void.log` exited 0.
+The three-class example is strictly excluded on a closed cut ball.
+The positive-support comparison at the exact center is prior work.
+
+**09:14 L4 · local audit only.** In [heavy (4)–(9)](../residual/heavy/README.md),
+a deleted label at $m_i=.1$ is charged once on its remaining mismatches.
+At its removal the final core is still present. For orientation
+$\beta_i=1$ the missing degree towards $B$ is $c(b-v)\le m_i$,
+so $v\ge b-.1/c$ in core units. Its signed edit term is
+$.1+(1-2t)\operatorname{sign}(a-\alpha)(1-a)$ when $t\ge e_0$.
+For $a<\alpha$ this can be negative, requiring the lower scale
+$l_sc_0^4$ when bounding that product from above. A zero opposite
+side cannot occur since both remaining sides exceed $.262-.06>.2$.
+At $y=0$ in [CLOCKS (11)](../residual/heavy/CLOCKS.md) the opposite
+excess vanishes by its first alternative. At positive radii each
+ordered rank pair is charged to exactly one earlier side, not both.
+Own-clock trim charges and the opposite remainder arise by splitting
+the same live mass into discarded and retained first-side labels.
+Only the former uses the fill debit. This checks these boundaries,
+not every continuous step in the original proof.
+
+**09:14–09:16 H4 · PROVED, arithmetic CERTIFIED.** [Density cutoff](DENSE.md)
+extends the necessary tests, including all orders at $h=.24925$.
+The price table was recomputed by `python3 -BS dense.py >dense.log`
+(exit 0). No global conclusion.
+
+**09:16–09:17 L6 · arithmetic CERTIFIED.** `python3 -BS audit.py >audit.log`
+exited 0. [Margins](audit.log) compare the archived lower coefficient
+to .005 and the two limiting score ceilings to .0437272942214410.
+The old production jobs were not rerun for this audit.
+
+| Integration / review target | Available inputs | Still to check independently |
+|---|---|---|
+| Sicheng | H3–H4, L3–5 and residual moments at indicated pins | Intersect tests by minimum, keep uncovered kernels |
+| Junrui | H4 clock prices, old H2 log | Verify restored-root prices and J2 hypotheses |
+| Youyang | Actual label restrictions in H3–H4 | Verify charges before any J3/J4 use |
+| Gott1stT0T | witness.py and audit.py | Check scalar normalizations separately from proofs |
+
+These are suggested review targets only. No peer sign-off is recorded.
