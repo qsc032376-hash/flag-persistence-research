@@ -6,35 +6,34 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T19:11:20-05:00",
+  "latest_heartbeat": "2026-12-16T19:40:39-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Continued LXXVI-J1 / J1-20261213-18-R at HEAD 75c797ab9b597bbf83728370e87b2db464c14a31.",
-    "Proved an exact one-variable reduction of the coupled pivot relaxation and certified its optimum within a rational interval of width below 1e-7.",
-    "Saved RELAXATION_BARRIER.md, relaxation_barrier.py, relaxation_barrier.log and updated README.md in workstreams/junrui/v2/c65d0014fec2134c8070."
+    "Continued LXXVI-J1 / J1-20261213-18-R at HEAD cb9b5c04a915960e5651c2cbc4d858720f60bedc.",
+    "Added MOTIF_BOUNDARY.md, motif_boundary.py, motif_boundary.log and updated README.md under workstreams/junrui/v2/c65d0014fec2134c8070.",
+    "Established a structural interpretation of the pivot penalty boundary; no new annular cutoff."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
-    "Uniform positive separation on the remaining residual annulus remains OPEN.",
-    "No complete feasible cover with positive score margins."
+    "Quantitative separation from the biclique-plus-isolates family.",
+    "Complete residual coverage with uniformly positive score margins."
   ],
   "verification_results": [
-    "relaxation_barrier.py exited 0 using exact Fraction arithmetic.",
-    "Certified primal feasibility, dual bound, template moments and comparison (9) obstruction.",
-    "Reviewed the README diff; git diff --check passed.",
-    "Preserved successful production/interface logs. Ledger unchanged; publication remains controller-owned."
+    "Exact replay exited 0 on all 6,227 labeled triangle-free graphs with 2–6 vertices: 428 zero-R cases and 5,799 positive-R cases.",
+    "Verified motif identities, operator inequality and zero-R classification.",
+    "Reviewed README diff; git diff --check passed.",
+    "Preserved successful production/interface logs. Ledger and publication remain controller-owned."
   ],
   "result_commit_sha": "fb91a9168ccce87e613cfa38f89136f5ac9ac3a1",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Exclude already settled families before constructing residual coverage.",
-    "Use additional structural or chronological constraints where exact uniform-pivot statistics fail; further dual tuning alone cannot resolve the demonstrated obstruction.",
-    "Controller to publish the new research files."
+    "Seek quantitative motif bounds outside already excluded family neighborhoods.",
+    "Combine structural constraints with chronological score tests without double-counting penalties."
   ],
   "unresolved_dependencies": [
-    "Score interpretation requires Junqi's comparison (9) and alpha_* bracket.",
-    "Betti applications require full-free-graph transfer."
+    "Score application requires Junqi's complete comparison (9).",
+    "Betti application requires full-free-graph transfer."
   ],
   "reopen_revision": null,
   "acceptance_criteria": "triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.\nStatus: DISPATCHED, continuation of J1-20261213-14-R; do not interrupt or duplicate an active execution. Active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6. Observed working HEAD before dispatch: bf6f36038f75bba76c2e66fc4339c8fbd7b4be56. Common domain and acceptance criteria remain those of the 14-window dispatch above.\n\nTask: Continue the existing PARTIAL audit without restarting. Prioritize production high-tail integral replay, exact rational boundary certificates for the residual annulus, and explicit interfaces from the endpoint-price and paired-cell bounds to a positive score gap. Preserve all existing results.\n\nDeliver proof or counterexample, exact hypotheses and constants, reproducible scripts and actual logs, remaining gaps and task acknowledgement. Commit normally on the authorized branch and update the existing PR. No force push or main merge; J1 remains OPEN until integrated independent review. If the previous task is running, record this continuation in its ledger and preserve work.",
@@ -50,8 +49,8 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "75c797ab9b597bbf83728370e87b2db464c14a31",
-  "execution_started_at": "2026-12-16T19:07:02-05:00",
+  "working_head": "cb9b5c04a915960e5651c2cbc4d858720f60bedc",
+  "execution_started_at": "2026-12-16T19:37:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "306a1405df5cddce43242954eb6a9088c5011d6f",
@@ -59,20 +58,18 @@
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For h>0, 0<sigma<h, W=sigma(h-sigma), C=833/200, lambda=(2C+1)/(4C), A=1/2+2C lambda^2, the relaxation minimizing AR+2CL subject to 0<=R<=W, L>=0 and lambda W+2sigma^2<=lambda R+sqrt(hR)+sqrt((W-R)L) reduces exactly to minimizing AR+2C(lambda(W-R)+2sigma^2-sqrt(hR))_+^2/(W-R), with the separately specified R=W boundary.",
-    "At h=6/25 and sigma=3/625, its minimum lies between 41140404880413/7032439839218750000 and 3950468745240044943/665275805725000000000000; the interval width is below 1e-7 and its upper endpoint is below 6e-6."
+    "For finite triangle-free graphs or weighted templates, with i=h-Kf and R=E[i(h-i)], labeled induced densities satisfy E(if)=t_ind(P4)+t_ind(2K2)/2 and (E(if))^2<=hR.",
+    "R=0 exactly when positive-weight support is one complete biclique plus isolates, including the empty graph.",
+    "For h>0, P_J>=A(t_ind(P4)+t_ind(2K2)/2)^2/h, where C=833/200, lambda=(2C+1)/(4C), A=1/2+2C lambda^2."
   ],
-  "counterexamples": [
-    "An exact feasible scalar point disproves a universal penalty lower bound of 6e-6 from the coupled relaxation alone at these moments. No graph realization is asserted.",
-    "For the already excluded .48/.50/.02 biclique-isolate template, comparison (9)'s right side is below -17/1000 even with exact penalty and imbalance. This demonstrates failure of that sufficient test, not failure of the conjecture."
-  ],
+  "counterexamples": [],
   "team_interfaces": {
-    "Junqi": "Receives a certified ceiling on further coupled-relaxation improvement. The uniform-pivot obstruction specializes his previously documented limitation.",
-    "Sicheng": "Endpoint-price bounds remain separate score tests combined by minimum; the scalar primal ceiling is not a score debit.",
-    "Youyang": "No new local-entry theorem; Betti use still requires full-free-graph transfer."
+    "Junqi": "Certified motif lower bounds supply an additional bound on P_J in comparison (9); combine competing penalty bounds by maximum.",
+    "Sicheng": "Combine the resulting score upper with paired endpoint score uppers by minimum; do not add their debits.",
+    "Youyang": "No general local-entry theorem follows; retain the full-free-graph transfer requirement."
   },
-  "proof_status": "Scalar reduction PROVED; rational certificates COMPUTATIONALLY CERTIFIED; score interpretation CONDITIONAL. Failed approach documented. No Lean verification, global equality claim or node closure.",
-  "pending": null,
+  "proof_status": "Structural theorem PROVED; finite regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. General annular separation OPEN. No Lean verification or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/fb91a9168ccce87e613cfa38f89136f5ac9ac3a1",
-  "verified_report_sha": "75c797ab9b597bbf83728370e87b2db464c14a31"
+  "verified_report_sha": "cb9b5c04a915960e5651c2cbc4d858720f60bedc"
 }

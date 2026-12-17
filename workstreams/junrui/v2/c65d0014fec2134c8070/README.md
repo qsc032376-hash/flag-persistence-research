@@ -1,4 +1,42 @@
-## Latest continuation: certified limit of the coupled relaxation
+## Latest continuation: structural meaning of the zero-pivot boundary
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `cb9b5c04a915960e5651c2cbc4d858720f60bedc`.
+
+[Theorem T](MOTIF_BOUNDARY.md) proves the exact identity
+`E(if)=t_ind(P4)+t_ind(2K2)/2` in labeled probability normalization,
+and bounds its square by `h R`. For finite weighted triangle-free
+support, `R=0` holds exactly for a complete biclique plus isolates
+(including the empty graph). This supplies structural information
+missing from S's scalar relaxation, without claiming a stronger
+operator norm inequality or a new annular cutoff.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/motif_boundary.py
+
+[Actual log](motif_boundary.log): 6,227 labeled triangle-free graphs
+with 2 through 6 vertices, 428 zero-R cases and 5,799 positive-R cases.
+Independent motif counts, the operator bound and the support
+classification all passed exact integer/rational checks. The theorem
+is **PROVED**; regressions are **COMPUTATIONALLY CERTIFIED**. No Lean run.
+
+Junqi receives the closed-cell penalty `A(a+b/2)^2/hu` from certified
+motif lower bounds a,b and density upper hu. Its score use remains
+**CONDITIONAL** on the full comparison (9); take the maximum of bounds
+on the same penalty. Sicheng's paired endpoint score upper remains a
+separate test combined by minimum. Youyang still requires full-free-graph
+transfer. The proof records the three actual commits read via git show.
+
+Remaining gaps: a quantitative bound away from biclique-isolate
+families, simultaneous feasible coverage, and positive final score
+margins on the residual annulus. Exact boundary classification alone
+does not establish any of these. No new counterexample or node closure.
+Prior proofs/logs and successful production/interface evidence were
+read and preserved without repeating production. Ledger, scheduling
+and publication remain controller-owned. All new files are in this folder.
+
+## Previous continuation: certified limit of the coupled relaxation
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `75c797ab9b597bbf83728370e87b2db464c14a31`.

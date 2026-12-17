@@ -1,0 +1,5 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/motif_boundary.py
+Exit code: 0
+{"graphs": 6227, "motif_checks": 6227, "positive_R": 5799, "zero_R": 428}
+PASS exact induced P4/2K2 identity, operator bound and zero-R classification through n=6
+No positive motif floor on the residual annulus is asserted; no score exclusion follows alone.
