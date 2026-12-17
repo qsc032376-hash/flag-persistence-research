@@ -110,3 +110,56 @@ The old production jobs were not rerun for this audit.
 | Gott1stT0T | witness.py and audit.py | Check scalar normalizations separately from proofs |
 
 These are suggested review targets only. No peer sign-off is recorded.
+
+**09:17 L7–L10 · CERTIFIED and analytical checks.**
+`python3 -BS edges.py >edges.log` exited 0. [Output](edges.log).
+
+* L7. The archived [high theorem](../residual/high/README.md)
+  includes equality by its liminf hypothesis. The excess margin
+  over $2\cdot10^{-7}$ is $1367574882773/169500000000000000000$.
+  This is arithmetic, not a new production run.
+* L8. For the rows $(k,\sigma/\rho^2)=(.005,1/5),(.007,4/29)$
+  require respectively $h\ge.1945$ or any $h$, fractionally
+  $s\ge\rho>0$ and $\sigma$ no larger than the indicated multiple
+  of $\rho^2$. Then $n\ge c/\rho$ with $c=7.08,6$ respectively
+  suffices for $1/(8n^2)\le k\rho^2/2$ since $4kc^2\ge1$.
+  For integer distance $D_n$ choose $\rho\le D_n-1/(2n)$ at nearest
+  rounding or $\rho\le D_n-1/n$ at floor. Require the moment test
+  at that smaller radius. No finite Betti consequence is assumed.
+* L9. At $h=12789/62500$ the exact scalar interval before edit
+  is $[0,4642508687/125000000000)$ from the variance condition.
+  Both old and new high thresholds exceed this endpoint. The
+  example lies strictly inside but H3 excludes its score.
+* L10. For sets of sizes $.4756,.4988$ inside $.58$, inclusion-exclusion
+  and containment give the sharp interval $[.3944,.4756]$ for
+  intersection, attained by covering the side and by nesting.
+  Degree data alone do not force the value $.409016$ obtained by
+  independent sampling in the specified kernel.
+
+**09:18–09:19 H5 · PROVED, arithmetic CERTIFIED.**
+[Two-neighbor transport](TRANSPORT.md) gives a second exclusion for
+the actual two-density kernel and a bound with arbitrary admissible
+correlations in a stated moment domain.
+`python3 -BS transport.py >transport.log` exited 0.
+
+**09:19–09:20 L11–L12 · boundary checks.**
+`python3 -BS boundary.py >boundary.log` exited 0.
+By [isolates (2)–(5)](../residual/isolates/README.md),
+$e=0$ reduces to $F(x)$ with prefix $h^2/2$ and no contact term.
+For $x=y=1/2$, edit is $g(1/2-\alpha_*)>0$ and the split loss
+is strict. If $x=0$ or $y=0$, $h=0$, contact and core terms vanish,
+even for $c=0$ by the stated convention. Edit is then $\alpha_*(1-\alpha_*)$.
+Only the spanning optimal split has zero edit in this family:
+positive isolate mass forces positive degree discrepancy, and a
+spanning biclique has edit $g(|x-\alpha_*|)$ with $x$ the smaller side.
+On equal pentagon parts every vertex has degree $2/5$, so
+$(h,Q,\sigma,V)=(1/5,4/25,1/25,0)$. This nonbipartite graph clears
+the density floor and fails both the variance and new high-tail
+necessary conditions. It refutes a density-only bipartiteness shortcut,
+not a claim about competitive orders.
+
+**09:20–09:24 H6 · PROVED, arithmetic CERTIFIED.**
+[Stratified deletion](STRATA.md) works at $\sigma\le.22s^2$.
+The first example test at $e=.0015$ failed. At $e=.00143$,
+`python3 -BS strata.py >strata.log` exited 0, including the
+unchanged rational coverage checks and corrected example.
