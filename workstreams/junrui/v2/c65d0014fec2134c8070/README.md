@@ -1,4 +1,49 @@
-## Latest continuation: coupled operator penalty
+## Latest continuation: certified limit of the coupled relaxation
+
+Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
+Actual working HEAD: `75c797ab9b597bbf83728370e87b2db464c14a31`.
+
+[Theorem S](RELAXATION_BARRIER.md) reduces R's scalar relaxation to
+an exact one-variable minimum and supplies a rational feasible primal.
+At the .48/.50/.02 template moments the best possible penalty from
+that relaxation is below 6e-6 and within 1e-7 of the existing dual.
+This is new evidence that further dual tuning cannot recover the
+actual template penalty, which is over 500 times the primal ceiling.
+
+An independent specialization also verifies that comparison (9)'s
+right side is below -17/1000 even with exact template P and I.
+The family is already excluded by Junqi's separate theorem; his
+residual note already documents failure of uniform-pivot tests on
+another kernel. No new excluded annulus or conjecture counterexample
+is claimed. This records a **FAILED APPROACH** and a scalar-relaxation
+**COUNTEREXAMPLE** to a penalty of 6e-6 using only R's constraints.
+
+Actual command, exit 0:
+
+    python -BS workstreams/junrui/v2/c65d0014fec2134c8070/relaxation_barrier.py
+
+[Actual log](relaxation_barrier.log) records exact primal feasibility,
+dual lower bound, bracket width and the full comparison obstruction.
+The scalar reduction is **PROVED**; arithmetic is **COMPUTATIONALLY
+CERTIFIED**. Score interpretation uses the upstream alpha bracket
+and comparison (9); general residual separation remains **OPEN**.
+
+Reviewed via git show: Junqi moments and residual index at
+`306a1405df5cddce43242954eb6a9088c5011d6f`, Sicheng HIGH.md at
+`994566d1b464eaa609271013f488902e7e8933c7`, Youyang
+BETTI_LOCAL_ENTRY.md at `8062abac0d911696285a2959bd60bb2aff13e2d5`.
+Junqi receives a certified limit on further scalar-penalty tuning;
+Sicheng's endpoint bounds remain separate tests combined by minimum;
+Youyang still needs full-free-graph transfer. Next remove known excluded
+families before joint coverage and bring structural/chronological
+information to cells where even the exact uniform-pivot test fails.
+
+Previous proofs/logs and successful production/interface evidence were
+read and preserved without repeating production. No ledger, scheduling,
+Git publication, PR update or node closure was performed. Publication
+metadata remains controller-owned; the HEAD above is provenance only.
+
+## Previous continuation: coupled operator penalty
 
 Status **PARTIAL**; node **LXXVI-J1**; task **J1-20261213-18-R**.
 Actual working HEAD: `19faaf9dd9cbe47267adc9d0937c0822a81619fe`.

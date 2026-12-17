@@ -1,0 +1,4 @@
+﻿{"actual_P": "2254719/664062500", "bracket_width": "9117625643075274575734677/103607187936306565775000000000000", "comparison_9_rhs_upper": "-670631/39062500", "coupled_primal_L": "66882771443259470169/54309125124554650000000000000", "coupled_primal_R": "23806467/12500000000000", "scalar_infimum_lower": "41140404880413/7032439839218750000", "scalar_infimum_upper": "3950468745240044943/665275805725000000000000"}
+PASS exact feasible primal, universal dual, width < 1e-7, actual template moments
+PASS comparison (9) RHS < -17/1000 even with exact P and I; alpha bracket is upstream
+Known excluded family: obstruction to this sufficient test, not to the conjecture

@@ -6,35 +6,35 @@
   "research_branch": "junrui/j2-local-rigidity-radius",
   "acknowledged_at": "2026-12-13T21:36:19-05:00",
   "started_at": "2026-12-13T21:36:27-05:00",
-  "latest_heartbeat": "2026-12-16T18:41:03-05:00",
+  "latest_heartbeat": "2026-12-16T19:11:12-05:00",
   "status": "PARTIAL",
   "mathematical_results": [
-    "Continued LXXVI-J1 / J1-20261213-18-R at HEAD 19faaf9dd9cbe47267adc9d0937c0822a81619fe.",
-    "Proved a rational pivot-penalty certificate retaining the shared variance constraint. On the .48/.50/.02 template it improves exact upstream formula (11) by more than 13/40000000.",
-    "Saved COUPLED_PENALTY.md, coupled_penalty.py, coupled_penalty.log and updated README.md in workstreams/junrui/v2/c65d0014fec2134c8070.",
-    "Publication remains controller-owned; no new commit or PR update performed. Existing PR: https://github.com/qsc032376-hash/flag-persistence-research/pull/19."
+    "Continued LXXVI-J1 / J1-20261213-18-R at HEAD 75c797ab9b597bbf83728370e87b2db464c14a31.",
+    "Proved an exact one-variable reduction of the coupled pivot relaxation and certified its optimum within a rational interval of width below 1e-7.",
+    "Saved RELAXATION_BARRIER.md, relaxation_barrier.py, relaxation_barrier.log and updated README.md in workstreams/junrui/v2/c65d0014fec2134c8070."
   ],
   "dependencies": "PR #18 and PR #9 J1.2/J1.3,",
   "unresolved_gaps": [
     "Uniform positive separation on the remaining residual annulus remains OPEN.",
-    "No complete feasible residual cover with positive score margins established."
+    "No complete feasible cover with positive score margins."
   ],
   "verification_results": [
-    "coupled_penalty.py exited 0: 267 weighted templates, 4272 rational dual checks, 4272 outward-cell checks, 61 zero-penalty cases.",
-    "Exact rational enclosure certified strict improvement over the old square-root formula.",
-    "Successful production and interface evidence preserved without repeating production replay.",
-    "README diff reviewed; git diff --check passed. ledger.json unchanged."
+    "relaxation_barrier.py exited 0 using exact Fraction arithmetic.",
+    "Certified primal feasibility, dual bound, template moments and comparison (9) obstruction.",
+    "Reviewed the README diff; git diff --check passed.",
+    "Preserved successful production/interface logs. Ledger unchanged; publication remains controller-owned."
   ],
   "result_commit_sha": "5150e42246ac38b50f577eca58aae70a6497af5c",
   "pull_request_url": "https://github.com/qsc032376-hash/flag-persistence-research/pull/19",
   "ended_at": null,
   "recommended_next_steps": [
-    "Combine the new rational penalty with Theorem Q and simultaneous edit and imbalance bounds; retain nonpositive cells as OPEN.",
-    "Controller to commit and publish the research files on the authorized branch."
+    "Exclude already settled families before constructing residual coverage.",
+    "Use additional structural or chronological constraints where exact uniform-pivot statistics fail; further dual tuning alone cannot resolve the demonstrated obstruction.",
+    "Controller to publish the new research files."
   ],
   "unresolved_dependencies": [
-    "Score application requires Junqi's complete chronological comparison (9), including rank and curvature inputs.",
-    "Betti application requires full-free-graph transfer."
+    "Score interpretation requires Junqi's comparison (9) and alpha_* bracket.",
+    "Betti applications require full-free-graph transfer."
   ],
   "reopen_revision": null,
   "acceptance_criteria": "triangle-free designated originals, arbitrary completion, unordered normalized masses, s=D_*>0, h>0.1945, V>4e-11, s^2/9<sigma<0.040900, subject to auditing the cited exclusions. Goal: rigorous positive gap below B_* on each fixed positive-distance annulus. Deliver explicit hypotheses, proof or counterexample, dependencies, exact constants, replay commands and actual logs; distinguish conditional and verified results. Commit substantive results normally on the authorized research branch and update the PR; no force push or automatic main merge. Sicheng integrates, Junrui and Youyang independently audit. Do not declare J1 closed without integrated proof. Acknowledge this task ID and record the actual working HEAD.\nStatus: DISPATCHED, continuation of J1-20261213-14-R; do not interrupt or duplicate an active execution. Active node: LXXVI-J1 residual annular exclusion. Shared pinned comparison input: 7c808e7b14b8a871d38a402dc5da35abd0d16cc6. Observed working HEAD before dispatch: bf6f36038f75bba76c2e66fc4339c8fbd7b4be56. Common domain and acceptance criteria remain those of the 14-window dispatch above.\n\nTask: Continue the existing PARTIAL audit without restarting. Prioritize production high-tail integral replay, exact rational boundary certificates for the residual annulus, and explicit interfaces from the endpoint-price and paired-cell bounds to a positive score gap. Preserve all existing results.\n\nDeliver proof or counterexample, exact hypotheses and constants, reproducible scripts and actual logs, remaining gaps and task acknowledgement. Commit normally on the authorized branch and update the existing PR. No force push or main merge; J1 remains OPEN until integrated independent review. If the previous task is running, record this continuation in its ledger and preserve work.",
@@ -50,8 +50,8 @@
     "youyang/adaptive-defect-structure": "8062abac0d911696285a2959bd60bb2aff13e2d5"
   },
   "working_head_at_ack": "d6c2a53fabcfd9aa7ec3aa653d0963b97fd20474",
-  "working_head": "19faaf9dd9cbe47267adc9d0937c0822a81619fe",
-  "execution_started_at": "2026-12-16T18:37:02-05:00",
+  "working_head": "75c797ab9b597bbf83728370e87b2db464c14a31",
+  "execution_started_at": "2026-12-16T19:07:02-05:00",
   "submitted_once": false,
   "reviewed_team_shas": [
     "306a1405df5cddce43242954eb6a9088c5011d6f",
@@ -59,17 +59,20 @@
     "8062abac0d911696285a2959bd60bb2aff13e2d5"
   ],
   "theorem_statements": [
-    "For triangle-free graphs or weighted templates, use Theorem N's quantities with C=833/200, lambda=(2C+1)/(4C), A=1/2+2C lambda^2 and P=A R+2C L. For every u,v>0, let M=max((lambda+u-1/(4v))/A,v/(2C)). Then P>=max(0,[(lambda-1/(4v))W+2sigma^2-h/(4u)]/M), including zero-density faces.",
-    "Under comparison (9), substituting this penalty into Theorem Q gives the conditional score margin (529/2500)ml^2+Plo+(127/100)Elo+LQ, with finite correction h/(2n^2)."
+    "For h>0, 0<sigma<h, W=sigma(h-sigma), C=833/200, lambda=(2C+1)/(4C), A=1/2+2C lambda^2, the relaxation minimizing AR+2CL subject to 0<=R<=W, L>=0 and lambda W+2sigma^2<=lambda R+sqrt(hR)+sqrt((W-R)L) reduces exactly to minimizing AR+2C(lambda(W-R)+2sigma^2-sqrt(hR))_+^2/(W-R), with the separately specified R=W boundary.",
+    "At h=6/25 and sigma=3/625, its minimum lies between 41140404880413/7032439839218750000 and 3950468745240044943/665275805725000000000000; the interval width is below 1e-7 and its upper endpoint is below 6e-6."
   ],
-  "counterexamples": [],
+  "counterexamples": [
+    "An exact feasible scalar point disproves a universal penalty lower bound of 6e-6 from the coupled relaxation alone at these moments. No graph realization is asserted.",
+    "For the already excluded .48/.50/.02 biclique-isolate template, comparison (9)'s right side is below -17/1000 even with exact penalty and imbalance. This demonstrates failure of that sufficient test, not failure of the conjecture."
+  ],
   "team_interfaces": {
-    "Junqi": "Refines the same pivot penalty; combine alternative penalty bounds by maximum.",
-    "Sicheng": "Provides a separate score upper; combine with paired endpoint bounds by minimum, without adding losses.",
-    "Youyang": "Betti consequences require full-free-graph transfer; general local entry remains unproved."
+    "Junqi": "Receives a certified ceiling on further coupled-relaxation improvement. The uniform-pivot obstruction specializes his previously documented limitation.",
+    "Sicheng": "Endpoint-price bounds remain separate score tests combined by minimum; the scalar primal ceiling is not a score debit.",
+    "Youyang": "No new local-entry theorem; Betti use still requires full-free-graph transfer."
   },
-  "proof_status": "Penalty theorem PROVED; rational regressions COMPUTATIONALLY CERTIFIED; score application CONDITIONAL. Residual separation OPEN. No Lean verification or node closure.",
-  "pending": null,
+  "proof_status": "Scalar reduction PROVED; rational certificates COMPUTATIONALLY CERTIFIED; score interpretation CONDITIONAL. Failed approach documented. No Lean verification, global equality claim or node closure.",
+  "pending": "PARTIAL",
   "commit_url": "https://github.com/qsc032376-hash/flag-persistence-research/commit/5150e42246ac38b50f577eca58aae70a6497af5c",
-  "verified_report_sha": "19faaf9dd9cbe47267adc9d0937c0822a81619fe"
+  "verified_report_sha": "75c797ab9b597bbf83728370e87b2db464c14a31"
 }
