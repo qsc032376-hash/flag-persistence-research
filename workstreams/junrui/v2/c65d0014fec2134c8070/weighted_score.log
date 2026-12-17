@@ -1,0 +1,8 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/weighted_score.py
+Working HEAD: e607f9448342f1205941739e3443c3afb9ddcfce
+Exit code: 0
+{"mixtures": 3573, "orders": 1191, "prefixes": 46, "zero_variance": 78}
+PASS exact weighted support, mixed live caps and post-insertion score bounds
+Uncapped scalar relaxation: prefix+A = 1117717/20000000 E = 239/240000 B = 8999991/2000000000
+FAILURE OF APPROACH: uncapped certificate exceeds benchmark even before square-root term
+No full-annulus coverage or new score gap certified

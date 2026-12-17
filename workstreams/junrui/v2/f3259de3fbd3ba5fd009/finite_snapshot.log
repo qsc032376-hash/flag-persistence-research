@@ -1,0 +1,5 @@
+Command: python -BS workstreams/junrui/v2/f3259de3fbd3ba5fd009/finite_snapshot.py
+Exit code: 0
+{"diagonal_cover_checks": 218468, "paired_checks": 131499, "prefixes": 438, "snapshots": 43833, "thinned": 131499, "zero_variance": 1543}
+PASS: exact finite snapshot identities, covers, covariance and finite-degree paired bounds
+Production high-tail replay: NOT performed; full residual annulus: OPEN

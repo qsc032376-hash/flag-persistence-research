@@ -1,0 +1,5 @@
+﻿{"graphs": 70, "orders": 1389, "prefix_checks": 4788, "support_checks": 1389}
+PASS exact lower tails, threshold certificates, outward bins and attained support
+PASS K(2,3) scalar relaxation: energy 281/125000 < pair budget 42/15625
+PASS impossible support 53/1250 exceeds exact 24/625 by 1/250
+Residual annulus OPEN; no graph counterexample or full histogram cover claimed

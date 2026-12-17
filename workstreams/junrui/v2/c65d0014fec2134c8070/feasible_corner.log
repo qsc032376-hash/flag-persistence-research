@@ -1,0 +1,5 @@
+﻿{"cells": 1000, "empty": 829, "feasible_point_checks": 516, "root_cells": 45, "strict_improvements": 113}
+forced_root_exact_improvement 56418213/9163000000
+variance_floor_exact_improvement 55104084107/1190000000000
+PASS variance-constrained corner certificates, equality faces and irrational singleton
+No feasible graph cover or new annular cutoff claimed

@@ -1,0 +1,3 @@
+PASS symmetric caps, trims, fill fees
+s <= 1e-193, fine r=1e-46, v=2e-16, floor(c*10^14)=15973493481480
+s <= 1e-257, fine r=1e-62, v=2e-24, floor(c*10^14)=15981675634975

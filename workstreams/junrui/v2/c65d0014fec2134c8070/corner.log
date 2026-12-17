@@ -1,0 +1,7 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/corner.py
+Exit code: 0
+density_derivative_factor_lower 695867685183/50420157200
+negative_sigma_derivative_lower 1433539697949/648074000000
+{"exact_point_and_identity_checks": 7200, "rectangles": 800, "strict_improvements": 800}
+example_corner_minus_separate_endpoints 6082517123/9567600000000
+PASS exact closed-cell corner certificate; no residual coverage claim

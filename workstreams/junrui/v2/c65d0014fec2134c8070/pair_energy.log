@@ -1,0 +1,15 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/pair_energy.py
+Exit code: 0
+{"graphs": 70, "orders": 1389, "partitions": 2778, "score_duals": 24030, "sharp_bicliques": 189, "zero_intervals": 1398}
+PASS exact pair identities, chronological energy, zero increments and mixed-score duals
+PASS complete bipartite equality cases through n=20
+PASS old boxed feasible energy 221/300000 exceeds pair budget 199/400000
+PASS support dual 369/40000 excludes old feasible value 11/1000 by 71/40000
+Residual annulus OPEN; scalar obstruction is not a graph counterexample
+
+Development record: the first run completed the graph checks but failed
+the illustrative assertion upper == 419/40000. Direct rational evaluation
+gives 369/40000; the stated difference was corrected from 21/40000 to
+71/40000 in both note and checker. The final run above passed. This was
+an arithmetic error in the proposed example value, not a failed graph
+inequality. Existing production and interface logs were not overwritten.

@@ -1,0 +1,6 @@
+Command: python -BS workstreams/junrui/v2/c65d0014fec2134c8070/edge_bin_dual.py
+Exit code: 0
+{"duals": 1740, "forbidden_pairs": 7, "graphs": 75, "thresholds": 580, "uncertain_cells": 580}
+PASS capacities, row sums, rational duals, endpoint thresholds and signed uncertain cells
+PASS 8 blow-ups: exact dual correction 1/324 versus Jensen zero
+Witness outside assigned density domain; residual annulus OPEN

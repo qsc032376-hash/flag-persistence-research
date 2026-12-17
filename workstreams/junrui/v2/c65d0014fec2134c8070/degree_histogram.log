@@ -1,0 +1,7 @@
+﻿{"equality_checks": 1544, "graphs": 1094, "histogram_checks": 11922, "thresholds": 11922}
+PASS exact pair partition, both degree-only bounds, outward bins and signed cell bounds
+PASS constant original-edge sums attain U at every tested threshold
+PASS K(2,3) at r=0: P=U=I=12/625
+PASS K2 plus isolated vertex at r=0: P=U=2/81 < I=4/81
+Residual annulus OPEN; no complete degree/trajectory cover asserted
+Exit code: 0
