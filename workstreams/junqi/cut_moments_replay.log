@@ -1,0 +1,6 @@
+n=2  labeled triangle-free graphs=2  nontrivial cuts=2
+n=3  labeled triangle-free graphs=7  nontrivial cuts=21
+n=4  labeled triangle-free graphs=41  nontrivial cuts=287
+n=5  labeled triangle-free graphs=388  nontrivial cuts=5820
+n=6  labeled triangle-free graphs=5789  nontrivial cuts=179459
+Two-sided Jensen and cross present-missing variance checks passed on 6227 graphs and 185589 cuts modulo exchange.

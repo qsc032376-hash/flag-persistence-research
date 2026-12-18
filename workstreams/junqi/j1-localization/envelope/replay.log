@@ -1,0 +1,6 @@
+Cleared polynomial identities passed on exact interpolation grids.
+Moment and split ranges passed.
+Large p branch passed.
+Small p branch passed, 1686 closed cells.
+Minimum floor in 10^-6 coefficient units: 34817
+Density-only extension passed.

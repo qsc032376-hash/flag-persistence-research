@@ -1,0 +1,5 @@
+n=1  simple_graphs=1  half_integral_cut_checks=3
+n=2  simple_graphs=2  half_integral_cut_checks=18
+n=3  simple_graphs=8  half_integral_cut_checks=216
+n=4  simple_graphs=64  half_integral_cut_checks=5184
+n=5  simple_graphs=1024  half_integral_cut_checks=248832

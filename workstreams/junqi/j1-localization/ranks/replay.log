@@ -1,0 +1,9 @@
+C < 4164227449 / 10^9 < 4.165
+Imbalance corrections passed: 1.27 always, 1.60 above .39 inclusive.
+Rank primitives, endpoint estimates and pivot identity passed.
+h >= 0 N = 80 loss coefficient >= 4049/40000
+h >= 0 N = 42 loss coefficient >= 143/105000
+h >= 389/2000 N = 51 loss coefficient >= 3452009587/33986400000
+h >= 389/2000 N = 27 loss coefficient >= 67763827/17992800000
+h >= 6/25 N = 44 loss coefficient >= 3708347/36652000
+h >= 6/25 N = 23 loss coefficient >= 34141/95795000

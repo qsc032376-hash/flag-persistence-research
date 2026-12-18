@@ -1,0 +1,6 @@
+h <= .19459467983998, score <= .043727294221440456, strict margin 17/31250000000000000
+Exact positive gate sigma >= 10^-3704
+global total 4096 low h 3072 contradictions 948 listed 76
+orientations 1896 splits 56 leaves 1952 rules {'A': 751, 'C': 2, 'E': 2, 'I': 47, 'J': 21, 'Q': 3, 'T': 1034, 'V': 92, 'd': 13, 'h': 5, 'p': 38}
+focused total 256 low h 0 contradictions 253 listed 3
+orientations 506 splits 0 leaves 506 rules {'A': 239, 'E': 1, 'J': 2, 'T': 264}

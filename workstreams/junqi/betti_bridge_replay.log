@@ -1,0 +1,7 @@
+Tree-first order: 14 initial tree edges, 38 free edges on 15 vertices, 24 cycle inversions.
+K8 then disjoint K5,5 on 18 vertices: l=21, cycle inversions=336, displacement bound=84.
+Unequal clones (5,6,5,6) on 28 vertices: Q=16484, P >= Q - (n-1)N = 6278 over GF(2) and GF(3).
+Checked sorting and cycle inversions on 720 four-label orders over GF(2) and GF(3).
+Checked free graphs and original lifetimes for 2880 two-clone expansions.
+Recomputed homology on one expansion per labeled prefix (41), both fields.
+Checked 36576 marked lifts with clone sizes (2,1,2,3), strict and tied suffix times, and all admissible integer death tags.

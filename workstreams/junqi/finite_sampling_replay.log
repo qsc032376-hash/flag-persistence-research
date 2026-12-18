@@ -1,0 +1,9 @@
+n  labeled_graphs  graph_partitions  samples  aligned_minimizers
+1 1 1 1 1
+2 2 4 6 4
+3 7 35 70 24
+4 41 615 1681 400
+5 388 20176 76048 7200
+Total 439 20831 77806 7629
+Exact neighborhood, triple, conditional moment, phi and edit checks passed.
+Aligned fixed-cut expectation and bounded differences passed.

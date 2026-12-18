@@ -1,0 +1,5 @@
+REJECT missing leaf
+REJECT interior gap, same count
+REJECT overlap, same count
+REJECT unsupported score reduction
+REJECT false density exclusion

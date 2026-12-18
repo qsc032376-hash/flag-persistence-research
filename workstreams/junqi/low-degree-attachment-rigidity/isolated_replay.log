@@ -1,0 +1,10 @@
+Unrestricted full-graph DP agrees with synchronized single-star DP
+core 1, isolates 1: 1 labelled triangle-free core graphs
+core 1, isolates 2: 1 labelled triangle-free core graphs
+core 2, isolates 1: 2 labelled triangle-free core graphs
+core 2, isolates 2: 2 labelled triangle-free core graphs
+core 3, isolates 1: 7 labelled triangle-free core graphs
+core 3, isolates 2: 7 labelled triangle-free core graphs
+core 4, isolates 1: 41 labelled triangle-free core graphs
+core 4, isolates 2: 41 labelled triangle-free core graphs
+Total exact comparisons: 102

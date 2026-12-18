@@ -1,0 +1,15 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+lean -DwarningAsError=true -o /tmp/LowDegreeAttachmentAlgebra.olean LowDegreeAttachmentAlgebra.lean
+'FlagPersistence.LowDegree.centeredPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.delaySwitch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.doubledFillArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.centeredEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.reserveSharedLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.inactiveMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.activityBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.emptyFaceMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.overlapCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.retainedModulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.localEditSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlagPersistence.LowDegree.sharpEditBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0

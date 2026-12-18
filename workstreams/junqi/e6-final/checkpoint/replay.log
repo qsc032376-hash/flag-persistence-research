@@ -1,0 +1,4 @@
+clock 0 residual cap 1/100000 certified loss >= 241323041/50000000000000
+clock 1/1000 residual cap 1/200000 certified loss >= 83513581/10000000000000
+clock 3/2000 residual cap 1/500000 certified loss >= 463589337/50000000000000
+clock 19/10000 residual cap 0 certified loss >= 10613921/2000000000000

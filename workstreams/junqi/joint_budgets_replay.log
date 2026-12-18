@@ -1,0 +1,20 @@
+python3 -BS certify_joint_boxes.py
+Outward Farkas sum (0, Fraction(0, 1), Fraction(2, 5), Fraction(0, 1), Fraction(-157367, 250000000))
+halfwidth 3/100000 strict sigma gap 22667727243823/9574382777343750
+halfwidth 1/20000 strict sigma gap 1777389478469/765959367187500
+halfwidth 1/1000 strict sigma gap 380015343/3831859375000
+Strict variance gap 74042031853/4560240000000
+positive_defect [('4519/10000', '1/2')]
+variance [('1339/5000', '1371/5000')]
+Two projection witnesses checked. Exact certificate matches archive.
+
+python3 -BS cover_joint_budgets.py
+global 2097152 {'?': 243932, 'D': 272, 'G': 1783968, 'M': 24000, 'V': 42968, 'W': 1860, 'X': 152}
+focused 1048576 {'?': 57765, 'G': 949032, 'M': 41632, 'W': 147}
+Exact joint cover matches archive.
+
+python3 -BS verify_joint_budgets.py
+439 triangle-free labeled graphs on 1..5 vertices.
+59219 assignments with |X| <= |Y| including empty blocks.
+12322 assignments with positive common-witness mass.
+XOR, incidence, overlap and cover containment checks passed.

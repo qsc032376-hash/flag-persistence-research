@@ -1,6 +1,8 @@
 # Transfer audit and reproduction record
 
-The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, uniformly in the coefficient field. A complete blow-up with $r$ nonempty classes has a fixed-prefix upper transfer with error $O(n^{7/2}+rn^3)$ for triangle-creating suffixes. The archive's 12-vertex competitor has 24 bars of total length 520. The balanced candidate has 25 bars of total length 519. The difference between maximizing bar count and maximizing their total length is already visible on these two filtrations. [Proofs, §§2–6](TRANSFER.md)
+The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, uniformly in the coefficient field. A complete blow-up with $r$ nonempty classes has a fixed-prefix upper transfer with error $O(n^{7/2}+rn^3)$ for triangle-creating suffixes. For an arbitrary order the limiting comparison uses the full free graph. At each triangle-free cut limit of the full free graph, the optimized Betti envelope equals the marked lifetime envelope. [How to apply the local theorem](BETTI_BRIDGE.md) · [Independent analytical audit](PR9_AUDIT.md) · [Normal reverse construction](REVERSE_TRANSFER.md)
+
+The archive's 12-vertex competitor has 24 bars of total length 520. The balanced candidate has 25 bars of total length 519. The difference between maximizing bar count and maximizing their total length is already visible on these two filtrations. [Proofs, §§2–6](TRANSFER.md)
 
 ## Status of the implications
 
@@ -11,11 +13,89 @@ The unrestricted Betti and prefix-only optima differ by at most $O(n^{7/2})$, un
 | Betti persistence through an arbitrary designated prefix is at least its optimal reward minus $N(n-1)$ | Proved | Equation (3), arbitrary suffix, $N=\binom n2$ |
 | A fixed-prefix reward upper bound transfers to arbitrary Betti continuations of that prefix | False in general | The spanning double star in §5 has $O(n^3)$ reward and a continuation with $\Theta(n^4)$ Betti persistence |
 | A reward bound on a complete blow-up transfers to its optimal legal Betti continuation | Proved with finite error | Equation (8) uses the reward optimum over all suffixes. A maximal triangle-free prefix makes every suffix legal |
+| A local estimate applies at the limiting target edit of the full free graph | Proved analytically, conditional on entry | Normal sorting and the fixed-cut-limit upper preserve this edit. The Betti sum also pays for displaced free edges. [Bridge §§2–4](BETTI_BRIDGE.md) |
+| At each fixed triangle-free free-graph limit the optimized Betti envelope is $V_W$ | Proved uniformly over fields | [Normal witnesses and actual death marks](REVERSE_TRANSFER.md). The approximating free graphs may be chosen. |
+| Finite representative sampling controls intrinsic target edit | Proved with explicit errors | [Finite comparison](FINITE_SAMPLING.md) for any partition, with a local Betti consequence for an aligned partition |
+| Every near-optimal Betti order enters the local neighborhood | Open for the free graph, false for an arbitrary initial segment | The missing input is strict far-set separation. The longest triangle-free prefix can be a spanning tree. [Scope and stability](BETTI_BRIDGE.md) |
 | A uniform reward bound transfers to the unrestricted Betti optimum | Proved with finite error | Equation (1). Both optima have the same field-independent leading coefficient |
 | The published balanced construction is globally optimal | Disproved over every field | $520>519$ at $n=12$. The explicit $7:9$ family also exceeds the balanced leading coefficient by $77/98304$ along multiples of 16 |
 | The best choice of a spanning biclique is globally optimal | Open in this audit | The transfer determines the leading coefficient only after a matching global lifetime bound and lower construction. Exact finite extremizers require a further argument |
 
 The equations here refer to [TRANSFER.md](TRANSFER.md). The finite counterexample originates in [Phase III](../../phases/persistence_phase3/README.md). Its proof in §6 uses the join formula and supplies a six-by-six certificate for the optimal balanced continuation. No full optimization at 12 vertices or claim about the least size of a counterexample is needed.
+
+## Joint structural budgets
+
+The [separate LXXIII-E investigation](JOINT_BUDGETS.md) uses the published LX test domains. The positive-defect box is infeasible after adding fixed Jensen tangents, and the variance box violates a cut inequality. The larger seven-coordinate projection has [unresolved cells](joint_cover.json), including realizable prefix projections. It leaves macroscopic separation open.
+
+The [E5 and E6 update](E5_E6.md) proves a strict lifetime gap throughout the released variance domain, the narrow unconditional focus entry strip and several broader classes. The [new joint ledger](e6-joint/README.md) distinguishes arbitrary-order exclusions from stationarity tests. Both the released focus domain and global separation remain open.
+
+The [E6 follow-up](e6-final/README.md) replays the canonical cover and gives [one rational upper per row](e6-final/ledger.csv). Of 76 global rows, nine fail the structural tests above the density gate, rows 44, 71 and 74 have strict all-order score bounds, and 64 remain open. All three focused rows remain open. The [uniform asymptotic upper](e6-final/envelope/README.md) is $0.045349832739459363$. The [labelled regressions](e6-final/labelled/README.md) reject both spurious histories. The independent arithmetic and potential replay does not certify global separation or Lean formalization.
+
+The [next E6 certificate](e6-next/README.md) supersedes those counts and bounds. It adds all-order exclusions for global rows 1–3 and 15. The resulting [ledger](e6-next/ledger.csv) has seven strict score rows, nine structural exclusions on the residual domain and 60 open global rows. The unrestricted limiting upper is $.045267823866514259$. The common upper on the three focused rows is $.045237348793137020$. All three remain open. The [residual file](e6-next/open.csv) separates actual prefixes from the bounds that are still too high. Macroscopic separation remains unproved.
+
+The [degree history certificate](e6-chain/README.md) improves the unrestricted limiting upper to $.044977025277618004$ and the focused upper to $.044946420793777187$. It follows each original across time and adds eight strict global rows (30, 33–36 and 63–65). The [current ledger](e6-chain/ledger.csv) has 15 strict score rows, nine structural exclusions on the residual domain and [52 open rows](e6-chain/open.csv). Row 66 alone gives the largest upper. All three focused rows and macroscopic separation remain open.
+
+## J1 prescribed edit and annuli
+
+[PR 18 §§2–3 follow-up](j1-localization/README.md) gives the exact minimum
+and maximum possible target edit at fixed $(h,\sigma)$ throughout
+$h\ge.24$, and also for $h\ge.1945$ when $\sigma\le.00215$.
+For **all** densities and every chronological suffix, with $s=D_*$,
+the limiting score satisfies $q\le B_*-.101s^2$ if $\sigma\le s^2/15$
+and $q\le B_*-.006s^2$ if $\sigma\le s^2/9$. The [finite version](j1-localization/ANNULI.md)
+adds $1/(8n^2)$ at the fractional target. The free-graph bridge transfers
+the limiting bounds to Betti persistence. Positive-distance competitors
+with $\sigma>s^2/9$ remain outside this test. [Exact arithmetic and finite regressions](j1-localization/README.md#reproduction-and-proof-status)
+are separate from the analytical proofs. No Lean verification is claimed.
+
+### J1 residual annuli and production audit
+
+The [continuation and exact replay](j1-localization/residual/README.md)
+extend the all-density exclusion to $\sigma\le4s^2/29$ with loss
+$.007s^2$. For $h\ge.1945$ the [joint deletion estimate](j1-localization/residual/heavy/README.md)
+reaches $\sigma\le s^2/5$ with loss $.005s^2$.
+Every [complete biclique plus isolates](j1-localization/residual/isolates/README.md)
+has loss at least $s^2/50$. The $.48,.50,.02$ benchmark has limiting
+score below $.043294$, with a [separate perturbation theorem](j1-localization/residual/isolates/STABILITY.md).
+The [moment comparison](j1-localization/residual/moments/README.md)
+retains the pivot variances and excludes a further strip.
+The limiting [small-variance](j1-localization/residual/variance/README.md)
+and [high triple mass](j1-localization/residual/high/README.md)
+thresholds are $5\cdot10^{-9}$ and $.040875$ respectively.
+The positive-distance problem for the remaining intermediate parameters
+is open. All Betti applications above require the full free graph.
+
+### J1 continuation and the remaining separation lemma
+
+The [new cover ledger](j1-localization/continuation/COVER.md)
+excludes $s\ge.152176$, $h\ge.24925$ and, separately, $\sigma\le.22s^2$
+at positive distance. The last test has quadratic coefficient .0027
+at $h\ge.1997$ and .000035 at arbitrary density. The [small-defect
+implication](j1-localization/continuation/ENTRY.md) also covers
+$\sigma\le10^{-3412}$ using D's intermediate estimates. The
+[weighted merge](j1-localization/continuation/POOL.md) encloses
+the optimized three-class value between .04069973433710 and
+.04069973433851. [Degree and fill estimates](j1-localization/continuation/CAPS.md)
+cover all suffixes of the three .23 delayed examples on closed
+subdomains, leaving all three whole focused rows open. A five-cycle
+in global row 61 survives the tabulated sufficient tests. J1 and
+macroscopic separation remain open. [Proofs and offline replay](j1-localization/continuation/README.md).
+
+### J1 follow-up on bipartite cores and contacts
+
+The [next packet](j1-localization/contacts/README.md) proves that
+at liminf score at least $B_*$, peeling vertices of degree at most
+$4/11$ of the current order must eventually always leave a bipartite
+graph on more than 51.2% of the vertices. This also holds on actual
+full free graphs of Betti orders by a [codegree distribution argument](j1-localization/contacts/CORE.md).
+The [row 61 pentagon](j1-localization/contacts/BALL.md) was already
+covered by XL. The new upper is $.043722649209$ throughout cut
+distance $.0018$. The [contact bound](j1-localization/contacts/CONTACT.md)
+proves a full quadratic and a cubic penalty for two 5% omission caps,
+including an extension to weighted supports. It gives new
+[subdomains on each focused row](j1-localization/contacts/FOCUS.md).
+Three whole focused rows and 52 global rows remain open. No global
+optimality or kernel verification is claimed.
 
 ## Reproduction
 

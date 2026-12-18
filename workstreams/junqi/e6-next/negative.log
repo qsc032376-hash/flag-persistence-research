@@ -1,0 +1,10 @@
+REJECT zero gate
+REJECT unproved score promoted
+REJECT input indices changed
+REJECT invalid defining pointer
+REJECT damaged support leaf
+REJECT new ledger zero gate
+REJECT focused row promoted
+REJECT optimistic strict score
+REJECT variance upper understated
+REJECT focused witness relabelled

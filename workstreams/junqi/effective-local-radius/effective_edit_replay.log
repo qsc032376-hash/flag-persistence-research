@@ -1,0 +1,8 @@
+Rational domain and coefficient checks passed for tau <= 10^-54.
+Competition threshold 5/76 < 1/15.
+First-order competition retains (11/30) D^2/t and R/t.
+Larger-side mean constant 820 and good-root Markov constant 204 passed.
+5789 labeled triangle-free graphs on 6 vertices.
+155 eligible graph/cut/cap cases passed the absorption checks.
+2880 prefix/order choices on 4 vertices verified the exact lift.
+1920 half-integral block-cut cases respected integral-size rounding.

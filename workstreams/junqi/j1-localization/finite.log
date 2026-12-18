@@ -1,0 +1,9 @@
+labels=2 histories=2 max credits using all labels=1
+labels=3 histories=18 max credits using all labels=1
+labels=4 histories=2880 max credits using all labels=2
+n=1 triangle-free graphs=1 minimizing cuts=1
+n=2 triangle-free graphs=2 minimizing cuts=2
+n=3 triangle-free graphs=7 minimizing cuts=13
+n=4 triangle-free graphs=41 minimizing cuts=47
+n=5 triangle-free graphs=388 minimizing cuts=871
+n=6 triangle-free graphs=5789 minimizing cuts=7634

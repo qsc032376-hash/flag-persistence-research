@@ -1,0 +1,9 @@
+Six-vertex arbitrary-interleaving states checked: 340480
+Exact-radii weighted witnesses early-high 5888
+Exact-radii weighted witnesses early-low-slack 1024
+Exact-radii weighted witnesses early-low-trim 4608
+Exact-radii weighted witnesses late 9216
+Exact-radii weighted witnesses middle-large-slack 4608
+Exact-radii weighted witnesses middle-small-slack 16128
+Checked cumulative middle/late fill reserves >1/250.
+Weak-floor and final-edit norm-square constants: 58, 21; root-loss factor 1/48000000000000000000000000000000000000000000000000

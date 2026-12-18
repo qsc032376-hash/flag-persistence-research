@@ -1,0 +1,15 @@
+{
+  "full": [
+    {
+      "states": 8192,
+      "strict_old_survivor_inclusions": 6357,
+      "schedules": 32
+    },
+    {
+      "states": 131072,
+      "strict_old_survivor_inclusions": 97162,
+      "schedules": 32
+    }
+  ],
+  "partial_mixed_states": 8192
+}

@@ -1,0 +1,7 @@
+{
+  "union_configurations": 65536,
+  "tested_orders": 240,
+  "exact_bound_on_error_over_delta": "1277171033/2160000000",
+  "bad_population_bound_over_delta": "11466049151569/21600000000000",
+  "mixed_bound_over_delta": "1401043/10000000"
+}

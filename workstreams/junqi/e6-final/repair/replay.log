@@ -1,0 +1,11 @@
+delta 5000/10^6  I < 329/10^6  witness I = 32801/10^8
+delta 6000/10^6  I < 442/10^6  witness I = 44101/10^8
+delta 6500/10^6  I < 504/10^6  witness I = 50301/10^8
+delta 6750/10^6  I < 536/10^6  witness I = 53501/10^8
+delta 7000/10^6  I < 569/10^6  witness I = 56801/10^8
+delta 7150/10^6  I < 589/10^6  witness I = 58801/10^8
+delta 7300/10^6  I < 609/10^6  witness I = 60801/10^8
+delta 7500/10^6  I < 637/10^6  witness I = 63601/10^8
+delta 8000/10^6  I < 708/10^6  witness I = 70701/10^8
+delta 9930/10^6  I < 1016/10^6  witness I = 101501/10^8
+6400 quartic cells positive. All lower witnesses passed.

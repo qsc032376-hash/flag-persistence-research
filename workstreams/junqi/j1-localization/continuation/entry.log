@@ -1,0 +1,5 @@
+PASS sigma <= 2 * 10^(-3703), loss coefficient >= 49999999999959/100000000000000
+edit loss 1598167563/10000000000 inside floor 1e-13 1598167563500 outside floor 1984750699009
+PASS sigma <= 1 * 10^(-3412), loss coefficient >= 39/10000
+edit loss 383/100000 inside floor 1e-13 38363060106 outside floor 1984750699009
+PASS moment entry slopes 8,17

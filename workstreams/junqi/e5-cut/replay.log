@@ -1,0 +1,6 @@
+Focus setup, variance tradeoff and final split inequalities passed
+Focus first rejections {'edge overlap': 26931, 'holes': 9834, 'incidence': 421, 'neighbors': 12496, 'variance': 48}
+Closed boxes visited 99459 maximum depth 70 unresolved 0
+Variance inequalities passed
+Focus pentagon h 0.24007000001248287931 sigma 0.007576368055679265446947729014 V 0.0019592123328294951748153818825278956956 I 0.0009678231054201398
+Variance pentagon h 0.19707000232799 sigma 0.0000470077419824784 V 0.0416766513157915855218502396 I 0.000000632
