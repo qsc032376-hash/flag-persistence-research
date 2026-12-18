@@ -1,0 +1,17 @@
+central slack coefficients 1 193/200 73/80 23/24
+leader margin 1/4 313/1000 1633774659/2500000000000
+leader margin 313/1000 7/20 35559/25000000
+leader margin 7/20 1/2 41203/50000000
+lag mass 21/50 43/100 reserve 1702613/187500000000 cost 4062253/600000000000
+integral ceiling /1e12 622876142425 bill 9072557/50000000
+lag mass 43/100 9/20 reserve 3159057/100000000000 cost 27/1000000
+integral ceiling /1e12 493994010507 bill 8223059/50000000
+lag mass 9/20 1/2 reserve 43227/400000000 cost 1/15360
+integral ceiling /1e12 405020366206 bill 1020173/6250000
+lag mass 1/2 29/50 reserve 141/320000 cost 7569/50000000
+integral ceiling /1e12 318587710908 bill 257441/1562500
+late debit at least 49329/250000
+PASS two caps 1/20, direct fill prices
+early split per uY at least 24843/1000000 required at most 61131/2500000
+mixed support central 5128/390625 relative cubic error at most 3629942001/5200000000000
+PASS full cubic, support relaxation 9993/10000 at all splits

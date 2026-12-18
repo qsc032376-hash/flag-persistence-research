@@ -1,0 +1,64 @@
+Verified all split bands, augmented-mass rectangles and 512-term rational tails.
+central slack coefficients 1 193/200 73/80 23/24
+leader margin 1/4 313/1000 1633774659/2500000000000
+leader margin 313/1000 7/20 35559/25000000
+leader margin 7/20 1/2 41203/50000000
+lag mass 21/50 43/100 reserve 1702613/187500000000 cost 4062253/600000000000
+integral ceiling /1e12 622876142425 bill 9072557/50000000
+lag mass 43/100 9/20 reserve 3159057/100000000000 cost 27/1000000
+integral ceiling /1e12 493994010507 bill 8223059/50000000
+lag mass 9/20 1/2 reserve 43227/400000000 cost 1/15360
+integral ceiling /1e12 405020366206 bill 1020173/6250000
+lag mass 1/2 29/50 reserve 141/320000 cost 7569/50000000
+integral ceiling /1e12 318587710908 bill 257441/1562500
+late debit at least 49329/250000
+PASS two caps 1/20, direct fill prices
+early split per uY at least 24843/1000000 required at most 61131/2500000
+mixed support central 5128/390625 relative cubic error at most 3629942001/5200000000000
+PASS full cubic, support relaxation 9993/10000 at all splits
+edit coefficients direct .148, deletion up to D^2 .127
+focus deletion 0 upper 510906495036814192771511/11687500000000000000000000 ceiling /1e12 43713924710 margin at target 334230536026209/25000000000000000000
+focus deletion 1/12500 upper 183484927926847821230929304582730159627/4196166992187500000000000000000000000000 ceiling /1e12 43726793588 margin at target 12505536026209/25000000000000000000
+cell 14 17 0 0 0 0 0 a,l,t 58/125 1/100 531/125000 v 1848528434449/66221523369940
+  sigma 1919948167568258671036963332141/252615064124832153320312500000000 pivot 67/125 canonical holes 2151/250000
+  support holes 531/3125000 inside 836107443/24287500000 upper /1e12 43480958572
+cell 15 16 0 0 0 0 0 a,l,t 49/100 0 5447/500000 v 5286506904403/249474323205180
+  sigma 478531175618670645786358393/63055507500000000000000000000 pivot 1528749827/3090956250 canonical holes 9538236888076404144864457/623685808012950000000000000
+  support holes 5447/12500000 inside 24722203/637500000 upper /1e12 42981085707
+cell 15 16 0 0 1 0 0 a,l,t 461/1000 0 2951/1000000 v 2910161268605007/100822302366029420
+  sigma 384374025240246421822900027039309/50560354790000000000000000000000000 pivot 14999650646239/28727474312500 canonical holes 381833855171825204548617787039309/23239540695369781310000000000000000
+  support holes 2951/25000000 inside 4260035479/126775000000 upper /1e12 43520880955
+unchanged focused open IDs 1 2 3
+unchanged global open IDs 4 5 7 8 10 11 13 14 16 17 18 19 21 22 23 24 25 26 27 28 29 31 32 37 38 39 40 41 42 43 48 49 50 52 53 54 55 56 57 58 59 60 61 62 66 67 69 70 72 73 75 76
+density ceilings 43725083654649687/1000000000000000000 43399378833354607/1000000000000000000 low margin 27632084892017/12500000000000000000
+PASS template identities and all rotations
+core 4/11 density,score 30 710 max /1e12 43722995998 margin at target 107355536026209/25000000000000000000 retained square 1967/7500
+core 3/8 density,score 12 34 max /1e12 43648835699 margin at target 1932355536026209/25000000000000000000 retained square 122/625
+pentagon only 231517469413890583/5400000000000000000 ceiling /1e12 42873605448
+cut radius 9/5000 upper 274025408053068244843445968380899387/6267356004586395664132387200000000000 ceiling /1e12 43722649209 margin 227437109346178619910981988841284355039/48963718785831216126034275000000000000000000
+rank regression n, prefixes including empty, states, comparisons, positive 3 7 26 26 3
+rank regression n, prefixes including empty, states, comparisons, positive 4 41 636 1272 214
+rank regression n, prefixes including empty, states, comparisons, positive 5 388 43168 129504 26467
+PASS CHRONOLOGY 1 exact pseudo-score 87501755957/2000000000000
+REJECT CHRONOLOGY 1 - decreasing side clock, increments 82369/8000000, -82369/8000000
+REJECT CHRONOLOGY 2 - side 1 changed old labels
+PASS CHRONOLOGY 2 maxima 2267/10000 2067/10000 weighted loss 1/2500 integrated loss 1/37500000
+REJECT no B event, swapped B labels - side 1 changed old labels
+REJECT no B event, replaced B edge - lost actions [(2, 3)]
+REJECT cross labels replaced - lost actions [(0, 3)]
+REJECT reused cross fill - duplicate edge
+REJECT no lift even after forgetting all action labels - lost 3 above incident bound 2
+REJECT internal labels replaced - lost actions [(1, 2)]
+REJECT adjacent windows cannot splice - lost actions [(1, 2)]
+REJECT forged cover - endpoint disagrees with fixed prefix
+REJECT forged live set - endpoint disagrees with fixed prefix
+REJECT forbidden activating pairs - label 0 cannot be activated
+REJECT two odd components - side 0 below the edge-cover minimum
+PASS complete chain Window(lower=22, upper=30, witness_score=27, order=((0, 2), (0, 4), (2, 3), (1, 2), (3, 5), (4, 5), (0, 5), (1, 3), (1, 4), (2, 5)))
+PASS all checkpoint windows including empty windows 10
+REJECT wrong order - order does not realize this batch
+REJECT one event twice - duplicate edge
+PASS activating matching ((0, 2), (1, 3))
+PASS activating matching ((0, 2), (1, 4), (3, 5))
+PASS empty suffix
+PASS fixed inputs and finite regressions. J1 and global separation OPEN.

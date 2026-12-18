@@ -15,6 +15,15 @@ to a spanning complete biclique of masses $a,b$, with fractional cuts.
 In a graphon this is the infimum of $h+ab-2\int_{A\times A^c}W$
 over sets of mass $a$ on an atomless extension.
 
+**18 December 2026 · J1 remains OPEN.** [Bipartite core and
+contact theorems](contacts/README.md) add a necessary condition on
+the full free graphs of competitive Betti orders and a sufficient
+all-order payment theorem under two 5% caps. The [mixed support
+application](contacts/FOCUS.md) reaches subregions on each focused
+row. The [weighted pentagon](contacts/BALL.md) in row 61 and a
+closed cut neighborhood have strict upper bounds. All three whole
+focused rows and 52 global rows remain open.
+
 **17 December 2026 · J1 remains OPEN.** The [continuation ledger](continuation/LEDGER.md)
 acknowledges the historical dispatches below and records all 29 items.
 [New cover](continuation/COVER.md) · [two-sided degree tests](continuation/CAPS.md)

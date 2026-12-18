@@ -81,6 +81,22 @@ subdomains, leaving all three whole focused rows open. A five-cycle
 in global row 61 survives the tabulated sufficient tests. J1 and
 macroscopic separation remain open. [Proofs and offline replay](j1-localization/continuation/README.md).
 
+### J1 follow-up on bipartite cores and contacts
+
+The [next packet](j1-localization/contacts/README.md) proves that
+at liminf score at least $B_*$, peeling vertices of degree at most
+$4/11$ of the current order must eventually always leave a bipartite
+graph on more than 51.2% of the vertices. This also holds on actual
+full free graphs of Betti orders by a [codegree distribution argument](j1-localization/contacts/CORE.md).
+The [row 61 pentagon](j1-localization/contacts/BALL.md) was already
+covered by XL. The new upper is $.043722649209$ throughout cut
+distance $.0018$. The [contact bound](j1-localization/contacts/CONTACT.md)
+proves a full quadratic and a cubic penalty for two 5% omission caps,
+including an extension to weighted supports. It gives new
+[subdomains on each focused row](j1-localization/contacts/FOCUS.md).
+Three whole focused rows and 52 global rows remain open. No global
+optimality or kernel verification is claimed.
+
 ## Reproduction
 
 From the repository root, run the following command with standard Python 3.10 or later and assertions enabled.

@@ -301,3 +301,17 @@ and several internal sets, leaving the pointwise strict inequality
 in [§4](COVER.md#4-what-remains-necessary-and-sufficient) open.
 The generalized global conjecture and full E6 certificate remain
 open. Partial tests and small examples do not establish either.
+
+### 18 December · follow-up on H6, H8 and H11
+
+Clean local and remote starting commit
+580f9a9429c3ed44f23b479fe6b67875f88120cf.
+[New results and fixed-tape replay](../contacts/README.md).
+The H6 obstruction now has an all-order neighborhood bound. XL
+already covered the weighted pentagon itself. H8 has an all-order
+payment proof under degree or support caps. The full free graph
+application uses the nonedge codegree measures of [CORE §5](../contacts/CORE.md)
+to pass through the limiting envelope. A direct comparison to the
+individual free graph's reward was not assumed. H11 remains partial.
+The old receipts are unchanged. No full-row status change, external
+acceptance or Lean verification is recorded.

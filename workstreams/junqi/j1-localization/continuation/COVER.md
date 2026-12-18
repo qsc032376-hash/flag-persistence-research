@@ -136,6 +136,12 @@ one gives $V_W\le.041376145997$ for **any** arrangement with these
 degree bounds and mean. The fractional center itself has the
 [separate narrow enclosure](POOL.md).
 
+**Scope update, 18 December.** The statement below concerns the
+tests tabulated in this note. The example already fits an XL box.
+The [rank estimate](../contacts/BALL.md) now supplies a stronger
+upper and excludes its full closed cut ball of radius $.0018$.
+The rest of row 61 is not settled.
+
 **Still outside the tabulated union.** On a five-cycle take successive
 class weights $(6,5,3,3,3)/20$, with complete consecutive rectangles.
 Then
@@ -213,6 +219,12 @@ whenever **some** such partition exists. Structural equality at
 the remaining faces, including $s=\rho$, is unresolved unless
 a score test applies. There is no assertion of attainability for
 the whole projected region.
+
+The [next packet](../contacts/README.md) further requires a
+retained induced bipartite subgraph as in [CORE §4](../contacts/CORE.md),
+excludes the weighted pentagon neighborhood, and removes all
+positive-edit cases covered by [the contact bounds](../contacts/FOCUS.md).
+These extra tests preserve the equivalence below.
 
 The missing lemma is pointwise $V_W<B_*$ on this remainder for
 every $\rho>0$. Equivalently, rule out a marked order of value at
