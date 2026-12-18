@@ -1,0 +1,4 @@
+N 250 loss coefficient at least 190753283/1875000000
+N 170 loss coefficient at least 59397577/578000000
+N 150 loss coefficient at least 23002561/225000000
+triangle-free graphs [1, 2, 7, 41, 388, 5789] total 6228
