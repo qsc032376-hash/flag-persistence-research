@@ -1,0 +1,9 @@
+# E: embedding identity exact on 3000 random (H, G, order) triples
+# F: discrete fill-kill game: exact minimum >= kappa*D'(D'+1)/2 on 250 random instances (84 tight); C5 pair columns: loss 33, kappa 3/2, D' 6
+# C: 6B* - a/2 >= 0.046071744094 (independent face loss; PR #7)
+# C: uniform C5: face P2 max in [0.160153335095, 0.160153335095], whole-graph face loss >= 0.102210430234
+# C: uniform C7: face P2 max in [0.162826605864, 0.162826605864], whole-graph face loss >= 0.099537159465
+# C: uniform C9: face P2 max in [0.164311756291, 0.164311756291], whole-graph face loss >= 0.098052009038
+# C: uniform C21: face P2 max in [0.167282057145, 0.167282057145], whole-graph face loss >= 0.095081708184
+# C: uniform C201: face P2 max in [0.169277035330, 0.169277035330], whole-graph face loss >= 0.093086729999
+# C: odd-cycle limit: extra face loss >= a^2/4 >= 0.046782238450

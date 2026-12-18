@@ -1,0 +1,3 @@
+# Lemma A: phi >= 0 on the box for a=0.4325840424700965; min nonzero corner 0.101022
+# Lemma A: phi >= 0 on the box for a=0.4325840424700966; min nonzero corner 0.101022
+# all LXXV checks pass
