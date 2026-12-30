@@ -1,0 +1,18 @@
+deletion price 682853/3840000 fraction of original D left 1571/1600
+quadratic lower 164041/5120000 cubic lower 3877292411/6144000000
+mean cap 1/100 allowed centered ratio >= 70207641/100000000000
+mean cap 1/50 allowed centered ratio >= 39425841/100000000000
+mean cap 3/100 allowed centered ratio >= 17464041/100000000000
+mean cap 1/25 allowed centered ratio >= 4322241/100000000000
+mean cap 9/200 allowed centered ratio >= 1058841/100000000000
+nonuniform example, hole D, centered mass 99000004851/20000000000000 2614688997385311/20000000000000000000000000
+wrong cut, moment ratio 4, strict same-cut penalty impossible
+original proof at x=.15 1/20 v-2t 0
+original proof at x=.15 11/200 v-2t 57/4400
+original proof at x=.15 3/50 v-2t 9/400
+original proof at x=.15 7/100 v-2t 6/175
+original proof at x=.15 2/25 v-2t 63/1600
+original proof at x=.15 9/100 v-2t 1/25
+original proof at x=.15 1/10 v-2t 3/80
+broader test 421/1000 9/100 1793/20000 excess allowance at .04 174768310809/160000000000000
+broader test 421/1000 1/10 249/2500 excess allowance at .04 3934927441/2500000000000

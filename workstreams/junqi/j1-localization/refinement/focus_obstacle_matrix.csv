@@ -1,0 +1,25 @@
+row,method,status,evidence_or_obstacle
+1,Moment exclusion,PARTIAL,G1 in FOCUS_JOINT.md
+1,Degree caps,PARTIAL,retained slice only in G1
+1,Contact accounting,PARTIAL,asymmetric_caps.md on the extracted cut
+1,Core retention,PARTIAL,FOCUS_JOINT.md gives size only beyond G1
+1,Pivot repair,UNKNOWN,continuation/REPAIR.md needs R/Z not in the chart
+1,Transport estimate,NOT_APPLICABLE,continuation/TRANSPORT.md would force h below .24007
+1,Density exclusion,FAILED,"h interval inside (.1997,.24925)"
+1,First-death capacity,UNKNOWN,contacts/RANK.md needs strong-pair tails
+2,Moment exclusion,PARTIAL,G23 in FOCUS_JOINT.md
+2,Degree caps,PARTIAL,retained slice only in G23
+2,Contact accounting,PARTIAL,asymmetric_caps.md on the extracted cut
+2,Core retention,PARTIAL,FOCUS_JOINT.md gives size only beyond G23
+2,Pivot repair,UNKNOWN,continuation/REPAIR.md needs R/Z not in the chart
+2,Transport estimate,NOT_APPLICABLE,continuation/TRANSPORT.md would force h below .24007
+2,Density exclusion,FAILED,"h interval inside (.1997,.24925)"
+2,First-death capacity,UNKNOWN,contacts/RANK.md needs strong-pair tails
+3,Moment exclusion,PARTIAL,G23 in FOCUS_JOINT.md
+3,Degree caps,PARTIAL,retained slice only in G23
+3,Contact accounting,PARTIAL,asymmetric_caps.md on the extracted cut
+3,Core retention,PARTIAL,FOCUS_JOINT.md gives size only beyond G23
+3,Pivot repair,UNKNOWN,continuation/REPAIR.md needs R/Z not in the chart
+3,Transport estimate,NOT_APPLICABLE,continuation/TRANSPORT.md would force h below .24007
+3,Density exclusion,FAILED,"h interval inside (.1997,.24925)"
+3,First-death capacity,UNKNOWN,contacts/RANK.md needs strong-pair tails

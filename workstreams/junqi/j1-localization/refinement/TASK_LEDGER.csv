@@ -1,0 +1,15 @@
+task,budget_minutes,status,primary_record,check_or_witness,scope
+JQ-L01,10,CERTIFIED,threshold_sensitivity.csv,core_optimization.py,Five fixed cutoffs with strict terminal degree
+JQ-L02,10,PROVED,core_extremizers.md,CORE_OPTIMIZATION.md,Three test families and a positive control
+JQ-H12,30,PROVED,CORE_OPTIMIZATION.md,core_optimization.py,Staged rule above .55433 and separate extension at .6175
+JQ-L03,10,CERTIFIED,contact_cap_scan.csv,nonuniform_contact.py,Failed intermediate step and replacement ranges in asymmetric_caps.md
+JQ-L04,10,PROVED,asymmetric_caps.md,asymmetric.py,Four directed cap pairs on [.42 to .50]
+JQ-H13,30,PROVED,NONUNIFORM_CONTACT.md,nonuniform_contact.py,Mean-restricted second moment theorem and wrong-cut counterexample
+JQ-L05,10,CERTIFIED,pentagon_radius.csv,pentagon.py,All four radii and .00213
+JQ-L06,10,CERTIFIED,pivot_optimization.csv,pivot.py,Finite probe trials and continuous state bounds
+JQ-L07,10,COUNTEREXAMPLE,repair_constant.md,pentagon.py,Equal pentagon attains factor three
+JQ-L08,10,CERTIFIED,focus_obstacle_matrix.csv,focus_joint.py,Inventory only with reasoning in FOCUS_JOINT.md
+JQ-H14,30,PARTIAL,FOCUS_JOINT.md,focus_joint.py,Three chart gates and additional edit projections with three open complements
+JQ-L09,10,PROVED,boundary_audit.md,joint_moment_edit.py,All five faces with zero-edit qualification
+JQ-H15,30,PROVED,JOINT_MOMENT_EDIT.md,joint_moment_edit.py,Outer bound .147588 and quarter-defect exclusion plus residual bands
+JQ-L10,10,PARTIAL,J1_REMAINING_FRONTIER.md,remaining_boxes.csv,Reduction and open pointwise separation problem

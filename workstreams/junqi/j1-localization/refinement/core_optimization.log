@@ -1,0 +1,14 @@
+PASS Jin targets 2..9, all missing-class folds up to rotation
+threshold liminf_square_lower mass_floor_1e9 density_leaves score_leaves high_density_upper_ceil_1e12
+4/11 1967/7500 512119777 26 522 43725993510
+73/200 172/675 504791852 20 155 43725775929
+37/100 147/650 475556354 8 30 43725231643
+3/8 122/625 441814440 4 12 43721022646
+19/50 97/600 402077936 2 5 43715839445
+first lowered threshold, upper r 36363/100000 2123/2500
+final constant starts at 3731/5000 prior debt 17568412407993/220000000000000
+lowered slabs through first 10/29 1031 least strict slack 5064373/2750000000000000
+retained mass squared 152106156168203/495000000000000 floor /1e9 554333080
+focus h 24007/100000 retained square 21359/25000 floor /1e9 924315963
+focus h 24013/100000 retained square 21381/25000 floor /1e9 924791868
+PASS staged retention > .55433

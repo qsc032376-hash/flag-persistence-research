@@ -1,0 +1,14 @@
+PASS active trim, refined strip and central leader
+center 996057/62500000
+leader 500 closed boxes minimum margin and lower endpoints 128541/125000000 17/50 93/100
+lag 21/50 43/100 reserve 1702613/187500000000 cost 4062253/500000000000
+integral ceiling /1e12 647193879927 bill 188884923/1000000000
+lag 43/100 9/20 reserve 31877757/1000000000000 cost 4804839/160000000000
+integral ceiling /1e12 528216632528 bill 174349887/1000000000
+lag 9/20 1/2 reserve 43227/400000000 cost 1/12800
+integral ceiling /1e12 431570398708 bill 42883603/250000000
+lag 1/2 29/50 reserve 141/320000 cost 22707/125000000
+integral ceiling /1e12 347030137160 bill 44087227/250000000
+late debit with extra omissions at least 238119/1250000
+split available 42483/1562500 cost 435491/25000000 mixed relative error 149769/94720000
+PASS direct full cubic K=.06 and support K=.06 delta<=.01 factor .9984
