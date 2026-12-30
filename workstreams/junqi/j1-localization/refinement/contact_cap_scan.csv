@@ -1,0 +1,8 @@
+relative_cap,x,strong_w,weak_v,surplus_t,v_minus_2t,live_minus_2Kt,unchanged_step,test,new_sufficient_aspect
+1/20,3/20,1/20,1/5,1/10,0,0,CONTACT section 2 after (5),EQUALITY,"[.42,.50]"
+11/200,3/20,11/200,779/4400,361/4400,57/4400,57/80000,CONTACT section 2 after (5),FAILED,"[.42,.50]"
+3/50,3/20,3/50,63/400,27/400,9/400,27/20000,CONTACT section 2 after (5),FAILED,"[.42,.50]"
+7/100,3/20,7/100,22/175,8/175,6/175,3/1250,CONTACT section 2 after (5),FAILED,"[.42,.50]"
+2/25,3/20,2/25,161/1600,49/1600,63/1600,63/20000,CONTACT section 2 after (5),FAILED,"[.42,.50]"
+9/100,3/20,9/100,2/25,1/50,1/25,9/2500,CONTACT section 2 after (5),FAILED,"[.42,.50]"
+1/10,3/20,1/10,1/16,1/80,3/80,3/800,CONTACT section 2 after (5),FAILED,"[.42,.50]"

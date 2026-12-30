@@ -1,0 +1,7 @@
+inherited low and band uppers 43725083654649687/1000000000000000000 10930479817035331/250000000000000000
+closed boundaries at s>0 pass. No strict inequality at the optimal biclique.
+s by h slabs 17 14 total 238
+excluded whole slabs 101 [('density-edit', 20), ('pivot', 81)]
+remaining slabs 137 outer boxes 710 peeling raises floor 310
+exact positive sigma entry 1e-3704, retained floor strictly above 1e-3412
+PASS outer cover only. J1 OPEN.
