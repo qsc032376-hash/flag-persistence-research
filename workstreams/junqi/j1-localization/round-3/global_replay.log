@@ -1,0 +1,3 @@
+s <= s0 from sharp h >= r*(1-r), r=(1-a)/(2a), 1712 closed deletion slabs, step 1/10000
+Original parent counts [('INFEASIBLE', 211), ('OPEN', 329), ('SPLIT', 170)]
+First exclusion counts [('CORE_DENSE', 72), ('CORE_DENSITY', 12), ('CORE_PREFIX', 102), ('GRAM', 25)]

@@ -1,0 +1,11 @@
+REJECT decreasing B clock and idle B support switch
+REJECT hole creation with falling moments and idle degree-preserving swap
+REJECT inward trim rounding and downward unit mutation of negative edge
+PASS signed cell and unavailable zero trim
+n F k l a A d D T H 120 42 24 24 4687 4740 357 372 8 372 potential 18614363035628424961553/15552000000000000000000000 loss floor in trillionths 17086030
+n F k l a A d D T H 120 32 24 24 4740 4820 368 384 8 384 potential 16397439032317728649/12960000000000000000000 loss floor in trillionths 89129546
+PASS Focus2 20% and witness a kappa sigma 469/1000 1277/35577 7607089/1000000000
+n F k l a A d D T H 100 28 22 22 4670 4750 300 324 7 30 potential 7207178334245910889/7000000000000000000000 loss floor in trillionths 21742175
+n F k l a A d D T H 100 28 22 22 4670 4750 300 324 7 324 potential 8734600686080036473/3000000000000000000000 loss floor in trillionths -447565779
+PASS row66 and witness a h D sigma 469/1000 241318791/1000000000 7720209/1000000000 18172204706148675399/2447500000000000000000
+OPEN outside both new tests a h sigma 9/20 96327/400000 114939/20000000

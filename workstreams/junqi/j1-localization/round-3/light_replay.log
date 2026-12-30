@@ -1,0 +1,32 @@
+L11 8640 K4 order/prefix/partition checks (0,1,2 external labels)
+L12 2880 zero-exception regressions
+L13 2880 one-root histories, 114 exact DP optima vs enumeration
+M03 no-injection example J=2 L=0 in count units
+L14 2880 K4 and 720 K5 two-root histories, 48 K5 overcharges
+L14 K3,2 plus two isolates, union loss 1 witness claims 2
+M01/M02 720 K3,3 suffixes with two roots, triple and pair losses
+L15 labelled histories PASS balanced
+L15 labelled histories PASS unbalanced
+L15 labelled histories PASS isolates
+L15 labelled histories PASS rectangle
+L15 labelled histories PASS equal pentagon
+L15 labelled histories PASS weighted pentagon
+L15 mixed balanced cut D=1/8 E2=0 fails H18 inputs
+L15 old v<=2t fails at 6%, x=.15 (this step is unused)
+L16 rational split endpoint jets straddle zero, B enclosure and balanced value PASS
+threshold 439/1000 e 7/20000 upper 699488067918942462804469162468433637/16000000000000000000000000000000000000 < 43719/1000000
+threshold 863/2000 e 1/10000 upper 131177223659513845093655680451874511/3000000000000000000000000000000000000 < 21863/500000
+very low contact upper 272816805138345565460349793797/6250000000000000000000000000000
+L17 closed chart faces, orientation, joins, conditional cutoffs PASS
+new degree gate h 2401/10000 sigma 1649473542016129625954003/216799800000000000000000000 p 531/1000 D 49906089870177/3613330000000000 Af 666040007597732113257055867575806141469/63158406802400000000000000000000000000000 R lower 6286879291296764428187808574013500094522378399/95537213253554127257660290560000000000000000000000
+low contact h 2401/10000 sigma 229471461/30183500000 p 53/100 D 9/1000 Af 681200236599/90588229375000 R lower 1006932095174111584663/1054812736498726892000000
+asymmetric gate h 2401/10000 sigma 2644925827/347812500000 p 53/100 D 9/1000 Af 194525064990881/20877445312500000 R lower 848853698602804687643/2262367169966190000000000
+remaining h 2401/10000 sigma 423356591/55626000000 p 53/100 D 9/1000 Af 1511233248821/190797180000000 R lower 37016311083460305301/46721201456275074000000
+L17 whole aspect band and asymmetric joins PASS
+L18 exact duplicate / complement / zero / near-singular tests passed
+REJECT decreasing B clock and idle B support switch
+REJECT hole creation with falling moments and idle degree-preserving swap
+REJECT inward trim rounding and downward unit mutation of negative edge
+PASS signed cell and unavailable zero trim
+L20 Focus 2 eight strict conditions, margin >= 32355536026209/25000000000000000000 open complement
+L20 parabolic normalization, 499 outer boxes and 146 retained improvements PASS
