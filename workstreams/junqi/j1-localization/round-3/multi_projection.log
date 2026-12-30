@@ -1,0 +1,5 @@
+L18 exact duplicate / complement / zero / near-singular tests passed
+Focus 1 subregion upper < .043705
+Focus 1 witness R_N < 8e-8, J > 9e-6, R > 1e-4
+Focus 3 at R <= 1.95e-5, D upper <= 7810272133/500000000000 on 128 closed slabs
+H20 improved retention floors 313 / 710

@@ -1,0 +1,26 @@
+task,budget_minutes,status,record,check,scope
+JQ-H16,60,PROVED,JOINT_ATTACHMENT.md,attachment_verify.py,Finite shared-loss path bound and weighted deviation strip
+JQ-H17,60,PARTIAL,FOCUS2_CLOSURE.md,focus2_certificate.py,Eight sufficient conditions with an explicit nonempty remainder
+JQ-H18,60,PROVED,GENERAL_HOLE_RIGIDITY.md,hole_rigidity.py,Nonuniform tails under stated mass and contact conditions
+JQ-H19,60,PROVED,CONSISTENT_CLOCKS.md,consistent_clocks.py,Layer and moment comparison on continuous histories
+JQ-H20,60,PROVED,MULTI_PROJECTION.md,multi_projection.py,Gram residual with a nested continuum of deletion sets
+JQ-M01,30,PARTIAL,SINGLE_ATTACHMENT.md,attachment_verify.py,Exact isolate supremum and general single-type bound
+JQ-M02,30,PROVED,TWO_TYPE_ATTACHMENT.md,attachment_verify.py,Strict discount for independent same-side overlap plus general static cap
+JQ-M03,30,COUNTEREXAMPLE,FIRST_DEATH_CHARGING.md,attachment_verify.py,Unrestricted gain injection fails and fractional criterion proved
+JQ-M04,30,PROVED,REVERSE_PEELING_STABILITY.md,hole_rigidity.py,Joint slack and orientation on a final segment
+JQ-M05,30,PROVED,CORE_HOLE_BRIDGE.md,hole_rigidity.py,Core hole and shared triple budgets plus dense anchored extension
+JQ-M06,30,PARTIAL,FOCUS1_RESIDUAL.md,multi_projection.py,Within-pivot variance subregion
+JQ-M07,30,PARTIAL,FOCUS3_RESIDUAL.md,multi_projection.py,Improved necessary edit residual and variance split
+JQ-M08,30,PARTIAL,ROW66_EXCLUSION.md,consistent_clocks.py,Only the indicated localized portion of global 66
+JQ-M09,30,PROVED,FINITE_TYPE_REDUCTION.md,FINITE_TYPE_REDUCTION.md,Explicit one-sided approximation with constraint errors
+JQ-M10,30,CERTIFIED,GLOBAL_RECERTIFICATION.md,global_replay.py,Sharp edit threshold and 710 parent certificates
+JQ-L11,10,CERTIFIED,ATTACHMENT_DECOMPOSITION.md,light_replay.py,Finite comparison identity
+JQ-L12,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,Zero-exception checks
+JQ-L13,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,One-root exact DP
+JQ-L14,10,COUNTEREXAMPLE,LIGHT_RESULTS.md,light_replay.py,Shared witnesses cause overcharging
+JQ-L15,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,Balanced mixed and other labelled controls
+JQ-L16,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,Split profile regression
+JQ-L17,10,CERTIFIED,FOCUS2_CLOSURE.md,light_replay.py,Boundary and witness arithmetic
+JQ-L18,10,CERTIFIED,GRAM_RESIDUAL.md,light_replay.py,Singular Gram controls
+JQ-L19,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,Chronology and rounding mutations
+JQ-L20,10,PARTIAL,FRONTIER.md,light_replay.py,Fourth-order test and remaining positive-triple problem
