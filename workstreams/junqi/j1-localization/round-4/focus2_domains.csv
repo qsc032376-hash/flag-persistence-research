@@ -1,0 +1,15 @@
+priority,condition_given_chart_and_failure_of_all_prior_tests,status,score_upper,window_extra,rounding_extra,source
+1,Delta <= 0.000048,EXCLUDED,0.043708,0,0,../refinement/FOCUS_INTRINSIC.md
+2,R <= 2e-8,EXCLUDED,0.043724,0,0,../refinement/FOCUS_TILT.md
+3,Af <= 0.000112,EXCLUDED,0.043714,0,0,../round-3/JOINT_ATTACHMENT.md
+4,max pivot cap <= 0.20,EXCLUDED,0.04371029422144104837,0,0,../round-3/ROW66_EXCLUSION.md
+5,max pivot cap <= 0.36 and min pivot cap <= 0.04,EXCLUDED,0.04368229422144104837,0,0,../round-3/FOCUS2_CLOSURE.md
+6,e(0.439) <= 0.00035,EXCLUDED,0.043719,0,0,../round-3/FOCUS2_CLOSURE.md
+7,e(0.4315) <= 0.00010,EXCLUDED,0.043726,0,0,../round-3/FOCUS2_CLOSURE.md
+8,e(0.10) <= 0.006 and nu <= 0.0002 and exists retained cut with smaller side >= 0.467 and max cap <= 0.10,EXCLUDED,0.043651,0,0,../round-3/FOCUS2_CLOSURE.md
+9,e(0.439) <= 0.00060,EXCLUDED,0.043724648624,0,0,FOCUS1_ROUND4.md
+10,e(0.4315) <= 0.000175,EXCLUDED,0.043725991443,0,0,FOCUS1_ROUND4.md
+11,exists deletion <= 0.0011 retaining T,EXCLUDED,0.04372221,0,0,FIVE_CLASS_NEIGHBORHOOD.md
+12,exists deletion <= 0.00036 retaining N or B,EXCLUDED,0.04372616,0,0,FIVE_CLASS_NEIGHBORHOOD.md
+13,exists deletion <= 0.00028 retaining S,EXCLUDED,0.04372598,0,0,FOCUS2_COMPLETE.md
+14,both orientations and all canonical conditions remaining,OPEN,0.044925594230780495,0,0,FOCUS2_PARTITION.md

@@ -1,0 +1,4 @@
+L33 rejected clock reversal and idle support swap, accepted unchanged support
+L34 checked 32 nested subsets on both sides, rejected 2 hole replacements
+L35 labelled retreat inequalities 97440 and profile endpoints PASS
+L35 negative edge, full tail endpoints and outward ceiling controls PASS

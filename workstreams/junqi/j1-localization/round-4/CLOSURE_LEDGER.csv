@@ -1,0 +1,23 @@
+id,status,scope,absolute_upper,comparison,record
+H21-T,CLOSED-ALL,Every five-class biregular kernel,0.04362466731252869314,B_star,FIVE_CLASS_THEOREM.md
+H21-N,CLOSED-LOCAL,All N profiles,0.04368969057237550360,B_star,FIVE_CLASS_THEOREM.md
+H21-B,CLOSED-LOCAL,All B profiles,0.04369432627308862264,B_star,FIVE_CLASS_THEOREM.md
+H21-ball,CLOSED-LOCAL,Closed cut ball 2e-8 around any W0,0.04372603,B_star,FIVE_CLASS_NEIGHBORHOOD.md
+H22-S,CLOSED-LOCAL,Unilateral 149/300 and .04 on the S band,0.04370122329648385101,B_star,FOCUS2_COMPLETE.md
+H22-ext,CLOSED-LOCAL,Three existential deletion gates 11-13,0.04372616,B_star,focus2_domains.csv
+H23-ret,CLOSED-GLOBAL,Arbitrary deletion up to .026 with H23 profile,,C minus .000005,GLOBAL_VARIATIONAL_RIGIDITY.md
+H23-ball,CLOSED-GLOBAL,Closed cut ball 1e-6 around any W0,,C minus .000005,GLOBAL_VARIATIONAL_RIGIDITY.md
+M16,CLOSED-LOCAL,Two new tail regions across Focus 1-3,0.043725991443,B_star,FOCUS1_ROUND4.md
+M17,CLOSED-LOCAL,Projected low-tail condition (2),0.043725991443,B_star,FOCUS3_ROUND4.md
+M18,CLOSED-LOCAL,Two variance strips in global 66,0.043287244176,B_star,ROW66_ROUND4.md
+M20-history,CLOSED-ALL,All prefixes with h at most .2001,0.043726,B_star,DEGREE_HISTORY.md
+M20-peel,CLOSED-LOCAL,Nine variance strips,0.043727,B_star,GLOBAL_ROUND4.md
+M20-tilt,CLOSED-LOCAL,ID 355,0.043675,B_star,GLOBAL_ROUND4.md
+M20-edit,PROVED,11 structurally impossible inputs,,infeasible,GLOBAL_ROUND4.md
+M20-global,CLOSED-GLOBAL,13 further v3 subboxes only,,stationarity contradiction,GLOBAL_CANDIDATES.md
+Focus1,OPEN,Canonical Focus 1,0.044925594230780495,above B_star,FOCUSED_HISTORY.md
+Focus2,OPEN,Canonical Focus 2,0.044925594230780495,above B_star,FOCUS2_PARTITION.md
+Focus3,OPEN,Canonical Focus 3,0.044925594230780495,above B_star,FOCUSED_HISTORY.md
+Global66,OPEN,Canonical global 66,11244256319404501/250000000000000000,above B_star,ROW66_ROUND4.md
+E6,OPEN,52 global rows,,separate chart,../../e6-chain/ledger.csv
+J1,OPEN,All positive defect global maximizers,,zero defect missing,ZERO_DEFECT_THEOREM.md

@@ -1,0 +1,21 @@
+task,budget_minutes,status,record,check,scope
+JQ-L21,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Class masses and degrees
+JQ-L22,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Biregular capacities
+JQ-L23,10,PROVED,LIGHT_RESULTS.md,light_checks/profile.py,Maximum prescribed crossing
+JQ-L24,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Exact residual enclosures
+JQ-L25,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Core and profile rescaling
+JQ-L26,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Concentration and cap fractions
+JQ-L27,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Single-root cross-check
+JQ-L28,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Two-root maxima
+JQ-L29,10,COUNTEREXAMPLE,LIGHT_RESULTS.md,light_checks/pairs.py,Collision negative control
+JQ-L30,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Root edge rank sensitivity
+JQ-L31,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,All four-label patterns and 70 multisets
+JQ-L32,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Prices and clock balances
+JQ-L33,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/clocks.py,Idle support changes
+JQ-L34,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/clocks.py,Nested tail volumes and moments
+JQ-L35,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/clocks.py,Signed slopes and enclosures
+JQ-L36,10,CERTIFIED,LIGHT_RESULTS.md,variation_verify.py,All mixed coefficients
+JQ-L37,10,CERTIFIED,LIGHT_RESULTS.md,variation_verify.py,Singular Hessian control
+JQ-L38,10,CERTIFIED,LIGHT_RESULTS.md,variation_verify.py,Optimal split guard
+JQ-L39,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,Closed boundaries of all ledgers
+JQ-L40,10,PROVED,J1_FRONTIER_ROUND4.md,light_replay.py,Minimal remaining implication
