@@ -93,7 +93,10 @@ for arbitrary-order root credits. The variation tests in I are
 computed with the actual conditional contact and death laws, keeping
 half of common time atoms in the diagonal price. The derivative of
 the aggregate death measure prices only its absolutely continuous
-part in [the local tests](VARIATION_LOCAL.md). Neither these
+part in [the local tests](VARIATION_LOCAL.md).
+[The window argument](SINGULAR_CLOCK.md) uses D and the perturbation
+proof of (5) there. It obtains different inequalities on the whole
+measure by taking common weak-star limits, including on singular times. Neither these
 requirements nor the three-set Hessian test proves J.
 
 **K–L.** In a triangle-free sample the one-edge probability is

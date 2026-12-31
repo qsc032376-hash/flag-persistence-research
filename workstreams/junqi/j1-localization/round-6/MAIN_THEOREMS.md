@@ -76,6 +76,16 @@ uses two endpoints of the **same** edge. See also the
 [local conditions](VARIATION_LOCAL.md). The endpoint sectors
 overlap so their mass requirements cannot be added.
 
+A separate [two-sided window theorem](SINGULAR_CLOCK.md) holds at
+a fixed-prefix optimum, even for singular continuous death mass.
+On a proper split, let $c_1,c_2$ be the conditional fractions of
+deaths admitting each of the two kinds of single-leg obstruction
+at the given time. Then almost everywhere for the death measure
+$$
+  c_1+c_2+\tfrac{24}{25}|c_1-c_2|\ge1.
+$$
+On the part absolutely continuous in suffix time, $c_1+c_2\ge1$.
+
 ## 4. Unrestricted designated bounds and structural classes
 
 The [degree price](E6_PRICE.md) gives

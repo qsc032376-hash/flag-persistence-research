@@ -18,7 +18,8 @@ This submission concerns asymptotic designated persistence.
    [signed integrals](SIGNED_TIME.md), [reconstruction](RECONSTRUCTION.md),
    [counterexamples](COUNTEREXAMPLES.md).
 3. [Stationary root policies and late deaths](ZERO_DEFECT.md),
-   [local variations](VARIATION_LOCAL.md), [joint Hessian](VARIATION.md).
+   [local variations](VARIATION_LOCAL.md),
+   [singular death measures](SINGULAR_CLOCK.md), [joint Hessian](VARIATION.md).
 4. [Mixed populations](MULTIROOT.md), [all three Focus rows](FOCUS2.md),
    [realizations](FOCUS_REALIZATIONS.md), [signatures](FOCUS2_SIGNATURES.csv).
 5. [Degree price](E6_PRICE.md), [E6 and first box pass](GLOBAL_RECERTIFICATION.md),

@@ -135,8 +135,14 @@ to $P$ forbidden. For each such choice the other ordinary demands
 are minimized by matching. This is equivalent since for a fixed
 $X$ all $P\subseteq P_X$ are available and $A$ is increasing.
 For 1,236 rankings of proper noncomplete nonempty masks on the
-$2+3$ split the bound is also checked against chronological DP for
-every completed mask. On the fixed ten-label ranking at the end of
+$2+3$ split the joint guarantee is checked against the
+**maximum** of the chronological DP values over all completed masks.
+Each internal slot sees a conflict up to null sets. Indeed for a slot
+above its floor and below its cap, some endpoint has a positive
+measure of original spokes ranked above the slot. The other legs
+must be holes by the floor definition. Thus full promotion has to
+cover all internal slots in this test. The same proof with weak
+upper endpoints applies in the integer model. On the fixed ten-label ranking at the end of
 the script the old, full and joint guarantees are respectively
 329, 326 and 330. The last is strictly better than either endpoint
 test. These are guarantees at specified ranks, with no assertion

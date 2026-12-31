@@ -4,6 +4,8 @@
 optimization over conflicting slots at fixed death ranks. Global
 extremality imposes additional joint capacity and root constraints.
 We do not have a uniform upper for this correction at positive edit.
+The [window theorem](SINGULAR_CLOCK.md) adds a necessary single-leg
+witness condition on the entire death measure, including singular times.
 See [theorems](MAIN_THEOREMS.md), [open lemma](J1_FRONTIER_ROUND6.md)
 and [the 25 task records](TASK_LEDGER.csv).
 

@@ -337,5 +337,7 @@ classes. For arbitrary binary inputs (5) still applies with the
 two-leg definition of $C_\epsilon$.
 
 This does not prove that $Z_0$ or $Z_2$ is null. It also leaves
-the singular component of (6) untreated. No assumption that
+the singular component of (6) untreated by this argument.
+A separate [window comparison](SINGULAR_CLOCK.md) gives constraints
+on the whole death law, with an explicit imbalance term. No assumption that
 $d$ has a density everywhere was used.
