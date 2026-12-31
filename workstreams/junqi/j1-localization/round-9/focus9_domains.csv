@@ -1,0 +1,14 @@
+gate,scope,proof,conditions,quantity,op,bound
+A,CLOSED-ALL,ODD9_GRID.md,alpha>=.497 kappa in [.038 .0415] caps .60 and .050,V,<=,.043690
+B,CLOSED-ALL,ODD9_GRID.md,alpha>=.497 kappa in [.038 .0415] caps .65 and .045,V,<=,.043705
+C,CLOSED-ALL,ODD9_GRID.md,alpha>=.4996 kappa in [.0394 .0415] caps .70 and .045,V,<=,.043709
+P,CLOSED-ALL,ODD9_GRID.md,alpha>=.4996 kappa in [.0394 .0415] caps .68 and .045,V,<=,.043682
+Proper75,CLOSED-ALL,TAIL9.md,proper (1) with h<=.24013 and row omissions<=.75,V,<=,.043648180582711
+Proper15,CLOSED-ALL,TAIL9.md,proper (1) with h<=.24013 and row mass below .55b at most .015,V,<=,.043726257347490
+Seven,CLOSED-GLOBAL,TAIL9.md,proper (1) without row cap,C-V,>,5e-9
+Nine,CLOSED-GLOBAL,JOINT9.md,any cut with aspect and (1) including internal originals,C-V,>,6e-9
+Exceptional,CLOSED-GLOBAL,JOINT9.md,Nine after removal of mass at most .0004 and renormalization,C-V,>,2e-9
+L0L,OPEN,J1_FRONTIER_ROUND9.md,full R8 residual minus new tests per scope,,,
+L1L,OPEN,J1_FRONTIER_ROUND9.md,full R8 residual minus new tests per scope,,,
+H0L,OPEN,J1_FRONTIER_ROUND9.md,full R8 residual minus new tests per scope,,,
+H1L,OPEN,J1_FRONTIER_ROUND9.md,full R8 residual minus new tests per scope,,,

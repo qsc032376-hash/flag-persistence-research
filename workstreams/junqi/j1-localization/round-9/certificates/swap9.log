@@ -1,0 +1,5 @@
+root and directional coefficients 1391/4032 29/882
+early event bounds 12883899599/39062500000000 5011865971/781250000000 common per side > 1/4000
+directional lower 1/824633720832000000000000000000000000000000000000 forced mass lower 109/4158880000 spread > 1/10000000000000000000000000000000000000000000000
+abstract signed switches 27648 neutral with drift before coloring 138
+R8 sparse double lower 1/3200000000 neutral trial H 3/4000 column drift 3/2000
