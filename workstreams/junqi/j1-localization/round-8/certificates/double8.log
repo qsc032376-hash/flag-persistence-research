@@ -1,0 +1,3 @@
+core 1/50000 1/1000 isolates 49949/50000 slope >= 197/1000 double mass > 1/3200000000
+unit-rank tests 6272 with overlap 600 joint-only 512 positive savings 960 multilevel 6272 neutral 0
+continuous switches -1/4000 -1/30000 3/20000
