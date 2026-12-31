@@ -1,0 +1,26 @@
+id,allocation,status,result,proof,limit
+H29,30,PARTIAL,Common death measure and exact ranking conflict price,DEATH_RANK_DUAL.md,No uniform domination by the ranked loss
+H30,30,PARTIAL,Optimal reconstruction and common-neighbor criterion at minimizing ranks,DEATH_RANK_DUAL.md,Existence of a minimizing rank with zero uncovered slots open
+H31,30,PARTIAL,Star policy dual and late endpoint exclusions,ZERO_DEFECT.md,Positive defect implication open
+H32,30,PARTIAL,L0S and L1S all orders plus H0S and H1S for maximizers,FOCUS2.md,Four large tail signatures remain for maximizers
+H33,30,PARTIAL,All orders close E6 55 59 62 and improve universal upper,E6_PRICE.md,48 and 36 coarse cells remain
+M31,15,PROVED,Premature gain integral,SIGNED_TIME.md,Atomless aggregate death
+M32,15,PROVED,Deadline debit including ties,SIGNED_TIME.md,Atomless aggregate death
+M33,15,PROVED,Joint overlap inequality and alternative cutoff comparison,RECONSTRUCTION.md,Sufficient tests only
+M34,15,PROVED,Propagation of cumulative excess and gain contraction,SIGNED_TIME.md,Anchored slope only
+M35,15,PROVED,Joint cover for arbitrary simultaneous promotions,RESERVE.md,Requires triangle-free augmentation
+M36,15,PARTIAL,Conditional exclusions via contact overlap and assignment slack,VARIATION_LOCAL.md,Protected early contacts remain
+M37,15,PROVED,Sharp ranked quadratic through edit .004,SHARP_RANKED.md,Ranked functional only
+M38,15,PROVED,Strict separation for every augmentable positive-density prefix,COUNTEREXAMPLES.md,No converse on all saturated nonbipartite prefixes
+M39,15,PROVED,Nonbipartite advance lower bounds,SIGNED_TIME.md,No universal positive low-degree population size
+M40,15,PARTIAL,Exact bipartite matching identity and expansion criterion,DEATH_RANK_DUAL.md,No global Hall bound for arbitrary incomplete splits
+M41,15,PROVED,Joint Schur exclusion and centered perturbation,VARIATION.md,Global necessity
+M42,15,PROVED,Finite-amplitude three-set criterion,VARIATION.md,Three selected populations
+M43,15,PROVED,Three positive-mass attachment theorems,MULTIROOT.md,Specific retained and exterior hypotheses
+M44,15,CLOSED-ALL,Stress family and continuous bilateral neighborhood,FOCUS2.md,Not all H0L
+M45,15,CERTIFIED,Eight binary structural witnesses and four larger tails,FOCUS_REALIZATIONS.md,Original R5 gate failures only
+M46,15,PARTIAL,Common small-tail exclusion for Focus 1,FOCUS2.md,Full Focus 1 remains open
+M47,15,PARTIAL,Small-tail and low-pivot exclusions for Focus 3,FOCUS2.md,Full Focus 3 remains open
+M48,15,PARTIAL,Weighted endpoint and positive isolate neighborhood,ROW66_ROUND6.md,Row 66 remains open
+M49,15,CERTIFIED,All original candidates rechecked in both scopes,ENDPOINT_DUAL.md,394 and 377 outer candidates remain
+M50,15,PROVED,Logical dependency and closure qualification audit,PROOF_DEPENDENCIES.md,Audit only with explicit external inputs

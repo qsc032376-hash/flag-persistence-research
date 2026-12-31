@@ -1,0 +1,15 @@
+new E6 whole cells [55, 59, 62] uniform floor gap 32355536026209/25000000000000000000
+E6 remaining 48 36
+e6_round6.csv 52 04996ff9fd15378649549337c65479dce9afae62eed0afae816c1525e2fe50aa
+all inputs 416 new all 11 new global-only 0 open 338 split 67 remaining 405
+global inputs 403 new all 11 new global-only 0 open 321 split 71 remaining 392
+density whole IDs ['93', '141']
+defect whole IDs ['200', '281', '377', '471', '546', '602', '648', '684', '710']
+remaining_boxes_v5.csv 416 144f737f1d7296babea67d9f8143fbc9f0ca306fb29a7b0e64ec4e24a12a41d1
+66 density <= .227 requires p> 701/1250
+66 density <= .228 requires p> 5547/10000
+66 density <= .229 requires p> 137/250
+66 density <= .230 requires p> 1081/2000
+66 density <= .232 requires p> 5211/10000
+66 density <= .233 requires p> 5059/10000
+negative controls: adjacent D and h extensions rejected

@@ -1,0 +1,8 @@
+same-level obstruction ((1, 4), (0, 2), (0, 3)) full 11 layer 10
+5 2 prefixes 63 permutations 1956 strict relaxations 132
+same-level obstruction ((1, 5), (0, 3), (0, 4)) full 15 layer 14
+6 3 prefixes 336 permutations 18648 strict relaxations 5184
+All exact scores agree
+Continuous band capacities 8, slice cover at most 7
+5 2 1236 0
+Reserve test, original, full promotion and joint (329, 326, 330)

@@ -1,0 +1,12 @@
+charge from 0 to 41/200 leaves 46 depth 3 ceiling 51/5000
+charge from 41/200 to 217/1000 leaves 55 depth 5 ceiling 51/5000
+charge from 217/1000 to 9/40 leaves 70 depth 6 ceiling 51/5000
+charge from 9/40 to 23/100 leaves 190 depth 9 ceiling 51/5000
+signed 100 30 12 5 4880 5000 130 180 12 5 1 1 5 potential 9831184602094241/562500000000000000000 ceiling x 1e15 43059982076200
+mass 1/40 one-root 771781/3906250 higher 23020789/62500000 73/200 upper 0.043715346561081
+charge from 0 to 19/100 leaves 160 depth 5 ceiling 9/2500
+charge from 19/100 to 1/5 leaves 235 depth 6 ceiling 9/2500
+charge from 1/5 to 41/200 leaves 286 depth 7 ceiling 9/2500
+charge from 41/200 to 26/125 leaves 382 depth 9 ceiling 9/2500
+signed 100 30 12 5 4980 5000 250 400 12 5 1 1 5 potential 16368376561995577/750000000000000000000 ceiling x 1e15 42803417591103
+mass 47/1000 one-root 3764501/20000000 higher 277271863/781250000 177/500 upper 0.043710503191852
