@@ -1,0 +1,7 @@
+a % 42 43 caps 1/10 1/10 pooled debit ppm 984093 extra fraction <= 726827/57600000 retained fraction >= 947081/288000000
+a % 43 44 caps 1/10 1/10 pooled debit ppm 912196 extra fraction <= 3333379/275200000 retained fraction >= 104151409/1376000000
+a % 44 45 caps 1/10 1/10 pooled debit ppm 879703 extra fraction <= 1228087/105600000 retained fraction >= 57376381/528000000
+a % 43 44 caps 3/200 9/40 pooled debit ppm 969592 extra fraction <= 25137/946000 retained fraction >= 453621/118250000
+all-rank counterexample, violation / s^5 >= 92129999999999999/500000000000000000
+rectangle-projection example, D 78400001/10000000000 Hall margin >= 5646560156800001/200000000000000000000
+PASS H35

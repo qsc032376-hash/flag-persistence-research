@@ -1,0 +1,4 @@
+exhaustive orientations on the first 44 graphs 44 444 444 4396 27992 608
+graphs, optimum orientation-order pairs, checked, windows, subsets, neutral moves including path control
+45 492 492 5116 33464 668
+first cap decrease (((0, 1), (1, 2), (2, 3), (3, 4), (4, 5)), (1, 0, 2, 3, 4), (85, 209, 657, 660, 708), 1, 3, 2, Fraction(1, 1), (1, 2, 0, 3, 4), 27, 45, 44)
