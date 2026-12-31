@@ -1,0 +1,9 @@
+id,pivot,I,e44,all_order_upper,all_realization,global_realization,status
+L0S,p<=1/2,zero,<=.007,.044925594230780495,not certified,not certified,OPEN
+L0L,p<=1/2,zero,>.007,.044925594230780495,not certified,not certified,OPEN
+L1S,p<=1/2,positive,<=.007,.044925594230780495,not certified,not certified,OPEN
+L1L,p<=1/2,positive,>.007,.044925594230780495,not certified,not certified,OPEN
+H0S,p>1/2,zero,<=.007,.044925594230780495,not certified,not certified,OPEN
+H0L,p>1/2,zero,>.007,.044925594230780495,stress case in named gate complement,stress case in named gate complement,OPEN
+H1S,p>1/2,positive,<=.007,.044925594230780495,not certified,not certified,OPEN
+H1L,p>1/2,positive,>.007,.044925594230780495,not certified,not certified,OPEN

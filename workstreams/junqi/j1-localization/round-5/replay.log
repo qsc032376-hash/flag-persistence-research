@@ -1,0 +1,12 @@
+PASS extreme5 2bb4533845c8bebb4d1fde84160ae4ca9db22908bf1175d65ddbc13150fb4ea6
+PASS focused5 afedc9c6f40b68285a968128a66b8695242328459c45c6a87511108a03e943ca
+PASS tails5 56e044a62dba1d4afe9ee0fea09435568ea80b789d6e7d421c67c7728e48056f
+PASS row5_all 2c152af09969776728d28ba89bd8c6121a48cd9996b2400bf85cd0d176235231
+PASS global5 59d4b2ca527b6ae075cb661a0b30f057dae801553b1af6e13c79e55e601051c1
+PASS attachment5 96ae7a3ebb0ca2d2dc73a52ab9719ea4d0b35cefc8c279126c5d4ff4aaf0c147
+PASS deletion5 e06ee173f6ecacd53a7bab2e16d8d58f3e8af81c33eaaa16e899ba8f94739669
+PASS verify_row5 28ed31a1d0d7753477e941363e83f09d735dfbbbb94fa7889dc3ab1b10662115
+PASS E6 all-order remaining 51, maximizer remaining 39, ID 5 leaf ceilings
+PASS outer boxes all-order remaining 416, maximizer remaining 403
+PASS 15 records, local links and 8 residual signatures
+Arithmetic and ledger checks only. J1 and all three Focus rows remain open.

@@ -1,0 +1,16 @@
+id,budget,status,scope,proof,check
+H24,30,CLOSED-ALL,Fixed escape plus profiles and closed cut neighborhood,EXTREME_LOW_ROW.md,extreme5.py
+H25,30,CLOSED-GLOBAL,Continuous deletion ranges with stated normalized retained caps,UNIFORM_DELETION.md,deletion5.py
+H26,30,PARTIAL,Several new all-order classes and exact complement on Focus 2,FOCUS2_CLOSURE.md,focused5.py
+H27,30,CLOSED-ALL,Multiple-root Theorems A B C on their stated classes only,MULTIROOT_ATTACHMENT.md,attachment5.py
+H28,30,PARTIAL,Windows and reconstruction and restricted horizon characterization,ZERO_DEFECT.md,deletion5.py
+M21,20,CLOSED-GLOBAL,Fixed positive-increment certificate,UNIFORM_DELETION.md,deletion5.py
+M22,20,PROVED,Constrained optimum of the deletion lower bound,UNIFORM_DELETION.md,deletion5.py
+M23,20,CLOSED-ALL,Extreme omissions through 70 percent under stated layered conditions,EXTREME_LOW_ROW.md,extreme5.py
+M24,20,PROVED,Joint degree bands and conditional all-order and global tests,LOW_TAILS.md,tails5.py
+M25,20,PROVED,Two disjoint contact and spoke charges with full rows,FULL_ROWS.md,attachment5.py
+M26,20,PARTIAL,Focus 1 and common tail extensions,FOCUS1_ROUND5.md,global5.py
+M27,20,PARTIAL,Focus 3 residual alternative,FOCUS3_ROUND5.md,global5.py
+M28,20,PARTIAL,Global 66 open with higher floor and ID 5 closed for all orders,ROW66_ROUND5.md,row5_all.py
+M29,20,CERTIFIED,431 inherited boxes in two scopes with incomplete exclusion,GLOBAL_RECERTIFICATION.md,global5.py
+M30,20,PROVED,Audit and reduction only with one explicit open implication,PROOF_DEPENDENCIES.md,replay.py
