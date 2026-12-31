@@ -1,0 +1,12 @@
+PASS parent 2a09915ac3d96cb7bc1a68be661ad44fe4edb2ccf6ad024fc7c6a0e7fb7de248
+PASS bilateral10 f779bcf7aeac105a00a27b1974642b10bc416e6bf4e9feb3ac2e2a323cb2db1d
+PASS match10 099eb78bc47c34515e0b5d2a055b3f66931edd39f593b6668f27df7cb06a273c
+PASS focus10 83c70a137dc31f021cc5444ccdcb404907e5b65bfd921fb147a0400ca38936f9
+PASS reverse10 62dde732c8827b29c6a8f34738da1bef3099683124456135839a265eb7baec31
+PASS completion10 8fb55ad36a5dfdc3e00cb2839b928c3dbbb95455b3a394ec7961a3de245ddaaf
+PASS exchange10 439245e08460ed7aebf6d29e0e7daae684afddc4ac61905742cf9b6e6db796b7
+PASS focus10_examples 51e817ca21ee0257a35b806cd884e97f742df4b6a81e5a26cb9485c56e2862c5
+PASS H49-H53 ledger and local references
+PASS 23 signed grids in both directions and 24 smaller integer checks
+PASS structural witnesses 12 proper and 4 odd, and 16 closed cut balls
+OPEN L0L L1L H0L H1L and J1. Continuous proofs require review.

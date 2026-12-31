@@ -1,0 +1,6 @@
+id,status,proved_scope,proof,checks,result,limit
+H49,PARTIAL,CLOSED-GLOBAL,BILATERAL10.md,bilateral10 reverse10,Seven retained aspect bands and adaptive bilateral deletion with C minus V above 5e-9,Retained caps and aspect have to be checked
+H50,PARTIAL,CLOSED-ALL,COMPLETION10.md CLOCK10.md SPOKES10.md,completion10,Linear exterior incidence with positive independently sized core holes and full completion loss,Small caps near the optimum and small exterior
+H51,PARTIAL,CLOSED-ALL,MATCH10.md MATCH10_BOXES.md,match10 reverse10,Weighted residual dual and routing with two all-order cap regions,General matching threshold not forced
+H52,PARTIAL,PROVED,EXCHANGE10.md EXCHANGE10_TERMINAL.md,exchange10,Guarded directed matching dichotomy and terminal color pressure with a joint-only example,Threshold derived from exchange costs can fall short of the score target
+H53,PARTIAL,CLOSED-ALL and CLOSED-LOCAL,FOCUS10.md FOCUS10_CLOCK.md,focus10 focus10_examples,Three layered domains and sixteen structural examples and closed cut balls,No full signature or optimal chronology identified

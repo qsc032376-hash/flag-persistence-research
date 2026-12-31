@@ -1,0 +1,10 @@
+Two components over Q(sqrt(2))  q = 1/64, each root = 1/16
+Side tilt alone strictly loses, switch alone ties
+Joint normalized gain in (9/1000000,11/1000000)
+C5  orders=120 directions=3600 nonempty_switches=2040 with_M_lengths=912 deficient=870
+  guarded_directions=1632 negative_control_failures_without_guards=1608
+K22+I  orders=720 directions=4320 nonempty_switches=32508 with_M_lengths=8448 deficient=3138
+  guarded_directions=1476 negative_control_failures_without_guards=1476
+P5  orders=720 directions=4320 nonempty_switches=20460 with_M_lengths=2214 deficient=2466
+  guarded_directions=1926 negative_control_failures_without_guards=1644
+Directed matching, inverse lifting, guards and signed costs checked
