@@ -1,0 +1,19 @@
+common debit >= 0.000040, inversion 31495960041/400000000000000 negative excess 1807713050940622371/40000000000000000000000
+early leaves 82 depth 5 ceiling 27/20000
+late leaves 196 depth 8 ceiling -4/3125
+fixed H24 upper 0.043662447565681
+entire H24 box 70 cells depth 10 upper 0.043723294221442
+mixed leaves 253 depth 7 ceiling 39/10000
+e <= 1/200 d/c <= 51/100 upper 0.043422662630200 margin > 304631 / 1e9
+e <= 1/100 d/c <= 2/5 upper 0.043614212889696 margin > 113081 / 1e9
+e <= 1/50 d/c <= 11/40 upper 0.043630492782169 margin > 96801 / 1e9
+e <= 3/100 d/c <= 23/100 upper 0.043631558050179 margin > 95736 / 1e9
+e <= 47/1000 d/c <= 1/5 upper 0.043691910475637 margin > 35383 / 1e9
+full mass 1/200 raw per-root debit 53/4000000
+full mass 1/100 raw per-root debit 53/1000000
+full mass 3/200 raw per-root debit 477/4000000
+full mass 1/50 raw per-root debit 53/250000
+full mass 1/40 raw per-root debit 53/160000
+focus_mixed leaves 61 depth 4 ceiling 1/200
+Focus caps .099, mixed .16: cells 196 variance empty 274 max at 110 upper 0.043714114722951
+nonbipartite Focus 2 example sigma 47344607541/6227500000000 p 2411/4700 pivot D <= 141871419/9366160000
