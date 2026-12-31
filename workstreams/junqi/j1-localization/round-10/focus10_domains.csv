@@ -1,0 +1,12 @@
+gate,scope,proof,requirements,quantity,op,bound
+Bilateral,CLOSED-GLOBAL,BILATERAL10.md,full retained theorem including adaptive corollary,C-V,>,5e-9
+J,CLOSED-ALL,MATCH10_BOXES.md,aspect and kappa with caps .750 and .045,V,<=,.043714
+K,CLOSED-ALL,MATCH10_BOXES.md,aspect and kappa with caps .725 and .047,V,<=,.043721
+A,CLOSED-ALL,FOCUS10_CLOCK.md,aspect and h and six A caps,V,<=,.043591272772100
+B,CLOSED-ALL,FOCUS10_CLOCK.md,aspect and h and six B caps,V,<=,.043689613490472
+C,CLOSED-ALL,FOCUS10_CLOCK.md,aspect and h and six C caps plus nested .61 and .0025,V,<=,.043634553458249
+Balls,CLOSED-LOCAL,FOCUS10.md,cut distance at most 2e-8 to any of 16 examples,V,<,.043716
+L0L,OPEN,J1_FRONTIER_ROUND10.md,R9 residual and new tests per scope,,,
+L1L,OPEN,J1_FRONTIER_ROUND10.md,R9 residual and new tests per scope,,,
+H0L,OPEN,J1_FRONTIER_ROUND10.md,R9 residual and new tests per scope,,,
+H1L,OPEN,J1_FRONTIER_ROUND10.md,R9 residual and new tests per scope,,,
