@@ -1,0 +1,39 @@
+debit 42 43 20 20 (179, 15, 178) (164, 80, 150) 150 upper ppm 985086
+debit 43 44 20 20 (178, 23, 176) (170, 87, 150) 150 upper ppm 912196
+debit 44 45 20 20 (176, 24, 174) (160, 69, 150) 150 upper ppm 879703
+debit 45 46 20 20 (173, 22, 171) (160, 67, 150) 150 upper ppm 888700
+debit 46 47 20 20 (170, 22, 168) (170, 80, 150) 150 upper ppm 901097
+debit 47 49 20 20 (168, 28, 165) (168, 69, 150) 150 upper ppm 900201
+debit 48 50 20 20 (164, 26, 161) (164, 53, 150) 150 upper ppm 941278
+profile 42 43 1/10 1/10 79/100 X upper ppm 193604 slack ppm >= 7520
+profile 42 43 1/25 1/25 crossing X upper ppm 98141 slack ppm >= 14387
+profile 43 44 1/10 1/10 79/100 X upper ppm 218015 slack ppm >= 7414
+profile 43 44 1/20 1/20 crossing X upper ppm 134778 slack ppm >= 1363
+profile 44 45 1/10 1/10 79/100 X upper ppm 252358 slack ppm >= 7246
+profile 44 45 1/20 1/20 crossing X upper ppm 151730 slack ppm >= 9760
+profile 45 46 1/10 1/10 77/100 X upper ppm 288898 slack ppm >= 4573
+profile 45 46 1/20 1/20 crossing X upper ppm 177150 slack ppm >= 18742
+profile 46 47 1/10 1/10 7/10 X upper ppm 306743 slack ppm >= 5330
+profile 46 47 3/50 3/50 crossing X upper ppm 263360 slack ppm >= 7039
+profile 47 48 1/10 1/10 3/5 X upper ppm 325562 slack ppm >= 7835
+profile 47 48 3/50 3/50 crossing X upper ppm 364729 slack ppm >= 13310
+profile 48 49 1/10 1/10 9/20 X upper ppm 352696 slack ppm >= 12152
+profile 48 49 1/25 1/25 crossing X upper ppm 445453 slack ppm >= 7899
+profile 49 50 open right, X upper 867/4000 slack >= 383763/16000000
+debit 42 43 5 46 (194, 104, 178) (151, 29, 150) 55 upper ppm 954837
+profile 42 43 1/40 23/100 crossing X upper ppm 68961 slack ppm >= 44674
+debit 43 44 6 46 (193, 101, 176) (151, 28, 150) 55 upper ppm 971657
+profile 43 44 3/100 23/100 crossing X upper ppm 92047 slack ppm >= 41730
+debit 44 45 6 46 (193, 104, 174) (151, 27, 150) 55 upper ppm 944783
+profile 44 45 3/100 23/100 crossing X upper ppm 105077 slack ppm >= 49984
+debit 45 46 6 46 (193, 107, 171) (151, 25, 150) 55 upper ppm 924955
+profile 45 46 3/100 23/100 crossing X upper ppm 124634 slack ppm >= 58763
+debit 46 47 6 46 (193, 110, 168) (151, 23, 150) 55 upper ppm 909109
+profile 46 47 3/100 23/100 crossing X upper ppm 157220 slack ppm >= 68060
+debit 47 48 6 46 (193, 113, 165) (151, 21, 150) 55 upper ppm 894495
+profile 47 48 3/100 23/100 crossing X upper ppm 222333 slack ppm >= 77827
+debit 43 44 3 48 (196, 120, 176) (151, 28, 150) 40 upper ppm 988202
+profile 43 44 3/200 6/25 crossing X upper ppm 46024 slack ppm >= 74132
+debit 44 45 3 48 (196, 122, 174) (151, 26, 150) 40 upper ppm 959842
+profile 44 45 3/200 6/25 crossing X upper ppm 52539 slack ppm >= 82768
+PASS H40 profile certificate

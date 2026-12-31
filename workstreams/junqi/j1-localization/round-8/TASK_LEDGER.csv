@@ -1,0 +1,6 @@
+id,status,proof,checks,result,limit
+H39,PARTIAL,DOUBLE8.md DOUBLE8_EXAMPLE.md,double8,Exact common exchange with a strictly profitable joint switch and compulsory positive double mass on sparse optimizers,Dense unrestricted attainment open
+H40,PARTIAL,HOLES8.md HOLES8_BOUNDARY.md HOLES8_REPAIR.md,holes8 holes8_boundary holes8_repair,Expanded exact profile and a connected counterexample at every minimizing rank with a different all-order repair,General incomplete bipartite maximizers open
+H41,PARTIAL,ODD8.md ODD8_ATTACHMENT.md,odd8,Positive time loss for terminal-cut monochromatic edges and four all-order attachment domains,Residual price competition open
+H42,CLOSED-ALL,CORRELATED8.md COHORT8.md ROWTAIL8.md,joint8 correlated8 rowtail8,Four Correlated prefixes and closed cut balls plus two projected cohort bounds,Scope restricted to stated profiles and neighborhoods
+H43,PARTIAL,TAIL8.md ROWTAIL8.md,tail8 rowtail8,Five strengthened global tail tests and an all-order one-sided theorem,L0L L1L H0L H1L open

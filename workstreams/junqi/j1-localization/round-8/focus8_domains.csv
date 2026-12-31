@@ -1,0 +1,20 @@
+gate,scope,proof,conditions,quantity,op,bound
+Narrow,CLOSED-ALL,CORRELATED8.md,proper narrow profile either orientation,V,<=,.043221058408697
+Broad,CLOSED-ALL,CORRELATED8.md,proper broad profile either orientation,V,<=,.043469104524523
+Extended,CLOSED-ALL,CORRELATED8.md,broad with legal internal originals,V,<=,.043584125298156
+Balls,CLOSED-LOCAL,CORRELATED8.md,cut distance <=5e-8 from a Correlated center,V,<=,.043624733430193
+OneCohort,CLOSED-ALL,COHORT8.md,one-sided retained profile e<=.020,V,<=,.043614404133491
+ExtremeTail,CLOSED-ALL,ROWTAIL8.md,near-half proper profile with .55b row tail <=.012,V,<=,.043720012416069
+Odd1,CLOSED-ALL,ODD8_ATTACHMENT.md,same-side attachment first profile,V,<=,.043688921094564
+Odd2,CLOSED-ALL,ODD8_ATTACHMENT.md,same-side attachment second profile,V,<=,.043697300497745
+Odd3,CLOSED-ALL,ODD8_ATTACHMENT.md,same-side attachment third profile,V,<=,.043700351382204
+Odd4,CLOSED-ALL,ODD8_ATTACHMENT.md,same-side attachment fourth profile,V,<=,.043720441634768
+A,CLOSED-GLOBAL,TAIL8.md,p<=.501 and e_.416<=.030,C-V,>,1e-10
+B,CLOSED-GLOBAL,TAIL8.md,p<=.501 and e_.430<=.035,C-V,>,1e-10
+C,CLOSED-GLOBAL,TAIL8.md,(p<=.510 or s>=.04435) and e_.440<=.029,C-V,>,1e-10
+D,CLOSED-GLOBAL,TAIL8.md,(p<=.520 or s>=.0357) and e_.440<=.020,C-V,>,1e-10
+E,CLOSED-GLOBAL,TAIL8.md,(p<=.525 or s>=.0314) and e_.440<=.017,C-V,>,1e-10
+L0L,OPEN,J1_FRONTIER_ROUND8.md,keep R7 residual less proved exclusions,none,,
+L1L,OPEN,J1_FRONTIER_ROUND8.md,keep R7 residual less proved exclusions,none,,
+H0L,OPEN,J1_FRONTIER_ROUND8.md,keep R7 residual less proved exclusions,none,,
+H1L,OPEN,J1_FRONTIER_ROUND8.md,keep R7 residual less proved exclusions,none,,

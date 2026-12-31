@@ -1,0 +1,6 @@
+Priority gap lower 201/8000
+Deficiency/e greater than .0039 True
+Price repair upper 1/5000
+Expensive contact gap lower 32598994999997/31250000000000000
+L/e < .0003, H/e < .0012
+PASS strict violation > .002 e at every minimizing rank, connected examples
