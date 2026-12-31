@@ -1,0 +1,14 @@
+gate,scope,proof,filters,certified_quantity,bound,comparison
+T1,CLOSED-GLOBAL,FOCUS7.md,p<=.532 e_strict(.440)<=.014,C-V,1e-10,>
+T2,CLOSED-GLOBAL,FOCUS7.md,p<=.510 e_strict(.440)<=.025,C-V,1e-10,>
+T3,CLOSED-GLOBAL,FOCUS7.md,p<=.501 e_strict(.430)<=.030,C-V,1e-10,>
+T4,CLOSED-GLOBAL,FOCUS7.md,p<=.501 e_strict(.416)<=.024,C-V,1e-10,>
+Mixed,CLOSED-ALL,FOCUS7.md,retained Mixed profile e<=.025,V,.043703109008460,<=
+Sparse,CLOSED-ALL,FOCUS7.md,retained Sparse profile e<=.010,V,.043643569839529,<=
+D1,CLOSED-ALL,STOP7.md,directional profile e<=.013 d<=.20,V,.043725721207837,<=
+D2,CLOSED-ALL,STOP7.md,directional profile e<=.023 d<=.225 mean_A<=.020,V,.043715981466852,<=
+D3,CLOSED-ALL,STOP7.md,directional profile e<=.027 d<=.225 mean_A=0,V,.043705272079728,<=
+H0L,OPEN,FOCUS7_WITNESSES.md,Correlated case after H37 gates,none,,
+H1L,OPEN,FOCUS7_WITNESSES.md,Correlated case after H37 gates,none,,
+L0L,OPEN,FOCUS7_WITNESSES.md,Correlated case after H37 gates,none,,
+L1L,OPEN,FOCUS7_WITNESSES.md,Correlated case after H37 gates,none,,

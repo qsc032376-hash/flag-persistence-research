@@ -1,0 +1,6 @@
+id,status,proof,secondary,checks,result,limit
+H34,PARTIAL,CAPACITY7.md,BLOCK7.md,capacity7 block7,Shared prices and two strict all-ranking bands plus quantitative promotion and two-color rectangle condition,The proposed J target fails at minimizing ranks on some fixed incomplete splits and remains open at global maxima
+H35,PARTIAL,HOLES7.md,STOP7.md,holes7,Exact score and zero Hall deficiency on concentrated columns plus all-order bounds for general profiles within the caps,Large omissions and simultaneous high tails remain open
+H36,PARTIAL,ODD7.md,ODD7_CYCLES.md,odd7 right7 terminal7,Common terminal cut at high density plus short-cycle restrictions and bipartite residual pricing,No exclusion of all odd cycles before the terminal segment
+H37,PARTIAL,FOCUS7.md,FOCUS7_WITNESSES.md,focus7 focus7_witness stop7,Four global tail implications and five all-order attachment profiles plus sixteen realized signatures with multiplicity,All four structural signatures still open
+H38,PARTIAL,RANK7.md,RIGHT7.md,rank7 right7 terminal7,Secondary attainment and stable moves with Hall inequalities on every window and forward balance even at singular deaths,No universal strict gain from a neutral exchange

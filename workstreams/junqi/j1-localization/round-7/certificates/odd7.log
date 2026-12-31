@@ -1,0 +1,23 @@
+cycle 5 h<= 1/4 lambda<= 9/500 leaves 20 depth 3 min x1e15 171258376722
+cycle 7 h<= 1/4 lambda<= 3/400 leaves 35 depth 4 min x1e15 19960106301
+cycle 9 h<= 1/4 lambda<= 1/1000 leaves 47 depth 5 min x1e15 12253108787
+cycle 11 h<= 21/100 lambda<= 1/10000 leaves 44 depth 5 min x1e15 5039140710
+bipartite h>= 117/500 lambda<= 1/1000 M> 350500069/1000000000 pivot slack x1e12 38710252
+bipartite h>= 47/200 lambda<= 3/500 M> 42976703/125000000 pivot slack x1e12 46216228
+bipartite h>= 59/250 lambda<= 3/250 M> 335611921/1000000000 pivot slack x1e12 182204207
+bipartite h>= 237/1000 lambda<= 19/1000 M> 65157791/200000000 pivot slack x1e12 278481400
+bipartite h>= 119/500 lambda<= 3/125 M> 19912419/62500000 pivot slack x1e12 399291690
+bipartite h>= 6/25 lambda<= 4/125 M> 19173777/62500000 pivot slack x1e12 355803803
+bipartite h>= 24007/100000 lambda<= 41/1250 M> 305576747/1000000000 pivot slack x1e12 17360694
+bipartite h>= 49/200 lambda<= 9/200 M> 286705989/1000000000 pivot slack x1e12 766589454
+bipartite h>= 31/125 lambda<= 51/1000 M> 138528191/500000000 pivot slack x1e12 938131070
+contact tests 420
+same designated prefix 60535 late cycle 20 late biclique 60025 n 500
+cycle 5 suffix pairs 10 odd girth 5
+cycle 7 suffix pairs 21 odd girth 7
+cycle 9 suffix pairs 36 odd girth 9
+cycle 11 suffix pairs 55 odd girth 11
+terminal single-leg lower 5 3/8
+terminal single-leg lower 7 5/12
+terminal single-leg lower 9 7/16
+terminal single-leg lower 11 9/20
