@@ -1,0 +1,8 @@
+L36 all 15 coefficients, 9 even in t PASS
+L37 singular equality, perturbed null projection and finite endpoint PASS
+L38 maximizing split, curvature sign and retained side guard PASS
+n F k l a A d D 100 46 34 3 4800 4850 210 230 potential 8925795774445479757/10580000000000000000000 loss floor in trillionths 278730366
+n F k l a A d D 100 46 34 3 4850 5000 210 230 potential 125039710078567433461/126960000000000000000000 loss floor in trillionths 348873242
+H23 floor of gap from unrestricted C in trillionths 5284173
+H23 closed cut ball radius 1/1000000, relative mean bracket 8059471/379031500 17536700/792577467
+PASS H23 algebra, directed comparisons and induced-prefix exclusion

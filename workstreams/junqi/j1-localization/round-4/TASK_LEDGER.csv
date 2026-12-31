@@ -1,0 +1,34 @@
+task,budget_minutes,status,record,check,scope
+JQ-H21,90,CLOSED-ALL,FIVE_CLASS_THEOREM.md,five_class_certificate.py,Biregular class and all suffixes
+JQ-H22,90,PARTIAL,FOCUS2_COMPLETE.md,focus2_coverage.py,Thirteen tests with a realized residual case
+JQ-H23,90,PARTIAL,GLOBAL_VARIATIONAL_RIGIDITY.md,variation_verify.py,Quantitative global deletion and matrix test. Zero defect open
+JQ-M11,30,PROVED,FIVE_CLASS_CORE_BUDGET.md,light_checks/profile.py,Induced allowance with actual normalization
+JQ-M12,30,PROVED,TWO_ROOT_RECURSION.md,light_checks/pairs.py,Exact finite fixed core order
+JQ-M13,30,PROVED,SHARED_WITNESS_DUAL.md,light_checks/pairs.py,Slot packing and strict finite gains
+JQ-M14,30,PROVED,BILATERAL_CONCENTRATION.md,five_class_certificate.py,General layered state bound with stated profile applications
+JQ-M15,30,PROVED,SEVEN_REGION_CLOCKS.md,five_class_certificate.py,Seven stocks and complete inversion integral
+JQ-M16,30,PARTIAL,FOCUS1_ROUND4.md,global_round4.py,Larger low-degree tails. Whole row open
+JQ-M17,30,PARTIAL,FOCUS3_ROUND4.md,global_round4.py,Projection to tail after mismatch. Whole row open
+JQ-M18,30,PARTIAL,ROW66_ROUND4.md,global_round4.py,Two small-variance strips. Whole row open
+JQ-M19,30,PROVED,EDIT_EQUALITY_CLASSIFICATION.md,global_round4.py,Sharp edit equality and stability
+JQ-M20,30,CERTIFIED,GLOBAL_ROUND4.md,global_round4.py,499 rechecked. 68 removed and 431 retained
+JQ-L21,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Class masses and degrees
+JQ-L22,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Biregular capacities
+JQ-L23,10,PROVED,LIGHT_RESULTS.md,light_checks/profile.py,Maximum prescribed crossing
+JQ-L24,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Exact residual enclosures
+JQ-L25,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Core and profile rescaling
+JQ-L26,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/profile.py,Concentration and cap fractions
+JQ-L27,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Single-root cross-check
+JQ-L28,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Two-root maxima
+JQ-L29,10,COUNTEREXAMPLE,LIGHT_RESULTS.md,light_checks/pairs.py,Collision negative control
+JQ-L30,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Root edge rank sensitivity
+JQ-L31,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,All four-label patterns and 70 multisets
+JQ-L32,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/pairs.py,Prices and clock balances
+JQ-L33,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/clocks.py,Idle support changes
+JQ-L34,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/clocks.py,Nested tail volumes and moments
+JQ-L35,10,CERTIFIED,LIGHT_RESULTS.md,light_checks/clocks.py,Signed slopes and enclosures
+JQ-L36,10,CERTIFIED,LIGHT_RESULTS.md,variation_verify.py,All mixed coefficients
+JQ-L37,10,CERTIFIED,LIGHT_RESULTS.md,variation_verify.py,Singular Hessian control
+JQ-L38,10,CERTIFIED,LIGHT_RESULTS.md,variation_verify.py,Optimal split guard
+JQ-L39,10,CERTIFIED,LIGHT_RESULTS.md,light_replay.py,Closed boundaries of all ledgers
+JQ-L40,10,PROVED,J1_FRONTIER_ROUND4.md,light_replay.py,Minimal remaining implication
