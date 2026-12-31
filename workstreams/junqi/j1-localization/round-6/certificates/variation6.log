@@ -1,0 +1,7 @@
+M41 exact Schur vs all principal minors 15625
+all pairs pass, triple fails, lower on K None
+all pairs pass, triple fails, lower on K 21/20
+M42 strict Sturm controls, including width 1/20000000000000000000000
+M42 synthetic tensor passes Hessian and boundary, fails inside 2 sectors
+H31 discrete time-slot cover and both Hall tests 1296 models 34673 feasible policies
+H31 residual scalar control 4708609/6976320 145921/1442220
