@@ -1,0 +1,6 @@
+id,status,closed_scope,proof,checks,result,limit
+H44,PARTIAL,CLOSED-ALL,HALL9.md LIFT9.md,completion9,Full loss comparison for every rank and two-sided cubic enclosure of the connected R8 family,General proper cuts need a comparable completion loss bound
+H45,PARTIAL,CLOSED-ALL,COMPLETION9.md SPOKES9.md LIFT9.md,completion9 compression9,Two linear exterior-mass domains with true spoke ranks and an internal-original allowance,Complete core and small exterior mass with directional degree caps
+H46,PARTIAL,CLOSED-ALL CLOSED-GLOBAL,ODD9.md ODD9_GRID.md JOINT9.md,odd9 joint9,One routed price and a residual matching plus dynamic stock and nine-band applications,No uniform matching supply on arbitrary terminal cuts
+H47,PARTIAL,CLOSED-ALL CLOSED-GLOBAL,TAIL9.md JOINT9.md,tail9 joint9,All row tails excluded globally on the stated test cuts and two proper all-order tests above 1.2 percent,Unrestricted aspect and column omissions and general Focus 2 still open
+H48,PARTIAL,NONE,SWAP9.md,swap9,Root penalty and disjoint-window inequality plus a positive-area early orientation test,No guaranteed improving pools or elimination of all doubles

@@ -1,0 +1,12 @@
+PASS parent 925681d93a2ed96b178b5e3c25b1c2d495c27e08776b19d770ad9b830742be68
+PASS curvature 563488feb78036b2180845c9b719544b1830d67a6d8efce0c15fa09c9cb00862
+PASS completion9 da1841c7e7acad7bb15e1bee86dd6f9fcf116dd1362aaea6fe3b75f93bb75f65
+PASS compression9 cbcdc40c5ec221ae4839db9612447fc28da66ae782e0e0497d0fe7ef19d9bfdd
+PASS swap9 d0c9a8945bdcd2c0d6115db62139ab4ba19c9b80bca12687cc41d0404c6054dc
+PASS odd9 d66750b0f8f8e820189a73310218f6e96aaeee654a15466b8f2f18af69be2e7d
+PASS joint9 3bfdfe6f6e48e0d573868a5153dbe08cec0eb7f0dedc6aefc224962eddf62236
+PASS tail9 9896e8e9462626a4b793a6756abcbf6ebc1d8259630a8e6bd5376f1824fc382d
+PASS H44-H48 ledger and local references
+PASS six all-order and three global tests plus ten Focus examples
+PASS 27 reverse and four arbitrary-integer totals on record (--deep reruns reverse)
+OPEN L0L L1L H0L H1L and J1. Continuous proofs require review.
