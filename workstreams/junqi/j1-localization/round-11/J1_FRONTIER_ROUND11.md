@@ -56,7 +56,9 @@ The [machine index](focus11_domains.csv) records the finite tests.
   every admissible cut and orientation. E is contained in F,
   with a sharper score ceiling. H56 concerns another density
   range since its retained core alone has
-  $.432\cdot.567\cdot.98>.24013$ original mass.
+  $.98ub\ge .98u(.999999-u)\ge.98\cdot.432\cdot.567999
+  =.24046805664>.24013$ original mass, using $u+b\ge.999999$
+  and monotonicity for $u\in[.432,.433]$.
 * At unrestricted attainment additionally require failure of T
   on all such cuts, and failure of the [H57 theorem](LAYERS11.md)
   including its observed-tail variant for every eligible independent

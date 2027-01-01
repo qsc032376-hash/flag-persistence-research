@@ -139,6 +139,7 @@ def check():
     z,Z,r,e = Q('.244'),Q('.25'),Q('.02'),Q('1e-6')
     assert Q('.01999')<r==Q(K,N)
     assert U<B and U*(1-U-e)>u*(1-u-e)>Q('.43')*Q('.57')>z
+    assert (1-r)*u*(1-u-e)==Q('.24046805664')>Q('.24013')
     assert e/b<1/Q(N)
     # Receipts for internal events.
     assert (U**2+B**2)/2<Q('.256') and (U**2+B**2)/(2*(1-2*r)**2)<Q('.278')
