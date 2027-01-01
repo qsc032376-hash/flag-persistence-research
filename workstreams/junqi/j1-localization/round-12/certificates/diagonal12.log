@@ -1,0 +1,10 @@
+midpoint N 9 M 4 x 1/648 exact cap 1/2592 replacement lower 1/41472
+midpoint N 243 M 32 x 8/59049 exact cap 1/236196 replacement lower 1/472392
+midpoint N 2187 M 128 x 128/4782969 exact cap 1/4782969 replacement lower 2/4782969
+midpoint N 19683 M 512 x 2048/387420489 exact cap 4/387420489 replacement lower 32/387420489
+midpoint cell 1 price arrays 2 neutral 2
+midpoint cell 2 price arrays 81 neutral 2
+midpoint cell 3 price arrays 262144 neutral 2
+single-capacity odd cycle optimum 5/2 invalid split 3
+H59 pressure arithmetic 144
+PASS H59 weak tails, residue loads, two arms and joint capacity

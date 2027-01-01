@@ -1,0 +1,13 @@
+PASS parent da341b69e9e1eb711cb49fed8d563e7752f82873e550d9af71f3ce4099c8afea
+PASS diagonal12 7376ffccc2384a2beb8aa40a611fdf9e6d723585b7e7d1aa81666415c0d98916
+PASS bridge12 3569402e268a95a190fe03c8e267b386a9d19e47be6a328d497d90fefd4810d1
+PASS pressure12 20181954bff8a122ef11d0ef27e206c82294981ae81525a39db1197b75e5d791
+PASS passage12 6e44b70d0d2204960340957ed70689e72794be7c6cac242a631765c549b5d943
+PASS extended12 7da372435c225c9020db07ae93239c0e338f67b0d6e82d11db6190548189cec8
+PASS focus12 3ba57e3ce1ea62331d93aa44045cee1a44a18abf3e5bf371a23337eb399ace1b
+PASS focus12_retention afd33ec64dfb1932022ee431e0ed428ba0eac1d9db0b311e265d2dff74b2c160
+PASS H59-H63 ledger and local references
+PASS 11 passage and 6 retention grids with paired readers
+PASS 24 exact centers and 24 closed boxes across four signatures
+All-order gate minimum margin against benchmark lower 69948505351209/25000000000000000000
+OPEN L0L L1L H0L H1L and J1. Analytical arguments require review.

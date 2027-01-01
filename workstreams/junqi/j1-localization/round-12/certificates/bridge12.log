@@ -1,0 +1,4 @@
+slot incidences 2100 nontrigger 660 tight 388 284
+guarded integer optima 256 tight 108 untrimmed error 2
+PASS H60 separation, six-resource specialization and fifth payment
+PASS H60 blocker bins 5103 positive tight 130

@@ -1,0 +1,10 @@
+gate,scope,proof,requirements,quantity,op,bound
+U,CLOSED-ALL,PASSAGE12.md,U including both nested tails,V,<=,.043716857250339
+U+,CLOSED-ALL,EXTENDED12.md,U with first tail .035 and own payment,V,<=,.043724496281227
+W,CLOSED-ALL,EXTENDED12.md,W with both 640-based profiles,V,<=,.043685637963090
+V,CLOSED-GLOBAL,PASSAGE12.md,V with trajectory-dependent choice of side,C-V,>,1.94e-6
+Overlap,CLOSED-GLOBAL,FOCUS12_RETENTION.md,retention with shared high neighbors after permitted medium removal,C-V,>,1.02e-5
+L0L,OPEN,J1_FRONTIER_ROUND12.md,XI residual intersect XII by scope,,,
+L1L,OPEN,J1_FRONTIER_ROUND12.md,XI residual intersect XII by scope,,,
+H0L,OPEN,J1_FRONTIER_ROUND12.md,XI residual intersect XII by scope,,,
+H1L,OPEN,J1_FRONTIER_ROUND12.md,XI residual intersect XII by scope,,,
