@@ -1,0 +1,5 @@
+PASS density corollary, two deadlines 260 marked configurations 8060
+rank arrays 81 feasible prices 2526 lattice pairs 721074
+internal proposals 10654 balanced zero-cost trial moves 126
+shared slots 256 require moved opposite diagonal 144 reverse 64
+PASS feasibility and geometry only. No stationary hypothesis inferred.

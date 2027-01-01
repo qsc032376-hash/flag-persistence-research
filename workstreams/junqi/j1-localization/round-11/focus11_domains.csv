@@ -1,0 +1,12 @@
+gate,scope,proof,requirements,quantity,op,bound
+D,CLOSED-ALL,FOCUS11_CLOCK.md,D table including nested tail,V,<=,.043682911168199
+E,CLOSED-ALL,FOCUS11_CLOCK.md,E table including nested tail,V,<=,.043691290210101
+F,CLOSED-ALL,FOCUS11_CLOCK.md,F table including nested tail,V,<=,.043715949367314
+G,CLOSED-ALL,FOCUS11_CLOCK.md,G table including nested tail,V,<=,.043662369228060
+P,CLOSED-ALL,FOCUS11_CLOCK.md,P table,V,<=,.043515525194751
+T,CLOSED-GLOBAL,FOCUS11_CLOCK.md,T table including nested tail,C-V,>,6e-7
+Layers,CLOSED-GLOBAL,LAYERS11.md,tagged or observed tails with internal incidence and aspect,C-V,>,2e-8
+L0L,OPEN,J1_FRONTIER_ROUND11.md,R10 complement and XI tests by scope,,,
+L1L,OPEN,J1_FRONTIER_ROUND11.md,R10 complement and XI tests by scope,,,
+H0L,OPEN,J1_FRONTIER_ROUND11.md,R10 complement and XI tests by scope,,,
+H1L,OPEN,J1_FRONTIER_ROUND11.md,R10 complement and XI tests by scope,,,

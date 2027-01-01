@@ -1,0 +1,6 @@
+maximum advance fee in ppm 684798 at (195, 195)
+R2 cross-check on 40000 signed-history cells and both directions
+early error integral upper 585035130251963/562605750000000000
+large withheld price including padding lower 3503841/10000000
+small-loss residual J coefficient upper 1808428822577/10152384480000
+PASS H56 charges, exterior and concentrated-tail implications

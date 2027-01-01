@@ -1,0 +1,6 @@
+pentagon h H I rho 24019/100000 46163/200000 3/320 25/38
+three floor integrals 11105456967/640000000000 344844436712989/12800000000000000 357800317/204800000000
+H51 (6) RHS lower incl rank error 10731559074866999/243200000000000000 error 25981/500000000
+stationary upper incl rank error 56981143760886213/1352192000000000000 error in numerator 181867/2500000000
+signed instances 567 noncovers 1205 old trials 13279 positive envelope slack 9334 clashes 50085
+PASS signed dual, joint switch and incompatible-direction control

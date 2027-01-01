@@ -1,0 +1,6 @@
+id,status,proved_scope,proof,checks,result,limit
+H54,PARTIAL,PROVED+CLOSED-GLOBAL,DUAL11.md SHADOW11.md,dual11,Exact signed optimization at fixed guarded ranks and an odd rank neighborhood separated by root pressure,The tilted interval need not exclude another rank or assignment
+H55,PARTIAL,PROVED,NEUTRAL11.md DENSITY11.md,neutral11,Neutrality forces a quantitative induced rectangle density and chain windows have fixed-rank stability,Many such rectangles do not settle global stationarity
+H56,PARTIAL,CLOSED-ALL,COMPLETION11.md COMPLETION11_CLOCK.md COMPLETION11_SPOKES.md,completion11,Full mixed penalty with larger core caps and a concentrated tail criterion,Small exterior and explicit degree and incidence hypotheses
+H57,PARTIAL,CLOSED-GLOBAL+COUNTEREXAMPLE,LAYERS11.md LAYERS11_EXAMPLES.md,layers11,Joint removal from nested counts plus a matched moments obstruction,Tail data remain necessary for this retention test
+H58,PARTIAL,CLOSED-ALL+CLOSED-GLOBAL,FOCUS11.md FOCUS11_CLOCK.md,focus11 focus11_examples,Four real structural signatures and a first passage pressure test,The full remaining intersection is undecided
