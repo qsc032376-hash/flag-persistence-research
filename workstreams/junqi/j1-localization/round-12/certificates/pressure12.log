@@ -1,0 +1,10 @@
+H59 joint margin lower 397107530241/15587529992000000 linear rate 1/160000
+fixed gap times N 1/10000000 packing fraction times N^2 1/16000000000000000000
+six-resource gap times N 1/20012000 packing fraction times N^2 1/480000000000000000000
+two-component trial q 1/64 all roots 1/16
+H54 coarse test slack at least 25864376269049/8000000000000000 per y
+H61 tilted excess lower 15367345920297959/3456000000000000000000
+normalized gain 11017038079471393049/885292810000000000000000 550851903973574355421/44264640500000000000000000
+saturated incidence models 975 conditional laws 26325 weighted clone checks 75
+unsaturated with disjoint times and y>=m 112
+PASS H61 comparison and rank occupancy regressions

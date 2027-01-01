@@ -1,0 +1,6 @@
+id,status,proved_scope,proof,checks,result,limit
+H59,PARTIAL,PROVED+COUNTEREXAMPLE,DIAGONALS12.md COLLISION12.md,diagonal12,Shared diagonal transport by replacement of the later witness and cap-to-loss dichotomy,Exact triggers alone can collapse under restricted optimality
+H60,PARTIAL,PROVED,SIX12.md BRIDGE12.md RECOVERY12.md,bridge12,Four slot and two original capacities with positive lag and a guarded matching comparison,No universal lower on the residual guarded cost
+H61,PARTIAL,PROVED,PRESSURE12.md PRESSURE12_WINDOWS.md PRESSURE12_DIAGONALS.md,pressure12,Root entropy pressure and linear separated transport on qualifying blocks,Localization hypotheses need not hold on arbitrary sources
+H62,PARTIAL,CLOSED-ALL+CLOSED-GLOBAL,PASSAGE12.md EXTENDED12.md,passage12 extended12,Three all-order gates and a centered derivative gap on V,All gates have cut and tail hypotheses
+H63,PARTIAL,CLOSED-ALL+CLOSED-GLOBAL,FOCUS12.md FOCUS12_RETENTION.md,focus12 focus12_retention,24 continuous family boxes and independent common-neighbor retention,Joint residual realization unknown outside these tests
