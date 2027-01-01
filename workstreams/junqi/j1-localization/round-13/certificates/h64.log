@@ -1,0 +1,6 @@
+aligned partial 8/5 blanked 0 loss 2/5
+disjoint partners loss 4/5
+PASS 160 exact tilted trimming controls
+PASS 160 exact alignment controls with floor-bound remainder
+conditional strict loss lower 1/100
+PASS direct old/new gap and alignment controls

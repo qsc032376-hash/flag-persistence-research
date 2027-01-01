@@ -1,0 +1,4 @@
+PASS 2496 continuous-rank interval / price-atom controls
+PASS 200 two-orientation shared blocker arrays; both-side positive loads 16
+conditional strict loss 3/40000
+PASS actual threshold atom sandwich 5/96 1/6 tie width 11/96

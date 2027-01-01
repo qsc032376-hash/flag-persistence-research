@@ -1,0 +1,6 @@
+id,status,proof,checks,result,limit
+H64,PARTIAL,H64.md,h64,Actual residual thinning and explicit alignment bound plus direct double-paid gap,No universal alignment or residual lower for every positive source
+H65,PARTIAL,H65.md,h65,Atom-safe true recovery envelope and shared blocker incidence bound,No universal strict loss for balanced sources
+H66,PARTIAL,H66.md,h66,Two exceptional payment resources and explicit six-budget replacement plus fractional-window gluing,No general exact-trigger upper or compatibility across different trials
+H67,PARTIAL,H67.md,h67,Two closed-global continuous profiles permit two retained medium populations,General bilateral lower-degree overlap domain remains open
+H68,PARTIAL,H68.md,focus13,Six structural centers and six boxes excluded globally by a direct retained cut,All four joint temporal/stationarity signatures remain open
