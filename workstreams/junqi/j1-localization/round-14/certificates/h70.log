@@ -1,0 +1,7 @@
+actual reserved identity and subpacking 137 exact cases
+surplus-restricted alignment 155 exact cases; strict improvement 1
+strict rank-height cone 15 finite sharp controls
+shared single/double crossing union 70 exact cases
+midpoint density consistency 5 controls
+zero surplus continuous-model arithmetic; 40 conditional rank permutations
+PASS H70 exact finite controls; continuum proofs in H70.md

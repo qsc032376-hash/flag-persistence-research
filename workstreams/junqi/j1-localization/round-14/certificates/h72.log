@@ -1,0 +1,4 @@
+PASS 5103 exact directional slack controls; 3483 certified obstructions
+first residual shortfall interval -1/50000 3/100000
+PASS actual-price midpoint obstruction q/(2M)
+PASS isolation vs actual recovered-root contradiction arithmetic
