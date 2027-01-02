@@ -1,0 +1,4 @@
+PASS 24 exact reference strip / perturbation controls
+PASS exact four-label mass polynomial and uniform remainder
+PASS 4000 exact common-budget and mixed-term checks
+PASS 490 exact scale tests: zero, comparable and both separated ratios
