@@ -1,0 +1,4 @@
+PASS A3.7 exact threshold-equality initial retention and dual absorption
+PASS A3.7 genuine positive-minimum-edit, positive d_B stress controls 12
+PASS A3.7 T=0<h complete biclique controls 4 and h=0<T weighted control
+PASS A3.7 ratio square 36 and exact whole/core cut accounting

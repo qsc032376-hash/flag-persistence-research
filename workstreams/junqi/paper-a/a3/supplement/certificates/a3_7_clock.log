@@ -1,0 +1,4 @@
+PASS 240 exact direct-reference integral/path decompositions
+PASS delayed near-perfect root scale and radial moment controls
+PASS 110 asymmetric actual fill-order coefficient controls
+PASS exact designated shortage after completion and mixed-square controls

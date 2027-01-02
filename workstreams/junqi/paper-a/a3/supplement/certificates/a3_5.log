@@ -1,0 +1,4 @@
+PASS 5678 literal competing cuts; 175 integer splits/targets; 2203 equal-side cuts; 1176 split isolates
+PASS 61 literal triangle lifetime histories, exact fill loss, suffix bound and actual free graph
+PASS 303 priority identities; 30 rational sharp-scale and coefficient checks
+PASS exact uniform C^3 majorant and cubic Taylor constant
