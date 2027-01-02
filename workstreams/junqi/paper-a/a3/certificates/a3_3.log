@@ -1,0 +1,4 @@
+PASS rational branch, inversion, fill reserve envelopes 0.12853676 0.17801861
+PASS 22816 actual finite rooted snapshots, all 16 rectangle masks each
+PASS 5040 actual-reference ledger permutations; 2520 projected ties
+PASS terminal two-wrong-priority rectangle margins

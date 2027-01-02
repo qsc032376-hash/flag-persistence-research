@@ -1,0 +1,7 @@
+four-rectangle continuity fixed fractional cuts 12500 prescribed-mass minima 2900
+triangle-free weighted support masks 41 actual fractional cut tests 3239
+weighted skew case 2/5 1/50 missing support 21/10000 actual edit 43/2000
+weighted skew case 43/100 1/100 missing support 11/3750 actual edit 127/10000
+weighted skew case 43/100 1/200 missing support 261/160000 actual edit 1051/160000
+mixed skew-cut cases 383 curvature and survival scalar controls 4
+diagonal error controls 19

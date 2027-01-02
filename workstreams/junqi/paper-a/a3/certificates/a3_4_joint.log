@@ -1,0 +1,3 @@
+PASS 3 exact placement-mixture checks; 720 common original interleavings
+PASS 1000 heterogeneous typed-pair coefficient controls
+PASS 3 exact mutual-exception-original controls; loss 3a^2/16
