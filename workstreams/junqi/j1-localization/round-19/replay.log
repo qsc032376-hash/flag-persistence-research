@@ -1,0 +1,8 @@
+PASS parent f794cbfa338291b73d6dea08c67cfbf78a409164591ec1afd1eda60b85f05753
+PASS h94 54de71c6cfc2aacfd706ade60e98d8f725b89fb40f65e211b79788371dfa9218
+PASS h95 4f7141bd36e68d679e00fb3099ffd557f3be13dd9335469aa311f98903057358
+PASS h96 ac582ba939d9cca3125a20a4fee5133a6ca0d91d23fcecb29da75e8bf4d504e8
+PASS h97 c496b76a53ec1e7a17bf9d1756ec554c72719bfe41a69cf10c85375a1bd18f80
+PASS h98 c28e4bb0099ab0f8ea8175df56b0fc63b4ca9320c6d8ba88355b3f5c9d42f477
+PASS all five task ledgers, proof links 22 specified H98 retained-domain exclusions only
+OPEN L0L L1L H0L H1L and J1; analytic arguments require review.

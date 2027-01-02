@@ -1,0 +1,2 @@
+PASS 15000 exact coupled ledger and atom-boundary checks; 600 rational crossing-tail integrations
+forced onset control: 1/6400 <= 1/200 < 13/2560 ; strict margin 1/12800
