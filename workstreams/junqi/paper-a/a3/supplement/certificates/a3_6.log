@@ -1,0 +1,5 @@
+PASS exact curvature enclosure 234898042943/1469796085886 469796085887/2939592171774
+PASS 720 exact squares including both axes and equality
+PASS 900 exact scale and actual/candidate denominator controls
+PASS 2322 exact diagonal controls with positive denominators
+PASS rational sharp-family denominator and exact leading equality
