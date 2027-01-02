@@ -1,0 +1,4 @@
+PASS 1914 signed exact intervals; 1280 weighted identities
+PASS 320 exact positive-tail plateau obstructions
+PASS 80 exact variable-lag integrating-factor equalities
+PASS 100 actual tail cutoffs; price-only passes, strict margin 1/192

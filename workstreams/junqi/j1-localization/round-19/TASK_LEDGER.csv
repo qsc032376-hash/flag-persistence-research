@@ -1,0 +1,6 @@
+id,status,result,limit,proof,checks
+H94,PARTIAL,Exact BV cutoff loss and compatible strict crossing-atom recovery,No universal failing tail cutoff,H94.md,h94
+H95,PARTIAL,Complementary budgets and forced cumulative initial and tail constraints,Separate price laws not combined into one trial,H95.md,h95
+H96,PARTIAL,Exact log-rate Hessian and combined weight-rate rigidity,No universal small-slack or neutral mask,H96.md,h96
+H97,PARTIAL,Nonproper guard composition and atomless no-source control,No universal exposure or global improvement,H97.md,h97
+H98,PARTIAL,Retained-degree exact overlap correction and H49 conditional trim,No full Focus2 signature or joint time closure,H98.md,h98
