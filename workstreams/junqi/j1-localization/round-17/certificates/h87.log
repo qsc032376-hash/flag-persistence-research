@@ -1,0 +1,2 @@
+PASS 64800 permutation masks and safe predecessor checks
+PASS actual balanced control, reduced debit, exact signed pair/root masses 15/1024 5/2048 -5/2048 [Fraction(5, 1536), Fraction(-1, 128), Fraction(67, 3072), Fraction(5, 1536), Fraction(-1, 128), Fraction(67, 3072)]
