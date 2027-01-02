@@ -1,0 +1,6 @@
+PASS 13041 exact independent Hall and repaired-cover controls; both bracket endpoints sharp
+PASS 100 normalized actual-kernel controls with exact lost mass and Hall upper
+PASS 150 joint augmented-path controls; 123 positive raw chains
+zero direct and three-edge paths, five-edge raw mass 1 certified gain 1/16 explicit full gain 1
+threshold target 11/2000 positive diagnosed interval 1/1000 3/1000
+repair obstruction lower 1/125 compared with target 11/2000

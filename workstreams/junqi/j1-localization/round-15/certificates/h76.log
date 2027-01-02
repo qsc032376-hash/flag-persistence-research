@@ -1,0 +1,4 @@
+PASS H76 exact balanced continuum-model arithmetic: 1/729 4/2187 4/2187 1/4374 -5/1458 11/1458
+strict-pressure correction 4/14703201 safe actual tie recovery 8/2187 old score 98/6561
+PASS 2160 finite witness-type checks; continuum justification in H76.md
+PASS 3123 centered-to-uncentered exact scalar checks

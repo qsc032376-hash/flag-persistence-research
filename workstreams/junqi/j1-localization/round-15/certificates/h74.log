@@ -1,0 +1,4 @@
+signed floor cases 9 [-2, -1, 0, 1]
+feasible block controls 30 minimal raised blocks 3
+continuous control rational mass 3/160000 price loss 3/625 direction 3/160000
+signed lower controls 19683
