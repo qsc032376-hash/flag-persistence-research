@@ -1,0 +1,9 @@
+unit masks 512 matching states 5504 strictly improvable 4480
+rational weighted matching states 200 strictly improvable 167
+layered depth 1 shortest length 3 sharp missing mass 1/4
+layered depth 2 shortest length 5 sharp missing mass 1/6
+layered depth 3 shortest length 7 sharp missing mass 1/8
+layered depth 5 shortest length 11 sharp missing mass 1/12
+layered depth 8 shortest length 17 sharp missing mass 1/18
+layered depth 16 shortest length 33 sharp missing mass 1/34
+small raw path mass, fixed capacity gap: 3 controls

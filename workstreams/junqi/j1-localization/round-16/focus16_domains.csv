@@ -1,0 +1,6 @@
+gate,scope,quantity,op,bound,proof
+S_T_profile_escape,NONAPPLICABILITY,retained_deletion,le,.037,H83_ESCAPE.md
+L0L,OPEN,,,,J1_FRONTIER_ROUND16.md
+L1L,OPEN,,,,J1_FRONTIER_ROUND16.md
+H0L,OPEN,,,,J1_FRONTIER_ROUND16.md
+H1L,OPEN,,,,J1_FRONTIER_ROUND16.md

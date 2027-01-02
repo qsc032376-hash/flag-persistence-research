@@ -1,0 +1,2 @@
+H83 robustness envelope 37/1000 low 1703547/6250000 medium 12935979/40000000 row_min 58743/125000
+PASS H83 all six reweight roots below .037; exact finite uniqueness control.
