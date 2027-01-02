@@ -1,0 +1,4 @@
+finite masks 40 feasible rank-price states 1468 fixed-rank minima 235 isolated minima 235 positive parity moves 990
+frozen companion guard distinction: 1
+floor-isolated high path 4441/18000 late mass 7301/120000 shielded atom lower 49/30000 triple checks 3200 tight checks 160
+positive terminal high edge 4441/18000 late mass 2401/40000 source lower 823543/76800000000 triple checks 3200 tight checks 160
