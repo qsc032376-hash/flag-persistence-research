@@ -1,0 +1,14 @@
+c 1/3 price 7/144 fixed-rank score 1/48 defect 1/18 local metric step count 2 adjacent-window gain lower 1/8192
+c 3/8 price 9/256 fixed-rank score 5/256 defect 1/16 local metric step count 3 adjacent-window gain lower 1/8192
+c 2/5 price 11/400 fixed-rank score 7/400 defect 3/50 local metric step count 3 adjacent-window gain lower 1/8192
+c 5/12 price 13/576 fixed-rank score 1/64 defect 1/18 local metric step count 4 adjacent-window gain lower 1/8192
+c 9/20 price 21/1600 fixed-rank score 17/1600 defect 1/25 local metric step count 6 adjacent-window gain lower 1/8192
+c 49/100 price 101/40000 fixed-rank score 97/40000 defect 6/625 local metric step count 26 adjacent-window gain lower 21/320000
+rational geometry 222 floors; 3096 triples
+translated level budgets 186 local-metric paths 48
+cyclic roots 1/3 12 522 174
+cyclic roots 3/8 16 1608 402
+cyclic roots 2/5 20 3630 726
+cyclic roots 5/12 24 6876 1146
+cyclic roots 9/20 20 1370 274
+cyclic roots 49/100 20 1370 274

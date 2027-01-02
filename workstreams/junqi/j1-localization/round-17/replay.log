@@ -1,0 +1,8 @@
+PASS parent 3ac34a15e8a4528bec16fecf0b83bd604beacdda18c2301b79787654e5dfaf41
+PASS h84 33f269adc8e7a1659c32abc0e7540c1f23923feefb71ddce379e586571a3b3fe
+PASS h85 bd572609b09bac6f9cfe9deadaaf5eb7be9382315ebd6a7ccaaa4bee13265c4b
+PASS h86 2ffcc75efc179aa08d22cfecaf7576a181f78905184b6bd9121093ba2e476381
+PASS h87 8c00937dcb2771ab1cd7401533c08274b7182a5208f1d31875ac7c4fb9204d90
+PASS h88 f01fd094e06a4e03066ef4f09526aa1c5df230a2910892beabed37bda6eba51d
+PASS all five task ledgers, proof links 25 specified joint empty domains only
+OPEN L0L L1L H0L H1L and J1; analytic arguments require review.
