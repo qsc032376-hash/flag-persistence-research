@@ -1,0 +1,12 @@
+gate,scope,quantity,op,bound,proof
+S1,CLOSED-GLOBAL,retained_deletion,le,.024,H78.md
+S2,CLOSED-GLOBAL,retained_deletion,le,.0275,H78.md
+S3,CLOSED-GLOBAL,retained_deletion,le,.0295,H78.md
+T1,CLOSED-GLOBAL,retained_deletion,le,.032,H78.md
+T2,CLOSED-GLOBAL,retained_deletion,le,.035,H78.md
+T3,CLOSED-GLOBAL,retained_deletion,le,.0365,H78.md
+partial_family,CLOSED-GLOBAL,gap_gt,gt,6.05e-8,H78_ESCAPE.md
+L0L,OPEN,,,,J1_FRONTIER_ROUND15.md
+L1L,OPEN,,,,J1_FRONTIER_ROUND15.md
+H0L,OPEN,,,,J1_FRONTIER_ROUND15.md
+H1L,OPEN,,,,J1_FRONTIER_ROUND15.md

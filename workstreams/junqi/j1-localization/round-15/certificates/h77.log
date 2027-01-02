@@ -1,0 +1,4 @@
+signed/directional exact arithmetic 945 threshold-compatible 24
+interval cases 432 price-inconsistent 120 benchmark-only-empty 299
+strict-vs-full control 1/40 1/50 1/100 1/40 0
+synthetic global upper violation 3/2000
