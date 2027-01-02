@@ -1,0 +1,2 @@
+PASS 800 exact finite request/union/layer/cutoff/reduced-rank laws; 7200 cutoff checks
+PASS 101 exact continuum cutoff arithmetic controls

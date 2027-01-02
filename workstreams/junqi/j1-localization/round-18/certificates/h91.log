@@ -1,0 +1,4 @@
+PASS 6144 exact exponential race permutations and derivative
+PASS continuous tie lower 5/2048 11/3840 117/35840
+exact projected root density [Fraction(17, 960), Fraction(1, 160), Fraction(7, 640), Fraction(17, 960), Fraction(1, 160), Fraction(7, 640)]
+PASS 1875 exact rank-changing circle arithmetic controls
