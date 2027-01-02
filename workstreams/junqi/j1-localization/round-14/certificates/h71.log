@@ -1,0 +1,4 @@
+PASS 400 shared-contact normalized arrays; strict powers 207 contacts used from both orientations 143
+PASS closed receiving endpoint
+PASS color-separated recovery interval 1/64 7/128 distance 1/64 true recovered mass bracket 23/384 25/192
+conditional recovered-pressure contradiction margin 1/10000
