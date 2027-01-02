@@ -1,0 +1,4 @@
+PASS H81 actual balanced control, p=1/2 root L1 3/256 and pressure 3/16384
+PASS endpoint p=1 neutral prices and zero recovery, nonzero root imbalance
+PASS 118 exact midpoint-integrated spatial root values; 6976 finite witness-type checks
+PASS 80 independent signed two-pair marginal and partition arrays
